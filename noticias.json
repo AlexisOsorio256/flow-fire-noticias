@@ -1,40 +1,46 @@
 {
   "activo": true,
-  "version": "0.0.0.40",
-  "titulo": "YA SALIÓ LA GRAN ACTUALIZACIÓN v0.0.0.40 (-20% · $3.99 USD)",
-  "texto": "Llegaron Zombis en el Cementerio nocturno, Oficinas a oscuras, Bomba Corporal 2v2/4v4, Combate libre, MP5, Desert Eagle y modelos nuevos de operadores. Aprovecha el -20% de Black Friday ($3.99 USD, menos de 80 pesos) hasta el 2 de diciembre antes de que suba de precio.",
+  "version": "0.0.0.41",
+  "titulo": "YA SALIÓ v0.0.0.41: LABORATORIO FÍSICO + TORMENTA REAL (-20% · $3.99)",
+  "texto": "Llegó el Laboratorio de pruebas a la Edición Completa: pon bandos y zombis, cámara lenta, 5 muros balísticos, arrastra cuerpos con estela de sangre real y revisa heridas en vivo (sangre en mL, arterias, fracturas y Estabilizar). Además: lluvia y rayos reales, nuevo sensor bodycam y más FPS en 1080p. Últimas 48 h a $3.99 USD (-20% hasta el 2 dic).",
   "boton": "Ver Completa (-20%)",
   "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha",
   "en": {
-    "titulo": "HUGE UPDATE v0.0.0.40 IS LIVE (-20% · $3.99 USD)",
-    "texto": "Midnight Cemetery Zombies, Abandoned Offices blackout, Body Bomb 2v2/4v4, Free-for-All, MP5, Desert Eagle, and brand-new operator models just landed. Grab -20% Off ($3.99 USD) through Dec 2 before the price increases.",
+    "titulo": "v0.0.0.41 IS LIVE: PHYSICS LAB + REAL STORM (-20% · $3.99)",
+    "texto": "The Full Edition just got a Physics & Forensic Sandbox Lab: spawn factions & zombies, slow-mo, 5 ballistic walls, drag fallen bodies leaving real blood trails, and inspect live blood loss (mL, arteries, fractures & Stabilize). Plus real rain & lightning, new bodycam sensor, and smoother 1080p FPS. Final 48h at $3.99 (-20% through Dec 2).",
     "boton": "Get Full Edition (-20%)"
   },
   "demo": {
     "activo": true,
-    "titulo": "GRAN ACTUALIZACIÓN v0.0.0.40 (-20% · $3.99 USD)",
-    "texto": "Ya tienes los nuevos modelos de operadores, tiroteos más vivos e impactos reales en la demo. En la Edición Completa acaban de llegar Zombis en el Cementerio, Oficinas a oscuras, Bomba Corporal, Combate libre, MP5 y Desert Eagle. Aprovecha $3.99 USD hasta el 2 dic antes de que suba de precio.",
+    "titulo": "NUEVO v0.0.0.41: LABORATORIO Y TORMENTA EN LA COMPLETA (-20%)",
+    "texto": "Ya tienes el nuevo sensor bodycam, más rendimiento en 1080p y descarga limpia en .zip en la Demo. En la Edición Completa acaba de llegar el Laboratorio físico (arrastre con rastro de sangre, heridas en mL, bandos, zombis y cámara lenta) + tormenta real y 4 mapas. Últimas 48 h a $3.99 USD hasta el 2 dic.",
     "boton": "Desbloquear Completa ($3.99)",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "HUGE UPDATE v0.0.0.40 (-20% · $3.99 USD)",
-      "texto": "New operator models, smarter gunfights, and real material impacts are now in the demo. The Full Edition just added Midnight Cemetery Zombies, Blackout Offices, Body Bomb, Free-for-All, MP5 & Desert Eagle. Grab Early Access at $3.99 through Dec 2 before the price rises.",
+      "titulo": "NEW v0.0.0.41: SANDBOX LAB & REAL STORM IN FULL EDITION (-20%)",
+      "texto": "The Demo now has the new bodycam sensor, smoother 1080p performance, and clean .zip downloads. The Full Edition just launched the Physics Sandbox Lab (body dragging with blood trails, live mL blood-loss readout, factions, zombies & slow-mo) + real storms and 4 maps. Final 48h at $3.99 through Dec 2.",
       "boton": "Unlock Full Edition ($3.99)"
     }
   },
   "completa": {
     "activo": true,
-    "titulo": "Ya salió v0.0.0.40 · Gracias por entrar temprano",
-    "texto": "Bienvenido a la actualización más grande de FLOW FIRE: Cementerio nocturno, Oficinas a oscuras, Supervivencia Zombis, Bomba Corporal, Combate libre, MP5, Desert Eagle y operadores nuevos. Esto apenas comienza — si te gustó, una calificación o comentario en itch.io nos ayuda muchísimo a seguir creciendo.",
+    "titulo": "v0.0.0.41 EN VIVO · Laboratorio físico + Tormenta real",
+    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya puedes entrar al Laboratorio (Fase 1): arrastra cuerpos con estela de sangre, revisa pérdida en mL/s, fracturas y estabiliza heridos, prueba 5 muros balísticos, cámara lenta y apagón real — además de lluvia y rayos en vivo. Si te gustó, una calificación o comentario en itch.io nos ayuda muchísimo.",
     "boton": "Calificar en itch.io",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/rate",
     "en": {
-      "titulo": "v0.0.0.40 is LIVE · Thanks for backing early",
-      "texto": "Welcome to FLOW FIRE's biggest update yet: Midnight Cemetery, Blackout Offices, Zombie Survival, Body Bomb, Free-for-All, MP5, Desert Eagle & new operator models. We're just getting started — a quick rating or comment on itch.io helps a ton.",
+      "titulo": "v0.0.0.41 LIVE · Physics Sandbox Lab + Real Storm",
+      "texto": "Thanks for backing FLOW FIRE early. Jump into the new Sandbox Lab (Phase 1): drag fallen bodies leaving blood trails, inspect live mL/s bleeding & fractures, stabilize wounded subjects, test 5 ballistic walls, slow-mo and real blackouts — plus real rain & lightning. A quick rating or comment on itch.io helps a ton.",
       "boton": "Rate on itch.io"
     }
   },
   "versiones": [
+    {
+      "ver": "0.0.0.41",
+      "edicion": "AMBAS",
+      "resumen": "Nuevo sensor de bodycam más natural, lente al 50% de costo GPU, optimización 1080p, correcciones de estabilidad al cambiar de mapa y descarga en .zip para Windows. En la Completa: Laboratorio de pruebas (Fase 1) con arrastre de cuerpos con mano real y rastro orgánico de sangre, ficha de heridas en vivo (mL, arterias, fracturas y Estabilizar), bandos vs. zombis, cámara lenta, 5 muros balísticos y apagón real + tormenta con lluvia y rayos reales.",
+      "en": "More natural bodycam sensor, 50% cheaper lens GPU cost, 1080p optimization, map-switch stability fixes, and proper Windows .zip packaging. In the Full Edition: Sandbox Lab (Phase 1) with physical body dragging and organic blood trails, live injury readout (mL, arteries, fractures & Stabilize), faction & zombie battles, slow-mo, 5 ballistic walls, real blackout, plus real storm rain and lightning."
+    },
     {
       "ver": "0.0.0.40",
       "edicion": "AMBAS",
@@ -58,30 +64,6 @@
       "edicion": "AMBAS",
       "resumen": "Cada disparo pega más duro en las tres armas, reaccionan a donde les pegas y a veces ni así caen, la sangre se queda en el piso, pantallas de carga nuevas y regresas directo al lobby al terminar. En la completa eliges la luz antes de entrar.",
       "en": "Every shot hits harder on all three guns, they react to where you hit them and sometimes don't go down at all, blood stays on the floor, new loading screens and you go straight back to the lobby after a match. In the Full Edition you pick the light before going in."
-    },
-    {
-      "ver": "0.0.0.35",
-      "resumen": "Nuevo modo Contacto directo (equipos de 2 contra 2 y 4 contra 4 con dron), polvo en cada balazo, caídas más reales, bots más listos que ya no se atoran, armas del lobby más reales y pestaña Novedades.",
-      "en": "New Direct Contact mode (team matches, 2v2 and 4v4, with a drone), dust on every shot, more real falls, smarter bots that don't get stuck, more real-looking guns in the lobby and a News tab.",
-      "edicion": "COMPLETA"
-    },
-    {
-      "ver": "0.0.0.34",
-      "resumen": "Se ve más real, los bots son más listos, lobby nuevo, armería con granada y la luz de La Casona cambia en cada partida.",
-      "en": "Looks more real, smarter bots, a new lobby, an armory with a grenade and La Casona's light changes every match.",
-      "edicion": "COMPLETA"
-    },
-    {
-      "ver": "0.0.0.33",
-      "resumen": "Recarga de escopeta mejorada, partidas de equipos más parejas y subes escaleras sin atorarte.",
-      "en": "Better shotgun reload, fairer team matches and no more getting stuck on stairs.",
-      "edicion": "AMBAS"
-    },
-    {
-      "ver": "0.0.0.32",
-      "resumen": "Las cosas se rompen, el humo del tiroteo se queda en el aire, ventanas que se rompen y los bots hablan.",
-      "en": "Things break, gunfire smoke hangs in the air, windows shatter and the bots talk.",
-      "edicion": "AMBAS"
     }
   ]
 }
