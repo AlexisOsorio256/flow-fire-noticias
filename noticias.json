@@ -1,40 +1,46 @@
 {
   "activo": true,
-  "version": "0.0.0.41",
-  "titulo": "YA SALIÓ v0.0.0.41: LABORATORIO FÍSICO + TORMENTA REAL (-20% · $3.99)",
-  "texto": "Llegó el Laboratorio de pruebas a la Edición Completa: pon bandos y zombis, cámara lenta, 5 muros balísticos, arrastra cuerpos con estela de sangre real y revisa heridas en vivo (sangre en mL, arterias, fracturas y Estabilizar). Además: lluvia y rayos reales, nuevo sensor bodycam y más FPS en 1080p. Últimas 48 h a $3.99 USD (-20% hasta el 2 dic).",
+  "version": "0.0.0.42",
+  "titulo": "YA SALIÓ v0.0.0.42: ZOMBIS 2K CON CAÍDAS REALES + LAB HÚMEDO (-20% · $3.99)",
+  "texto": "Los zombis ahora tienen piel 2K realista, caen con física real y ya los puedes arrastrar en el Laboratorio con charcos y estelas de sangre húmeda. Además: La Casona corre fluida a 51+ fps en 1080p, audio 100% real en todo el juego y descarga 108 MB más ligera. Últimas 48 h a $3.99 USD (-20% hasta el 2 dic 12:00 CDMX).",
   "boton": "Ver Completa (-20%)",
   "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha",
   "en": {
-    "titulo": "v0.0.0.41 IS LIVE: PHYSICS LAB + REAL STORM (-20% · $3.99)",
-    "texto": "The Full Edition just got a Physics & Forensic Sandbox Lab: spawn factions & zombies, slow-mo, 5 ballistic walls, drag fallen bodies leaving real blood trails, and inspect live blood loss (mL, arteries, fractures & Stabilize). Plus real rain & lightning, new bodycam sensor, and smoother 1080p FPS. Final 48h at $3.99 (-20% through Dec 2).",
+    "titulo": "v0.0.0.42 IS LIVE: 2K RAGDOLL ZOMBIES + WET LAB BLOOD (-20% · $3.99)",
+    "texto": "Zombies now feature 2K realistic skin, full ragdoll physics, and can be dragged in the Lab leaving wet blood pools and trails. Plus: smooth 51+ FPS Manor at 1080p, 100% real audio across the game, and a 108 MB lighter download. Final 48h at $3.99 USD (-20% through Dec 2).",
     "boton": "Get Full Edition (-20%)"
   },
   "demo": {
     "activo": true,
-    "titulo": "NUEVO v0.0.0.41: LABORATORIO Y TORMENTA EN LA COMPLETA (-20%)",
-    "texto": "Ya tienes el nuevo sensor bodycam, más rendimiento en 1080p y descarga limpia en .zip en la Demo. En la Edición Completa acaba de llegar el Laboratorio físico (arrastre con rastro de sangre, heridas en mL, bandos, zombis y cámara lenta) + tormenta real y 4 mapas. Últimas 48 h a $3.99 USD hasta el 2 dic.",
+    "titulo": "NUEVO v0.0.0.42: COMBATE MÁS FLUIDO Y AUDIO REAL · COMPLETA -20% ($3.99)",
+    "texto": "La Demo se actualizó con movimientos más limpios, audio 100% real y descarga más ligera. En la Edición Completa ya están los Zombis 2K con física real arrastrables en el Laboratorio, sangre húmeda, 4 mapas (La Casona a 51+ fps) y tormentas reales. Últimas 48 h a $3.99 USD hasta el 2 dic.",
     "boton": "Desbloquear Completa ($3.99)",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "NEW v0.0.0.41: SANDBOX LAB & REAL STORM IN FULL EDITION (-20%)",
-      "texto": "The Demo now has the new bodycam sensor, smoother 1080p performance, and clean .zip downloads. The Full Edition just launched the Physics Sandbox Lab (body dragging with blood trails, live mL blood-loss readout, factions, zombies & slow-mo) + real storms and 4 maps. Final 48h at $3.99 through Dec 2.",
+      "titulo": "NEW v0.0.0.42: SMOOTHER FIGHTS & REAL AUDIO · FULL EDITION -20% ($3.99)",
+      "texto": "The Demo just updated with smoother combat transitions, 100% real audio, and a lighter download. The Full Edition adds 2K ragdoll Zombies you can drag in the Physics Lab, wet blood trails, 4 maps (51+ FPS Manor), and real storms. Final 48h at $3.99 through Dec 2.",
       "boton": "Unlock Full Edition ($3.99)"
     }
   },
   "completa": {
     "activo": true,
-    "titulo": "v0.0.0.41 EN VIVO · Laboratorio físico + Tormenta real",
-    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya puedes entrar al Laboratorio (Fase 1): arrastra cuerpos con estela de sangre, revisa pérdida en mL/s, fracturas y estabiliza heridos, prueba 5 muros balísticos, cámara lenta y apagón real — además de lluvia y rayos en vivo. Si te gustó, una calificación o comentario en itch.io nos ayuda muchísimo.",
+    "titulo": "v0.0.0.42 EN VIVO · Zombis 2K, Laboratorio húmedo y 51+ fps",
+    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya tienes Zombis 2K con caídas reales arrastrables en el Laboratorio, charcos y estelas de sangre húmeda, La Casona estable a 51+ fps, audio 100% real y 108 MB menos de descarga (retiramos Combate libre para enfocarnos en los 5 modos clave). Si te gustó, califícanos en itch.io.",
     "boton": "Calificar en itch.io",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/rate",
     "en": {
-      "titulo": "v0.0.0.41 LIVE · Physics Sandbox Lab + Real Storm",
-      "texto": "Thanks for backing FLOW FIRE early. Jump into the new Sandbox Lab (Phase 1): drag fallen bodies leaving blood trails, inspect live mL/s bleeding & fractures, stabilize wounded subjects, test 5 ballistic walls, slow-mo and real blackouts — plus real rain & lightning. A quick rating or comment on itch.io helps a ton.",
+      "titulo": "v0.0.0.42 LIVE · 2K Ragdoll Zombies, Wet Lab Blood & 51+ FPS",
+      "texto": "Thanks for backing FLOW FIRE early. Jump in for 2K ragdoll Zombies you can drag in the Lab, wet blood pools and trails, smooth 51+ FPS Manor, 100% real audio, and a 108 MB lighter build (we removed Free-for-All to focus on the 5 core modes). A quick rating on itch.io helps a ton.",
       "boton": "Rate on itch.io"
     }
   },
   "versiones": [
+    {
+      "ver": "0.0.0.42",
+      "edicion": "AMBAS",
+      "resumen": "Combate más fluido sin parpadeos en brazos al apuntar, audio 100% real en todo el juego y descarga 108 MB más ligera. En la Completa: zombis con piel 2K realista y física real al caer (ya arrastrables en el Laboratorio), sangre del Laboratorio con charcos y estelas húmedas con brillo real, La Casona estable a 51+ fps en 1080p y retiro de Combate libre para enfocar los 5 modos clave.",
+      "en": "Smoother combat with zero arm flicker while aiming, 100% real audio across the game, and a 108 MB lighter download. In the Full Edition: 2K realistic-skin zombies with full ragdoll physics (now draggable in the Lab), wet glossy blood pools and trails in the Lab, smooth 51+ FPS Manor at 1080p, and Free-for-All removed to focus on the 5 core modes."
+    },
     {
       "ver": "0.0.0.41",
       "edicion": "AMBAS",
