@@ -1,51 +1,57 @@
 {
   "activo": true,
-  "version": "0.0.0.42",
-  "titulo": "YA SALIÓ v0.0.0.42: ZOMBIS 2K CON CAÍDAS REALES + LAB HÚMEDO (-20% · $3.99)",
-  "texto": "Los zombis ahora tienen piel 2K realista, caen con física real y ya los puedes arrastrar en el Laboratorio con charcos y estelas de sangre húmeda. Además: La Casona corre fluida a 51+ fps en 1080p, audio 100% real en todo el juego y descarga 108 MB más ligera. Últimas 48 h a $3.99 USD (-20% hasta el 2 dic 12:00 CDMX).",
+  "version": "0.0.0.43",
+  "titulo": "YA SALIÓ v0.0.0.43: LABORATORIO RENOVADO + PRUEBA EN LA DEMO (-20%)",
+  "texto": "El Laboratorio dio un salto enorme: catálogo visual con objetos nuevos (gel balístico, barril explosivo, C4, Claymore y muros), Vista Médica 3D con huesos y órganos, torre de caída, repetir la cinta y sangre verde. Además, la Demo ahora incluye la Celda de pruebas 01 y ya tenemos Discord oficial. Últimas horas a $3.99 USD (-20% hasta el 2 dic).",
   "boton": "Ver Completa (-20%)",
   "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha",
   "en": {
-    "titulo": "v0.0.0.42 IS LIVE: 2K RAGDOLL ZOMBIES + WET LAB BLOOD (-20% · $3.99)",
-    "texto": "Zombies now feature 2K realistic skin, full ragdoll physics, and can be dragged in the Lab leaving wet blood pools and trails. Plus: smooth 51+ FPS Manor at 1080p, 100% real audio across the game, and a 108 MB lighter download. Final 48h at $3.99 USD (-20% through Dec 2).",
+    "titulo": "v0.0.0.43 IS LIVE: UPGRADED LAB + FREE LAB CELL IN DEMO (-20%)",
+    "texto": "The Physics Lab just got a massive upgrade: visual catalog with new toys (ballistic gel, explosive barrel, C4, Claymore & walls), interactive 3D Medical View with bones and organs, drop tower, slow-mo replay, and green blood. Plus, the Demo now includes Test Cell 01 and our official Discord is live. Final hours at $3.99 USD (-20% through Dec 2).",
     "boton": "Get Full Edition (-20%)"
   },
   "demo": {
     "activo": true,
-    "titulo": "NUEVO v0.0.0.42: COMBATE MÁS FLUIDO Y AUDIO REAL · COMPLETA -20% ($3.99)",
-    "texto": "La Demo se actualizó con movimientos más limpios, audio 100% real y descarga más ligera. En la Edición Completa ya están los Zombis 2K con física real arrastrables en el Laboratorio, sangre húmeda, 4 mapas (La Casona a 51+ fps) y tormentas reales. Últimas 48 h a $3.99 USD hasta el 2 dic.",
+    "titulo": "NUEVO v0.0.0.43: PRUEBA EL LABORATORIO GRATIS EN LA DEMO (-20%)",
+    "texto": "Ya puedes entrar gratis a la Celda de pruebas 01 desde la Demo con Glock, AK-47 y escopeta para probar heridas y arrastre. En la Edición Completa te espera la nave gigante con Vista Médica 3D, Zombis, gel balístico, explosivos, torre de caída y 4 mapas. Últimas horas a $3.99 USD hasta el 2 dic.",
     "boton": "Desbloquear Completa ($3.99)",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "NEW v0.0.0.42: SMOOTHER FIGHTS & REAL AUDIO · FULL EDITION -20% ($3.99)",
-      "texto": "The Demo just updated with smoother combat transitions, 100% real audio, and a lighter download. The Full Edition adds 2K ragdoll Zombies you can drag in the Physics Lab, wet blood trails, 4 maps (51+ FPS Manor), and real storms. Final 48h at $3.99 through Dec 2.",
+      "titulo": "NEW v0.0.0.43: TRY THE PHYSICS LAB FREE IN THE DEMO (-20%)",
+      "texto": "Jump into Test Cell 01 right inside the Free Demo with Glock, AK-47, and shotgun to test wounds and body dragging. Unlock the Full Edition for the main Lab bay with 3D Medical View, Zombies, ballistic gel, explosives, drop tower, and 4 maps. Final hours at $3.99 through Dec 2.",
       "boton": "Unlock Full Edition ($3.99)"
     }
   },
   "completa": {
     "activo": true,
-    "titulo": "v0.0.0.42 EN VIVO · Zombis 2K, Laboratorio húmedo y 51+ fps",
-    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya tienes Zombis 2K con caídas reales arrastrables en el Laboratorio, charcos y estelas de sangre húmeda, La Casona estable a 51+ fps, audio 100% real y 108 MB menos de descarga (retiramos Combate libre para enfocarnos en los 5 modos clave). Si te gustó, califícanos en itch.io.",
-    "boton": "Calificar en itch.io",
-    "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/rate",
+    "titulo": "v0.0.0.43 EN VIVO · Laboratorio Forense 2.0 + Discord oficial",
+    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya tienes el Laboratorio renovado con catálogo visual, Vista Médica 3D, gel balístico, barril explosivo, Claymore, C4, torre de caída, repetir la cinta y sangre verde, además de enemigos que reaccionan más natural al recibir disparos. Únete al Discord oficial desde el menú para proponer lo que sigue.",
+    "boton": "Unirse al Discord",
+    "enlace": "https://discord.gg/7YfuVn6ex",
     "en": {
-      "titulo": "v0.0.0.42 LIVE · 2K Ragdoll Zombies, Wet Lab Blood & 51+ FPS",
-      "texto": "Thanks for backing FLOW FIRE early. Jump in for 2K ragdoll Zombies you can drag in the Lab, wet blood pools and trails, smooth 51+ FPS Manor, 100% real audio, and a 108 MB lighter build (we removed Free-for-All to focus on the 5 core modes). A quick rating on itch.io helps a ton.",
-      "boton": "Rate on itch.io"
+      "titulo": "v0.0.0.43 LIVE · Forensic Lab 2.0 + Official Discord",
+      "texto": "Thanks for backing FLOW FIRE early. Jump into the upgraded Lab with the new visual catalog, interactive 3D Medical View, ballistic gel, explosive barrels, Claymore, C4, drop tower, replay tape, and green blood, plus more natural hit reactions. Join our official Discord from the menu to help shape what comes next.",
+      "boton": "Join Discord"
     }
   },
   "versiones": [
     {
+      "ver": "0.0.0.43",
+      "edicion": "AMBAS",
+      "resumen": "Enemigos que reaccionan más natural al recibir disparos (incluyendo agarrarse la herida), botón de Discord oficial en el menú y nueva Celda de pruebas 01 gratis en la Demo con Glock, AK-47 y escopeta. En la Completa: Laboratorio renovado con catálogo visual, Vista Médica 3D interactiva, Rayos X, gel balístico con esqueleto interno, barril explosivo, Claymore, C4, torre de caída, repetir la cinta y sangre verde.",
+      "en": "More natural enemy reactions when shot (including clutching wounds), official Discord button right in the menu, and a new free Test Cell 01 inside the Demo with Glock, AK-47, and shotgun. In the Full Edition: upgraded Lab with visual catalog, interactive 3D Medical View, X-ray, ballistic gel with internal skeleton, explosive barrel, Claymore, C4, drop tower, slow-mo replay, and green blood."
+    },
+    {
       "ver": "0.0.0.42",
       "edicion": "AMBAS",
-      "resumen": "Combate más fluido sin parpadeos en brazos al apuntar, audio 100% real en todo el juego y descarga 108 MB más ligera. En la Completa: zombis con piel 2K realista y física real al caer (ya arrastrables en el Laboratorio), sangre del Laboratorio con charcos y estelas húmedas con brillo real, La Casona estable a 51+ fps en 1080p y retiro de Combate libre para enfocar los 5 modos clave.",
-      "en": "Smoother combat with zero arm flicker while aiming, 100% real audio across the game, and a 108 MB lighter download. In the Full Edition: 2K realistic-skin zombies with full ragdoll physics (now draggable in the Lab), wet glossy blood pools and trails in the Lab, smooth 51+ FPS Manor at 1080p, and Free-for-All removed to focus on the 5 core modes."
+      "resumen": "Combate más fluido sin tirones en los brazos al apuntar, sonidos reales en todo el juego y descarga más ligera. En la Completa: zombis con aspecto mucho más real que caen con peso de verdad (ya puedes arrastrarlos en el Laboratorio), sangre húmeda con charcos y rastros reales en el Laboratorio, La Casona mucho más fluida y retiro de Combate libre para enfocarnos en los 5 modos principales.",
+      "en": "Smoother fights with cleaner arm movement while aiming, real audio across the whole game, and a lighter download. In the Full Edition: far more realistic zombies with natural ragdoll falls you can drag in the Lab, glossy wet blood pools and trails, much smoother performance in the Manor, and Free-for-All removed to focus on the 5 core modes."
     },
     {
       "ver": "0.0.0.41",
       "edicion": "AMBAS",
-      "resumen": "Nuevo sensor de bodycam más natural, lente al 50% de costo GPU, optimización 1080p, correcciones de estabilidad al cambiar de mapa y descarga en .zip para Windows. En la Completa: Laboratorio de pruebas (Fase 1) con arrastre de cuerpos con mano real y rastro orgánico de sangre, ficha de heridas en vivo (mL, arterias, fracturas y Estabilizar), bandos vs. zombis, cámara lenta, 5 muros balísticos y apagón real + tormenta con lluvia y rayos reales.",
-      "en": "More natural bodycam sensor, 50% cheaper lens GPU cost, 1080p optimization, map-switch stability fixes, and proper Windows .zip packaging. In the Full Edition: Sandbox Lab (Phase 1) with physical body dragging and organic blood trails, live injury readout (mL, arteries, fractures & Stabilize), faction & zombie battles, slow-mo, 5 ballistic walls, real blackout, plus real storm rain and lightning."
+      "resumen": "Cámara corporal con imagen más natural, juego más fluido y correcciones al cambiar de mapa. En la Completa: llegó el Laboratorio de pruebas con arrastre de cuerpos dejando rastro de sangre, ficha de heridas en vivo con opción de Estabilizar, bandos contra zombis, cámara lenta, muros balísticos, apagón real y tormentas con lluvia y relámpagos.",
+      "en": "More natural bodycam image, smoother performance, and map-switch stability fixes. In the Full Edition: launched the Physics Sandbox Lab with body dragging and blood trails, live injury readout with Stabilize, faction vs. zombie fights, slow-mo, ballistic walls, real blackouts, plus storms with real rain and lightning."
     },
     {
       "ver": "0.0.0.40",
