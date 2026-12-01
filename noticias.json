@@ -1,37 +1,37 @@
 {
   "activo": true,
   "version": "0.0.0.44",
-  "titulo": "YA SALIÓ v0.0.0.44: REACCIONES REALES AL DISPARO + EXPLOSIONES PULIDAS (-20%)",
-  "texto": "Los enemigos ahora reaccionan según dónde les pega la bala y la inercia que traían: tropiezan, pelean por el equilibrio antes de caer y las explosiones de granada, C4, barriles y Claymore lanzan cuerpos y zombis desde los pies con humo y fuego reales. Laboratorio más limpio, letras legibles y Demo con Celda de pruebas 01. Últimas horas a $3.99 USD (-20% hasta el 2 dic).",
-  "boton": "Ver Completa (-20%)",
+  "titulo": "PRÓXIMAMENTE EN EL LAB: PRENSA 50T, DESMEMBRAMIENTO Y PATREON (-20% ÚLTIMAS HORAS)",
+  "texto": "v0.0.0.44 ya está en vivo y ya estamos cocinando el salto más brutal del Laboratorio: Prensa Hidráulica 50T, desmembramiento con escopeta/.50AE y explosiones, chorro arterial, vidrio que estalla en fragmentos, agarre en vivo y nueva Sala Clínica. Además ya abrió nuestro Patreon oficial para builds experimentales anticipadas. Últimas horas de Completa a $3.99 USD (-20% hasta el 2 dic, incluye todas las futuras actualizaciones).",
+  "boton": "Desbloquear Completa ($3.99)",
   "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha",
   "en": {
-    "titulo": "v0.0.0.44 IS LIVE: PHYSICS HIT REACTIONS + UNIFIED BLASTS (-20%)",
-    "texto": "Enemies now react to where the bullet hits and the momentum they were carrying: they stumble, fight for balance before collapsing, and grenades, C4, barrels, and Claymores launch both shooters and zombies from the feet with real fire and smoke. Cleaner Lab, readable text, and Demo Test Cell 01 included. Final hours at $3.99 USD (-20% through Dec 2).",
-    "boton": "Get Full Edition (-20%)"
+    "titulo": "COMING NEXT TO THE LAB: 50T PRESS, DISMEMBERMENT & PATREON (-20% FINAL HOURS)",
+    "texto": "v0.0.0.44 is live and our biggest Lab leap yet is already in the works: a 50-Ton Hydraulic Press, 12ga/.50AE & blast dismemberment, arterial blood spray, shattering glass shards, live body grab, and the new Clinical Room. Official Patreon is now open for early experimental Lab builds. Final hours at $3.99 USD (-20% through Dec 2, all future updates included).",
+    "boton": "Get Full Edition ($3.99)"
   },
   "demo": {
     "activo": true,
-    "titulo": "NUEVO v0.0.0.44: PRUEBA LAS NUEVAS CAÍDAS Y HERIDAS GRATIS (-20%)",
-    "texto": "Prueba las nuevas reacciones al disparo y caídas físicas gratis en Casa de tiro y en la Celda de pruebas 01 con Glock, AK-47 y escopeta. En la Edición Completa te espera el Laboratorio gigante con Vista Médica 3D, Rayos X, gel balístico, C4, Claymore, torre de caída, Zombis y 4 mapas. Últimas horas a $3.99 USD hasta el 2 dic.",
+    "titulo": "ÚLTIMAS HORAS A $3.99 · LO QUE VIENE AL LAB: PRENSA 50T Y DESMEMBRAMIENTO",
+    "texto": "Prueba gratis Casa de tiro y la Celda 01. En la Edición Completa ya tienes el Laboratorio gigante, Vista Médica 3D, Rayos X, C4, Claymore, Zombis y 4 mapas — y en la próxima actualización llegan la Prensa Hidráulica 50T, desmembramiento, vidrio rompible, agarre en vivo y Sala Clínica. Asegura tu copia hoy a $3.99 USD (-20% hasta el 2 dic, pago único con todas las futuras actualizaciones incluidas).",
     "boton": "Desbloquear Completa ($3.99)",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "NEW v0.0.0.44: TEST THE NEW HIT REACTIONS & FALLS FREE (-20%)",
-      "texto": "Try the new physics hit reactions and falls for free in Shoot House and Lab Test Cell 01 with Glock, AK-47, and shotgun. Unlock the Full Edition for the main Lab bay with 3D Medical View, X-Ray, ballistic gel, C4, Claymore, drop tower, Zombies, and 4 maps. Final hours at $3.99 through Dec 2.",
+      "titulo": "FINAL HOURS AT $3.99 · NEXT IN THE LAB: 50T PRESS & DISMEMBERMENT",
+      "texto": "Try Shoot House and Test Cell 01 free. Full Edition unlocks the full Lab bay, 3D Medical View, X-Ray, C4, Claymore, Zombies, and 4 maps — plus our next update brings the 50-Ton Hydraulic Press, dismemberment, shattering glass, live body grab, and the Clinical Room. Lock it in now at $3.99 USD (-20% through Dec 2, one-time purchase with every future update included).",
       "boton": "Unlock Full Edition ($3.99)"
     }
   },
   "completa": {
     "activo": true,
-    "titulo": "v0.0.0.44 EN VIVO · Reacciones al disparo, explosiones y Lab pulido",
-    "texto": "Gracias por apoyar FLOW FIRE temprano. Esta versión renueva por completo cómo reaccionan los cuerpos a cada bala y explosión, limpia la cámara libre sin brazos, mejora la lectura de todos los menús, el vidrio transparente y el gel balístico. Pásate al Discord oficial para proponer qué probamos o pulimos en la siguiente.",
-    "boton": "Unirse al Discord",
-    "enlace": "https://discord.gg/7YfuVn6ex",
+    "titulo": "PRÓXIMAMENTE: PRENSA 50T + DESMEMBRAMIENTO · PATREON OFICIAL YA ABIERTO",
+    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya estamos trabajando en el salto más loco del Laboratorio: Prensa Hidráulica 50T, desmembramiento con escopeta/.50AE y explosiones, chorro arterial, vidrio en fragmentos, agarre en vivo y Sala Clínica. Ya abrimos Patreon oficial para probar builds experimentales antes que nadie, votar el próximo juguete del Lab y tener rol VIP en Discord.",
+    "boton": "Ver Patreon (Builds VIP)",
+    "enlace": "https://www.patreon.com/c/FlowFire",
     "en": {
-      "titulo": "v0.0.0.44 LIVE · Physics Hit Reactions, Unified Blasts & Polished Lab",
-      "texto": "Thanks for backing FLOW FIRE early. This update overhauls how bodies react to every shot and blast, cleans up free-cam with no arms on screen, sharpens all menu text, transparent glass, and ballistic gel. Drop into our official Discord to tell us what to test or polish next.",
-      "boton": "Join Discord"
+      "titulo": "COMING NEXT: 50T PRESS + DISMEMBERMENT · OFFICIAL PATREON NOW LIVE",
+      "texto": "Thanks for backing FLOW FIRE early. We are already building the craziest Lab upgrade yet: 50-Ton Hydraulic Press, 12ga/.50AE & blast dismemberment, arterial spray, shattering glass shards, live body grab, and the new Clinical Room. Our official Patreon is now live for early experimental Lab builds, exclusive polls on what toy comes next, and a VIP Discord role.",
+      "boton": "Join Patreon (Early Builds)"
     }
   },
   "versiones": [
