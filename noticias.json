@@ -2,14 +2,14 @@
   "activo": true,
   "version": "0.0.0.45",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
-  "titulo": "YA LLEGÓ v0.0.0.45: PRENSA 50T, FRACTURA 3D, MANOS LIBRES Y SALA CLÍNICA",
-  "texto": "El mayor salto del Laboratorio ya está vivo: Prensa Hidráulica 50T, cráteres y muros de concreto y madera que se fracturan en escombros reales, lanzamiento de cuerpos y objetos con manos libres [4], vidrio en fragmentos, chorro arterial, Taser X26P, enfermeros que retiran cuerpos y cámara limpia para grabar. Únete al Discord oficial para votar el próximo juguete del Lab.",
-  "boton": "Entrar al Discord (Votar próximo juguete)",
+  "titulo": "EN EL HORNO (PRÓXIMO SALTO): RAGDOLL ACTIVO, GORE BRUTAL Y MUROS REVENTANDO",
+  "texto": "Estamos reconstruyendo a fondo un solo sistema unificado de ragdoll vivo, gore visceral y destrucción 3D para TODO el juego (Lab, Bodycam y Zombis): cuerpos atravesando muros de concreto con varillas, reacciones por zona de impacto, chorros arteriales y desmembramiento con peso real. Entra al Discord oficial para ver avances crudos del estudio y votar qué empujamos primero.",
+  "boton": "Ver avances y votar en Discord",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "v0.0.0.45 IS LIVE: 50T PRESS, 3D FRACTURE, BARE HANDS & CLINICAL ROOM",
-    "texto": "Our biggest Lab overhaul is live: 50-Ton Hydraulic Press, floor craters and breakable concrete & wood walls with physical 3D debris, bare-hand body and prop throws [4], shattering glass, arterial spray, Taser X26P, automatic medics who haul bodies out, and clean camera mode. Join the official Discord to vote on the next Lab toy.",
-    "boton": "Join Discord (Vote Next Toy)"
+    "titulo": "FROM THE STUDIO (COMING NEXT): ACTIVE RAGDOLLS, BRUTAL GORE & WALL BREACHING",
+    "texto": "We are pushing a single unified active ragdoll, visceral gore, and 3D destruction system across the ENTIRE game (Sandbox Lab, Bodycam firefights, and Zombies): bodies smashing clean through concrete rebar walls, live hit-zone reactions, arterial spray, and heavy dismemberment. Jump into the official Discord for raw studio sneak peeks and vote on what we push next.",
+    "boton": "See Sneak Peeks & Vote on Discord"
   },
   "demo": {
     "activo": true,
