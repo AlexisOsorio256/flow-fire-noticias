@@ -1,40 +1,53 @@
 {
   "activo": true,
-  "version": "0.0.0.44",
-  "titulo": "PRÓXIMAMENTE EN EL LAB: PRENSA 50T, DESMEMBRAMIENTO Y PATREON (-20% ÚLTIMAS HORAS)",
-  "texto": "v0.0.0.44 ya está en vivo y ya estamos cocinando el salto más brutal del Laboratorio: Prensa Hidráulica 50T, desmembramiento con escopeta/.50AE y explosiones, chorro arterial, vidrio que estalla en fragmentos, agarre en vivo y nueva Sala Clínica. Además ya abrió nuestro Patreon oficial para builds experimentales anticipadas. Últimas horas de Completa a $3.99 USD (-20% hasta el 2 dic, incluye todas las futuras actualizaciones).",
-  "boton": "Desbloquear Completa ($3.99)",
-  "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha",
+  "version": "0.0.0.45",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
+  "titulo": "YA LLEGÓ v0.0.0.45: PRENSA 50T, FRACTURA 3D, MANOS LIBRES Y SALA CLÍNICA",
+  "texto": "El mayor salto del Laboratorio ya está vivo: Prensa Hidráulica 50T, cráteres y muros de concreto y madera que se fracturan en escombros reales, lanzamiento de cuerpos y objetos con manos libres, vidrio en fragmentos, chorro arterial, Taser X26P, enfermeros que retiran cuerpos y cámara limpia para grabar. Únete al Discord oficial para votar el próximo juguete del Lab.",
+  "boton": "Entrar al Discord (Encuestas)",
+  "enlace": "https://discord.gg/7YfuVn6ex",
   "en": {
-    "titulo": "COMING NEXT TO THE LAB: 50T PRESS, DISMEMBERMENT & PATREON (-20% FINAL HOURS)",
-    "texto": "v0.0.0.44 is live and our biggest Lab leap yet is already in the works: a 50-Ton Hydraulic Press, 12ga/.50AE & blast dismemberment, arterial blood spray, shattering glass shards, live body grab, and the new Clinical Room. Official Patreon is now open for early experimental Lab builds. Final hours at $3.99 USD (-20% through Dec 2, all future updates included).",
-    "boton": "Get Full Edition ($3.99)"
+    "titulo": "v0.0.0.45 IS LIVE: 50T PRESS, 3D FRACTURE, BARE HANDS & CLINICAL ROOM",
+    "texto": "Our biggest Lab leap is now live: 50-Ton Hydraulic Press, floor craters and breakable concrete and wood walls with real debris, bare-hand body and prop throws, shattering glass, arterial spray, Taser X26P, medics who drag bodies out, and clean camera mode. Join the official Discord to vote on the next Lab toy.",
+    "boton": "Join Discord (Vote Next Toy)"
   },
   "demo": {
     "activo": true,
-    "titulo": "ÚLTIMAS HORAS A $3.99 · LO QUE VIENE AL LAB: PRENSA 50T Y DESMEMBRAMIENTO",
-    "texto": "Prueba gratis Casa de tiro y la Celda 01. En la Edición Completa ya tienes el Laboratorio gigante, Vista Médica 3D, Rayos X, C4, Claymore, Zombis y 4 mapas — y en la próxima actualización llegan la Prensa Hidráulica 50T, desmembramiento, vidrio rompible, agarre en vivo y Sala Clínica. Asegura tu copia hoy a $3.99 USD (-20% hasta el 2 dic, pago único con todas las futuras actualizaciones incluidas).",
-    "boton": "Desbloquear Completa ($3.99)",
+    "id": "v45_launch_demo",
+    "popup": true,
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
+    "titulo": "v0.0.0.45 YA SALIÓ EN LA COMPLETA: PRENSA 50T, FRACTURA 3D Y ENFERMEROS",
+    "texto": "La Edición Completa acaba de recibir su mayor actualización: Prensa Hidráulica 50T, Rampa clínica 9 m, muros de concreto y madera destruibles, Taser X26P, enfermeros, gel balístico, C4, Claymore, Zombis y 4 mapas. Con esta versión el precio sube a $6.99 USD — aprovecha los últimos días a precio reducido en itch.io.",
+    "boton": "Desbloquear Completa en itch.io",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "FINAL HOURS AT $3.99 · NEXT IN THE LAB: 50T PRESS & DISMEMBERMENT",
-      "texto": "Try Shoot House and Test Cell 01 free. Full Edition unlocks the full Lab bay, 3D Medical View, X-Ray, C4, Claymore, Zombies, and 4 maps — plus our next update brings the 50-Ton Hydraulic Press, dismemberment, shattering glass, live body grab, and the Clinical Room. Lock it in now at $3.99 USD (-20% through Dec 2, one-time purchase with every future update included).",
-      "boton": "Unlock Full Edition ($3.99)"
+      "titulo": "v0.0.0.45 IS LIVE IN FULL EDITION: 50T PRESS, 3D FRACTURE & MEDICS",
+      "texto": "The Full Edition just got its biggest overhaul yet: 50-Ton Hydraulic Press, 9m Clinical Ramp, breakable concrete and wood walls, Taser X26P, medics, ballistic gel, C4, Claymore, Zombies, and 4 maps. With this release the base price moves up to $6.99 USD — grab it on itch.io before the permanent increase.",
+      "boton": "Unlock Full Edition on itch.io"
     }
   },
   "completa": {
     "activo": true,
-    "titulo": "PRÓXIMAMENTE: PRENSA 50T + DESMEMBRAMIENTO · PATREON OFICIAL YA ABIERTO",
-    "texto": "Gracias por apoyar FLOW FIRE temprano. Ya estamos trabajando en el salto más loco del Laboratorio: Prensa Hidráulica 50T, desmembramiento con escopeta/.50AE y explosiones, chorro arterial, vidrio en fragmentos, agarre en vivo y Sala Clínica. Ya abrimos Patreon oficial para probar builds experimentales antes que nadie, votar el próximo juguete del Lab y tener rol VIP en Discord.",
-    "boton": "Ver Patreon (Builds VIP)",
-    "enlace": "https://www.patreon.com/c/FlowFire",
+    "id": "v45_launch_full",
+    "popup": true,
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
+    "titulo": "GRACIAS POR JUGAR v0.0.0.45 · VOTA EL PRÓXIMO JUGUETE DEL LAB EN DISCORD",
+    "texto": "Ya está disponible la Prensa 50T, fractura 3D de muros, manos libres, Taser X26P, enfermeros y cámara limpia. La encuesta para elegir el próximo juguete del Laboratorio ya está abierta en nuestro Discord oficial — entra a votar y comparte tus mejores clips.",
+    "boton": "Votar en Discord (#polls)",
+    "enlace": "https://discord.gg/7YfuVn6ex",
     "en": {
-      "titulo": "COMING NEXT: 50T PRESS + DISMEMBERMENT · OFFICIAL PATREON NOW LIVE",
-      "texto": "Thanks for backing FLOW FIRE early. We are already building the craziest Lab upgrade yet: 50-Ton Hydraulic Press, 12ga/.50AE & blast dismemberment, arterial spray, shattering glass shards, live body grab, and the new Clinical Room. Our official Patreon is now live for early experimental Lab builds, exclusive polls on what toy comes next, and a VIP Discord role.",
-      "boton": "Join Patreon (Early Builds)"
+      "titulo": "THANKS FOR PLAYING v0.0.0.45 · VOTE FOR THE NEXT LAB TOY ON DISCORD",
+      "texto": "The 50T Hydraulic Press, 3D wall fracture, bare hands, Taser X26P, medics, and clean camera mode are now live. Our live poll to pick the next Lab toy is open in the official Discord — jump in to vote and drop your best clips.",
+      "boton": "Vote on Discord (#polls)"
     }
   },
   "versiones": [
+    {
+      "ver": "0.0.0.45",
+      "edicion": "AMBAS",
+      "resumen": "El mayor salto del Laboratorio: manos libres [4] para golpear, agarrar y lanzar cuerpos u objetos contra muros y vidrio; fractura 3D con escombros reales en pisos, concreto y madera; Prensa Hidráulica 50T con baliza real; Rampa clínica 9 m; Taser X26P; enfermeros que entran y retiran cuerpos; modo pánico; cámara limpia sin ojo de pez y Sala Clínica renovada. En la Demo: Celda 01 renovada en Sala Clínica con 3 blancos, manos libres, vidrio rompible, barril explosivo, cámara lenta y reinicio con R.",
+      "en": "Our biggest Lab overhaul yet: bare hands [4] to punch, grab, and hurl bodies or props through glass and walls; 3D fracture with real debris on floors, concrete, and wood; 50-Ton Hydraulic Press with live beacon; 9m Clinical Ramp; Taser X26P; medics that enter and drag bodies out; panic attitude; clean camera toggle; and the new Clinical Room. In the Demo: upgraded Test Cell 01 in the Clinical Room with 3 targets, bare hands, breakable glass, explosive barrel, slow-mo, and instant R reset."
+    },
     {
       "ver": "0.0.0.44",
       "edicion": "AMBAS",
@@ -64,24 +77,6 @@
       "edicion": "AMBAS",
       "resumen": "El mayor salto del juego: nuevos modelos realistas de operadores, enemigos que se asoman por esquinas, tienden emboscadas y se resisten antes de caer, impactos fieles a cada material, focos rompibles y reinicio rápido. En la Completa: Cementerio nocturno, Oficinas a oscuras, Supervivencia Zombis (3 criaturas), Bomba Corporal 2v2/4v4, Combate libre, cámara en vivo de aliados, MP5 y Desert Eagle.",
       "en": "Our biggest leap yet: new realistic operator models, enemies that peek corners, set ambushes and stumble before falling, material-accurate impacts, shootable lights, and instant restart. In the Full Edition: Midnight Cemetery, Blackout Offices, Zombie Survival (3 creatures), Body Bomb 2v2/4v4, Free-for-All, live ally bodycams, MP5 & Desert Eagle."
-    },
-    {
-      "ver": "0.0.0.38",
-      "edicion": "AMBAS",
-      "resumen": "Luz y cielo nuevos en los dos mapas, disparos con humo y chispas que reaccionan a la luz, lente más limpio, caídas y bots más humanos y las tres armas pulidas. En la completa, luz propia para Día, Tarde y Penumbra.",
-      "en": "New lighting and sky on both maps, shots with smoke and impacts that react to light, cleaner bodycam lens, more human bots and falls, and all three guns refined. In the Full Edition, dedicated lighting for Day, Sunset, and Night."
-    },
-    {
-      "ver": "0.0.0.37",
-      "edicion": "AMBAS",
-      "resumen": "Los cascos que salen volando ya caen y se quedan en el piso como de verdad, y la pestaña Novedades se lee mucho mejor.",
-      "en": "Helmets that fly off now fall and settle on the floor like the real thing, and the News tab is much easier to read."
-    },
-    {
-      "ver": "0.0.0.36",
-      "edicion": "AMBAS",
-      "resumen": "Cada disparo pega más duro en las tres armas, reaccionan a donde les pegas y a veces ni así caen, la sangre se queda en el piso, pantallas de carga nuevas y regresas directo al lobby al terminar. En la completa eliges la luz antes de entrar.",
-      "en": "Every shot hits harder on all three guns, they react to where you hit them and sometimes don't go down at all, blood stays on the floor, new loading screens and you go straight back to the lobby after a match. In the Full Edition you pick the light before going in."
     }
   ]
 }
