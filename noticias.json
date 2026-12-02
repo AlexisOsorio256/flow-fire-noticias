@@ -3,41 +3,41 @@
   "version": "0.0.0.45",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
   "titulo": "YA LLEGÓ v0.0.0.45: PRENSA 50T, FRACTURA 3D, MANOS LIBRES Y SALA CLÍNICA",
-  "texto": "El mayor salto del Laboratorio ya está vivo: Prensa Hidráulica 50T, cráteres y muros de concreto y madera que se fracturan en escombros reales, lanzamiento de cuerpos y objetos con manos libres, vidrio en fragmentos, chorro arterial, Taser X26P, enfermeros que retiran cuerpos y cámara limpia para grabar. Únete al Discord oficial para votar el próximo juguete del Lab.",
-  "boton": "Entrar al Discord (Encuestas)",
+  "texto": "El mayor salto del Laboratorio ya está vivo: Prensa Hidráulica 50T, cráteres y muros de concreto y madera que se fracturan en escombros reales, lanzamiento de cuerpos y objetos con manos libres [4], vidrio en fragmentos, chorro arterial, Taser X26P, enfermeros que retiran cuerpos y cámara limpia para grabar. Únete al Discord oficial para votar el próximo juguete del Lab.",
+  "boton": "Entrar al Discord (Votar próximo juguete)",
   "enlace": "https://discord.gg/7YfuVn6ex",
   "en": {
     "titulo": "v0.0.0.45 IS LIVE: 50T PRESS, 3D FRACTURE, BARE HANDS & CLINICAL ROOM",
-    "texto": "Our biggest Lab leap is now live: 50-Ton Hydraulic Press, floor craters and breakable concrete and wood walls with real debris, bare-hand body and prop throws, shattering glass, arterial spray, Taser X26P, medics who drag bodies out, and clean camera mode. Join the official Discord to vote on the next Lab toy.",
+    "texto": "Our biggest Lab overhaul is live: 50-Ton Hydraulic Press, floor craters and breakable concrete & wood walls with physical 3D debris, bare-hand body and prop throws [4], shattering glass, arterial spray, Taser X26P, automatic medics who haul bodies out, and clean camera mode. Join the official Discord to vote on the next Lab toy.",
     "boton": "Join Discord (Vote Next Toy)"
   },
   "demo": {
     "activo": true,
-    "id": "v45_launch_demo",
+    "id": "v45_launch_demo_v2",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
-    "titulo": "v0.0.0.45 YA SALIÓ EN LA COMPLETA: PRENSA 50T, FRACTURA 3D Y ENFERMEROS",
-    "texto": "La Edición Completa acaba de recibir su mayor actualización: Prensa Hidráulica 50T, Rampa clínica 9 m, muros de concreto y madera destruibles, Taser X26P, enfermeros, gel balístico, C4, Claymore, Zombis y 4 mapas. Con esta versión el precio sube a $6.99 USD — aprovecha los últimos días a precio reducido en itch.io.",
-    "boton": "Desbloquear Completa en itch.io",
+    "titulo": "¿TE GUSTÓ CELDA 01? DESBLOQUEA EL LAB COMPLETO (v0.0.0.45)",
+    "texto": "La Edición Completa desbloquea la Prensa Hidráulica 50T, Rampa 9 m, muros 3D de concreto y madera, Gel Balístico con esqueleto, C4, Claymore, Taser X26P, Enfermeros, Vista Médica 3D, Rayos X, Modo Zombis y 4 mapas. Pago único con todas las futuras actualizaciones incluidas. Sube de $3.99 a $6.99 USD al terminar esta ventana.",
+    "boton": "Desbloquear Completa en itch.io (-20%)",
     "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
     "en": {
-      "titulo": "v0.0.0.45 IS LIVE IN FULL EDITION: 50T PRESS, 3D FRACTURE & MEDICS",
-      "texto": "The Full Edition just got its biggest overhaul yet: 50-Ton Hydraulic Press, 9m Clinical Ramp, breakable concrete and wood walls, Taser X26P, medics, ballistic gel, C4, Claymore, Zombies, and 4 maps. With this release the base price moves up to $6.99 USD — grab it on itch.io before the permanent increase.",
-      "boton": "Unlock Full Edition on itch.io"
+      "titulo": "ENJOYING TEST CELL 01? UNLOCK THE FULL LAB (v0.0.0.45)",
+      "texto": "The Full Edition unlocks the 50-Ton Hydraulic Press, 9m Clinical Ramp, 3D breakable concrete & wood walls, Ballistic Gel with skeleton, C4, Claymore, Taser X26P, Auto Medics, 3D Medical View & X-Ray, Zombie Survival, and 4 maps. One-time purchase with every future update included. Moving from $3.99 to $6.99 USD after this launch window.",
+      "boton": "Unlock Full Edition on itch.io (-20%)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v45_launch_full",
+    "id": "v45_launch_full_v2",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v45_popup_banner.jpg",
-    "titulo": "GRACIAS POR JUGAR v0.0.0.45 · VOTA EL PRÓXIMO JUGUETE DEL LAB EN DISCORD",
-    "texto": "Ya está disponible la Prensa 50T, fractura 3D de muros, manos libres, Taser X26P, enfermeros y cámara limpia. La encuesta para elegir el próximo juguete del Laboratorio ya está abierta en nuestro Discord oficial — entra a votar y comparte tus mejores clips.",
+    "titulo": "BIENVENIDO A v0.0.0.45 · VOTA EL PRÓXIMO JUGUETE DEL LAB EN DISCORD",
+    "texto": "Ya tienes vivos la Prensa 50T, muros 3D destruibles, Manos Libres [4] con sprint al cargar, Taser X26P, enfermeros automáticos y cámara limpia. La encuesta para elegir el próximo juguete de v0.0.0.46 ya está abierta en Discord — entra a votar y comparte tus clips.",
     "boton": "Votar en Discord (#polls)",
     "enlace": "https://discord.gg/7YfuVn6ex",
     "en": {
-      "titulo": "THANKS FOR PLAYING v0.0.0.45 · VOTE FOR THE NEXT LAB TOY ON DISCORD",
-      "texto": "The 50T Hydraulic Press, 3D wall fracture, bare hands, Taser X26P, medics, and clean camera mode are now live. Our live poll to pick the next Lab toy is open in the official Discord — jump in to vote and drop your best clips.",
+      "titulo": "WELCOME TO v0.0.0.45 · VOTE FOR THE NEXT LAB TOY ON DISCORD",
+      "texto": "You now have the 50T Press, 3D breakable walls, Bare Hands [4] with sprint-carry, Taser X26P, automatic medics, and clean camera mode live. The live poll to pick the next v0.0.0.46 Lab toy is open on Discord — jump in to vote and drop your best clips.",
       "boton": "Vote on Discord (#polls)"
     }
   },
@@ -45,8 +45,8 @@
     {
       "ver": "0.0.0.45",
       "edicion": "AMBAS",
-      "resumen": "El mayor salto del Laboratorio: manos libres [4] para golpear, agarrar y lanzar cuerpos u objetos contra muros y vidrio; fractura 3D con escombros reales en pisos, concreto y madera; Prensa Hidráulica 50T con baliza real; Rampa clínica 9 m; Taser X26P; enfermeros que entran y retiran cuerpos; modo pánico; cámara limpia sin ojo de pez y Sala Clínica renovada. En la Demo: Celda 01 renovada en Sala Clínica con 3 blancos, manos libres, vidrio rompible, barril explosivo, cámara lenta y reinicio con R.",
-      "en": "Our biggest Lab overhaul yet: bare hands [4] to punch, grab, and hurl bodies or props through glass and walls; 3D fracture with real debris on floors, concrete, and wood; 50-Ton Hydraulic Press with live beacon; 9m Clinical Ramp; Taser X26P; medics that enter and drag bodies out; panic attitude; clean camera toggle; and the new Clinical Room. In the Demo: upgraded Test Cell 01 in the Clinical Room with 3 targets, bare hands, breakable glass, explosive barrel, slow-mo, and instant R reset."
+      "resumen": "El mayor salto del Laboratorio: manos libres [4] para golpear, cargar corriendo y lanzar cuerpos u objetos contra muros y vidrio; fractura 3D con escombros reales en pisos, concreto y madera; Prensa Hidráulica 50T con baliza real; Rampa clínica 9 m; Taser X26P; enfermeros automáticos que entran y retiran cuerpos; colocación libre en rampas y cajas; modo pánico; cámara limpia sin ojo de pez y Sala Clínica renovada. En la Demo: Celda 01 renovada en Sala Clínica con 3 blancos, manos libres, vidrio rompible, barril explosivo, cámara lenta y reinicio con R.",
+      "en": "Our biggest Lab overhaul yet: bare hands [4] to punch, sprint-carry, and hurl bodies or props through glass and walls; 3D fracture with physical debris on floors, concrete, and wood; 50-Ton Hydraulic Press with live beacon; 9m Clinical Ramp; Taser X26P; automatic medics that enter and haul bodies out; free placement on ramps and crates; panic attitude; clean camera toggle; and the new Clinical Room. In the Demo: upgraded Test Cell 01 in the Clinical Room with 3 targets, bare hands, breakable glass, explosive barrel, slow-mo, and instant R reset."
     },
     {
       "ver": "0.0.0.44",
@@ -65,18 +65,6 @@
       "edicion": "AMBAS",
       "resumen": "Combate más fluido sin tirones en los brazos al apuntar, sonidos reales en todo el juego y descarga más ligera. En la Completa: zombis con aspecto mucho más real que caen con peso de verdad (ya puedes arrastrarlos en el Laboratorio), sangre húmeda con charcos y rastros reales en el Laboratorio, La Casona mucho más fluida y retiro de Combate libre para enfocarnos en los 5 modos principales.",
       "en": "Smoother fights with cleaner arm movement while aiming, real audio across the whole game, and a lighter download. In the Full Edition: far more realistic zombies with natural ragdoll falls you can drag in the Lab, glossy wet blood pools and trails, much smoother performance in the Manor, and Free-for-All removed to focus on the 5 core modes."
-    },
-    {
-      "ver": "0.0.0.41",
-      "edicion": "AMBAS",
-      "resumen": "Cámara corporal con imagen más natural, juego más fluido y correcciones al cambiar de mapa. En la Completa: llegó el Laboratorio de pruebas con arrastre de cuerpos dejando rastro de sangre, ficha de heridas en vivo con opción de Estabilizar, bandos contra zombis, cámara lenta, muros balísticos, apagón real y tormentas con lluvia y relámpagos.",
-      "en": "More natural bodycam image, smoother performance, and map-switch stability fixes. In the Full Edition: launched the Physics Sandbox Lab with body dragging and blood trails, live injury readout with Stabilize, faction vs. zombie fights, slow-mo, ballistic walls, real blackouts, plus storms with real rain and lightning."
-    },
-    {
-      "ver": "0.0.0.40",
-      "edicion": "AMBAS",
-      "resumen": "El mayor salto del juego: nuevos modelos realistas de operadores, enemigos que se asoman por esquinas, tienden emboscadas y se resisten antes de caer, impactos fieles a cada material, focos rompibles y reinicio rápido. En la Completa: Cementerio nocturno, Oficinas a oscuras, Supervivencia Zombis (3 criaturas), Bomba Corporal 2v2/4v4, Combate libre, cámara en vivo de aliados, MP5 y Desert Eagle.",
-      "en": "Our biggest leap yet: new realistic operator models, enemies that peek corners, set ambushes and stumble before falling, material-accurate impacts, shootable lights, and instant restart. In the Full Edition: Midnight Cemetery, Blackout Offices, Zombie Survival (3 creatures), Body Bomb 2v2/4v4, Free-for-All, live ally bodycams, MP5 & Desert Eagle."
     }
   ]
 }
