@@ -1,44 +1,44 @@
 {
   "activo": true,
   "version": "0.0.0.45",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/wip_ragdoll_banner.jpg",
-  "titulo": "EN EL HORNO (PRÓXIMO SALTO): RAGDOLL ACTIVO, GORE BRUTAL Y MUROS REVENTANDO",
-  "texto": "Estamos reconstruyendo a fondo un solo sistema unificado de ragdoll vivo, gore visceral y destrucción 3D para TODO el juego (Lab, Bodycam y Zombis): cuerpos atravesando muros de concreto con varillas, reacciones por zona de impacto, chorros arteriales y desmembramiento con peso real. Entra al Discord oficial para ver avances crudos del estudio y votar qué empujamos primero.",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
+  "titulo": "EN EL HORNO (v0.0.0.46): DESMEMBRAMIENTO REAL, MUROS ATRAVESABLES Y META $100 STEAM (39%)",
+  "texto": "Ya viene v0.0.0.46 gratis para dueños de la Completa: extremidades voladas con hueso expuesto, cascos volando, decapitaciones, heridos arrastrándose con sangre y boquetes atravesables en muros de los 4 mapas. ¡Ya llevamos 39% de nuestra meta de $100 USD para abrir la página oficial en Steam! Entra al Discord para ver avances y votar.",
   "boton": "Ver avances y votar en Discord",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FROM THE STUDIO (COMING NEXT): ACTIVE RAGDOLLS, BRUTAL GORE & WALL BREACHING",
-    "texto": "We are pushing a single unified active ragdoll, visceral gore, and 3D destruction system across the ENTIRE game (Sandbox Lab, Bodycam firefights, and Zombies): bodies smashing clean through concrete rebar walls, live hit-zone reactions, arterial spray, and heavy dismemberment. Jump into the official Discord for raw studio sneak peeks and vote on what we push next.",
+    "titulo": "COMING NEXT (v0.0.0.46): FULL DISMEMBERMENT, BREAKABLE WALLS & $100 STEAM GOAL (39%)",
+    "texto": "v0.0.0.46 is coming FREE to all Full Edition owners: blown-off limbs with exposed bone, flying helmets, decapitations, wounded enemies crawling through wet blood, and smash-through holes in walls across all 4 maps. We are already 39% toward our $100 USD Steam Page Goal! Jump into Discord for raw sneak peeks and live polls.",
     "boton": "See Sneak Peeks & Vote on Discord"
   },
   "demo": {
     "activo": true,
-    "id": "v45_launch_demo_v2",
+    "id": "v45_launch72h_demo_v3",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/wip_ragdoll_banner.jpg",
-    "titulo": "¿TE GUSTÓ CELDA 01? DESBLOQUEA EL LAB COMPLETO (v0.0.0.45)",
-    "texto": "La Edición Completa desbloquea la Prensa Hidráulica 50T, Rampa 9 m, muros 3D de concreto y madera, Gel Balístico con esqueleto, C4, Claymore, Taser X26P, Enfermeros, Vista Médica 3D, Rayos X, Modo Zombis y 4 mapas. Pago único con todas las futuras actualizaciones incluidas. Sube de $3.99 a $6.99 USD al terminar esta ventana.",
-    "boton": "Desbloquear Completa en itch.io (-20%)",
-    "enlace": "https://masterinc.itch.io/flow-fire-pre-alpha/purchase",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
+    "titulo": "VENTANA 72 H: COMPLETA A $4.96 (-29%) · META $100 STEAM (39%)",
+    "texto": "Desbloquea la Prensa 50T, Rampa 9 m, muros 3D, Gel Balístico, C4, Claymore, Taser X26P, Enfermeros, Vista Médica 3D, Rayos X, Modo Zombis, 4 mapas y la próxima v0.0.0.46 (desmembramiento total + muros rompibles en todos los mapas) gratis para siempre. Solo 72 h a $4.96 USD antes de subir a $6.99 fijo el 5 dic.",
+    "boton": "Desbloquear Completa ($4.96 · -29%)",
+    "enlace": "https://itch.io/s/223039",
     "en": {
-      "titulo": "ENJOYING TEST CELL 01? UNLOCK THE FULL LAB (v0.0.0.45)",
-      "texto": "The Full Edition unlocks the 50-Ton Hydraulic Press, 9m Clinical Ramp, 3D breakable concrete & wood walls, Ballistic Gel with skeleton, C4, Claymore, Taser X26P, Auto Medics, 3D Medical View & X-Ray, Zombie Survival, and 4 maps. One-time purchase with every future update included. Moving from $3.99 to $6.99 USD after this launch window.",
-      "boton": "Unlock Full Edition on itch.io (-20%)"
+      "titulo": "72H LAUNCH WINDOW: FULL EDITION $4.96 (-29%) · $100 STEAM GOAL (39%)",
+      "texto": "Unlock the 50T Hydraulic Press, 9m Ramp, 3D walls, Ballistic Gel, C4, Claymore, Taser X26P, Auto Medics, 3D Medical View & X-Ray, Zombie Survival, 4 maps, and the upcoming v0.0.0.46 (full dismemberment + breakable walls in all 4 maps) free forever. 72 hours only at $4.96 USD before $6.99 permanent on Dec 5.",
+      "boton": "Unlock Full Edition ($4.96 · -29%)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v45_launch_full_v2",
+    "id": "v45_launch72h_full_v3",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/wip_ragdoll_banner.jpg",
-    "titulo": "BIENVENIDO A v0.0.0.45 · VOTA EL PRÓXIMO JUGUETE DEL LAB EN DISCORD",
-    "texto": "Ya tienes vivos la Prensa 50T, muros 3D destruibles, Manos Libres [4] con sprint al cargar, Taser X26P, enfermeros automáticos y cámara limpia. La encuesta para elegir el próximo juguete de v0.0.0.46 ya está abierta en Discord — entra a votar y comparte tus clips.",
-    "boton": "Votar en Discord (#polls)",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
+    "titulo": "¡GRACIAS! 39% DE LA META $100 STEAM · v0.0.0.46 VIENE GRATIS PARA TI",
+    "texto": "Ya llegamos al 39% de la meta de $100 USD para abrir nuestra página oficial en Steam. Como dueño de la Edición Completa recibirás gratis v0.0.0.46: desmembramiento completo con hueso expuesto, decapitaciones, heridos arrastrándose y boquetes en muros de los 4 mapas. Entra a Discord para votar qué llega después.",
+    "boton": "Ver v0.0.0.46 y votar en Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "WELCOME TO v0.0.0.45 · VOTE FOR THE NEXT LAB TOY ON DISCORD",
-      "texto": "You now have the 50T Press, 3D breakable walls, Bare Hands [4] with sprint-carry, Taser X26P, automatic medics, and clean camera mode live. The live poll to pick the next v0.0.0.46 Lab toy is open on Discord — jump in to vote and drop your best clips.",
-      "boton": "Vote on Discord (#polls)"
+      "titulo": "THANK YOU! 39% TO OUR $100 STEAM GOAL · v0.0.0.46 IS FREE FOR YOU",
+      "texto": "We just hit 39% of our $100 USD goal to launch the official FLOW FIRE Steam page. As a Full Edition owner you get v0.0.0.46 free: full dismemberment with exposed bone, decapitations, wounded crawling, and breakable walls in all 4 maps. Jump into Discord to vote on what comes next.",
+      "boton": "See v0.0.0.46 & Vote on Discord"
     }
   },
   "versiones": [
