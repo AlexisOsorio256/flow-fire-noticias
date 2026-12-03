@@ -11,6 +11,15 @@
     "texto": "You are playing the frozen public build (v0.5.2) with everything unlocked: active ragdolls, visceral gore & dismemberment, 3D wall destruction, 50T Press, 3D X-Ray, Zombies, and 4 maps. This public build only receives minor bug fixes. All new systems, weapons, maps, and WIP builds (v0.6.0+) drop first in Discord & Patreon. Bought early on itch.io? Join Discord to claim your permanent Founding VIP role.",
     "boton": "Join Official Discord (WIP Builds & Polls)"
   },
+  "discord_card": {
+    "boton": "ENTRA A DISCORD — LO MÁS NUEVO, AVANCES Y VOTACIONES",
+    "nota": "Esta versión pública gratuita solo recibe parches menores y correcciones de errores. Pásate al Discord oficial para probar lo más nuevo, ver avances y decidir las próximas mejoras.",
+    "url": "https://discord.gg/nAEc3Mn4r",
+    "en": {
+      "boton": "JOIN DISCORD — LATEST BUILDS, DEV UPDATES & POLLS",
+      "nota": "This free public demo only gets minor patches and bug fixes. Join our official Discord for the latest builds, dev updates, and to help decide upcoming improvements."
+    }
+  },
   "demo": {
     "activo": true,
     "id": "v052_opcionA_discord_v1",
