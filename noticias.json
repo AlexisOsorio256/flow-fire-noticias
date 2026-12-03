@@ -3,50 +3,50 @@
   "version": "0.5.4b",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v053_demo_banner.jpg",
   "titulo": "v0.5.4b DEMO EN VIVO · HOTFIX CASA DE TIRO + 5 ARMAS Y DISCORD",
-  "texto": "Estas jugando la Demo publica gratuita v0.5.3 (Laboratorio completo, 5 armas, Prensa 50T, Rayos X 3D y Casa de Tiro en Una toma + Zombis). Los 3 mapas extra (La Casona, Cementerio, Oficinas), Contacto Directo 4v4, Dron y todas las builds WIP v0.6.0+ estan en nuestro Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
+  "texto": "Estas jugando la Demo publica gratuita v0.5.4b (Laboratorio completo, 5 armas, Prensa 50T, Rayos X 3D y Casa de Tiro en Una toma + Zombis). Los 3 mapas extra (La Casona, Cementerio, Oficinas), Contacto Directo 4v4, Dron y todas las builds WIP v0.6.0+ estan en nuestro Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
   "boton": "Entrar a Discord (Mapas Extra, WIP & Encuestas)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "v0.5.3 FREE DEMO LIVE · 3 EXTRA MAPS, 4v4 & v0.6.0+ WIP ON DISCORD",
-    "texto": "You are playing the free v0.5.3 public Demo (Full Lab, 5 weapons, 50T Press, 3D X-Ray & Shoot House One Take + Zombies). The 3 extra maps (The Manor, Cemetery, Offices), 4v4 Squads, Free Drone, and weekly v0.6.0+ WIP builds drop on Discord & Patreon. Bought early on itch.io? Join Discord to claim your permanent Founding VIP role.",
+    "titulo": "v0.5.4b FREE DEMO LIVE · 3 EXTRA MAPS, 4v4 & v0.6.0+ WIP ON DISCORD",
+    "texto": "You are playing the free v0.5.4b public Demo (Full Lab, all 5 weapons, 50T Press, 3D X-Ray & Shoot House One Take + Zombies). The 3 extra maps (The Manor, Cemetery, Offices), 4v4 Squads, Free Drone, and weekly v0.6.0+ WIP builds drop on Discord & Patreon. Bought early on itch.io? Join Discord to claim your permanent Founding VIP role.",
     "boton": "Join Official Discord (Extra Maps, WIP & Polls)"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD — LO MÁS NUEVO, AVANCES Y VOTACIONES",
-    "nota": "Esta versión pública gratuita solo recibe parches menores y correcciones de errores. Pásate al Discord oficial para probar lo más nuevo, ver avances y decidir las próximas mejoras.",
+    "boton": "ENTRA A DISCORD — CLIPS CRUDOS, WIP Y VOTAR v0.6.0",
+    "nota": "Esta Demo gratuita queda congelada en parches menores. Entra al Discord oficial para ver clips diarios sin filtro, probar builds nuevas y votar que arma o mapa entra primero a v0.6.0.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD — LATEST BUILDS, DEV UPDATES & POLLS",
-      "nota": "This free public demo only gets minor patches and bug fixes. Join our official Discord for the latest builds, dev updates, and to help decide upcoming improvements."
+      "boton": "JOIN DISCORD — RAW DEV CLIPS & VOTE ON v0.6.0",
+      "nota": "This free public Demo only gets minor bug fixes. Join our official Discord for daily raw dev clips, playtest drops, and live polls on what enters v0.6.0 next."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v053_demo_discord_v1",
+    "id": "v054b_demo_discord_v2",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v053_demo_banner.jpg",
-    "titulo": "DEMO v0.5.3 ACTUALIZADA · ENTRA A DISCORD PARA MAPAS EXTRA Y v0.6.0+",
-    "texto": "Esta Demo gratuita ya trae mejor rendimiento en el Laboratorio, arreglo de fisicas, puertas, polvo y sangre. Los 3 mapas completos extra (La Casona, Cementerio, Oficinas), 4v4 y las proximas builds WIP salen en nuestro Discord oficial. Entra y vota que construimos despues!",
-    "boton": "Entrar a Discord (Avances, WIP & Encuestas)",
+    "titulo": "v0.5.4b LIVE · ENTRA A DISCORD PARA VER CLIPS DIARIOS Y VOTAR v0.6.0",
+    "texto": "Hotfix listo en la Demo gratuita (Casa de Tiro corregida, MP5 y Deagle activas y C4/Claymore con audio real). Los 3 mapas extra (La Casona, Cementerio, Oficinas), 4v4 y cada build WIP v0.6.0+ salen en nuestro Discord. Entra hoy y vota que arma o sistema entra primero!",
+    "boton": "Entrar a Discord (WIP, Clips & Votaciones)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.5.3 DEMO LIVE · JOIN DISCORD FOR EXTRA MAPS & v0.6.0+ WIP",
-      "texto": "This free public Demo includes upgraded Lab framerate, cleaner physics, doors, dust, and gore polish. Want The Manor, Cemetery, Blackout Offices, 4v4 Squads, and weekly v0.6.0+ WIP updates? Join our official Discord and vote on what gets built next!",
-      "boton": "Join Official Discord (WIP Builds & Polls)"
+      "titulo": "v0.5.4b LIVE · JOIN DISCORD FOR DAILY CLIPS & v0.6.0 POLLS",
+      "texto": "Hotfix is live in the Free Demo (Shoot House fix, all 5 weapons, and Lab explosive audio restored). Want The Manor, Cemetery, Blackout Offices, 4v4 Squads, daily raw clips, and v0.6.0+ WIP builds? Join Discord and vote on the next weapon & gore upgrade!",
+      "boton": "Join Official Discord (WIP & Polls)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v053_vip_founders_v1",
+    "id": "v054b_vip_founders_v2",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v053_demo_banner.jpg",
     "titulo": "APOYASTE DESDE CERO? RECLAMA TU ROL FOUNDING VIP EN DISCORD",
-    "texto": "Gracias por creer en FLOW FIRE desde el inicio. La build v0.5.3 Completa ya esta lista en Discord y Patreon rumbo a Steam. Si compraste antes en itch.io, entra a Discord y muestra tu compra para recibir tu rol dorado permanente Founding VIP con acceso gratis a todas las builds VIP.",
+    "texto": "Gracias por creer en FLOW FIRE desde el inicio. La build v0.5.4b Completa esta lista rumbo a Steam. Si compraste antes en itch.io, entra a Discord y muestra tu compra para recibir tu rol dorado permanente Founding VIP con acceso gratis a todas las builds VIP.",
     "boton": "Reclamar Founding VIP en Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "titulo": "EARLY ITCH.IO BUYER? CLAIM YOUR PERMANENT FOUNDING VIP ROLE IN DISCORD",
-      "texto": "Thank you for backing FLOW FIRE from day one. The v0.5.3 Full build is now live for Supporters in Discord & Patreon on the road to Steam. If you bought early on itch.io, join Discord and ping us with your receipt to claim your permanent gold Founding VIP role.",
+      "texto": "Thank you for backing FLOW FIRE from day one. The v0.5.4b Full build is moving fast toward Steam. If you bought early on itch.io, join Discord and ping us with your receipt to claim your permanent gold Founding VIP role.",
       "boton": "Claim Founding VIP on Discord"
     }
   },
