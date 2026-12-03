@@ -1,70 +1,64 @@
 {
   "activo": true,
-  "version": "0.0.0.45",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
-  "titulo": "EN EL HORNO (v0.0.0.46): DESMEMBRAMIENTO REAL, MUROS ATRAVESABLES Y META $100 STEAM (39%)",
-  "texto": "Ya viene v0.0.0.46 gratis para dueños de la Completa: extremidades voladas con hueso expuesto, cascos volando, decapitaciones, heridos arrastrándose con sangre y boquetes atravesables en muros de los 4 mapas. ¡Ya llevamos 39% de nuestra meta de $100 USD para abrir la página oficial en Steam! Entra al Discord para ver avances y votar.",
-  "boton": "Ver avances y votar en Discord",
+  "version": "0.5.2",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v052_superdemo_banner.jpg",
+  "titulo": "v0.5.2 PUBLICA CONGELADA · ENTRA A DISCORD PARA BUILDS WIP v0.6.0+",
+  "texto": "Estas jugando la version publica congelada (v0.5.2) con todo desbloqueado: ragdoll activo, gore visceral, desmembramiento, destruccion 3D, Prensa 50T, Rayos X 3D, Zombis y 4 mapas. Esta version solo recibe parches de errores menores. Todas las funciones nuevas, armas, mapas y builds WIP (v0.6.0+) salen primero en Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
+  "boton": "Entrar a Discord (WIP v0.6.0+ & Encuestas)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "COMING NEXT (v0.0.0.46): FULL DISMEMBERMENT, BREAKABLE WALLS & $100 STEAM GOAL (39%)",
-    "texto": "v0.0.0.46 is coming FREE to all Full Edition owners: blown-off limbs with exposed bone, flying helmets, decapitations, wounded enemies crawling through wet blood, and smash-through holes in walls across all 4 maps. We are already 39% toward our $100 USD Steam Page Goal! Jump into Discord for raw sneak peeks and live polls.",
-    "boton": "See Sneak Peeks & Vote on Discord"
+    "titulo": "v0.5.2 PUBLIC BUILD · JOIN DISCORD FOR v0.6.0+ WIP BUILDS & POLLS",
+    "texto": "You are playing the frozen public build (v0.5.2) with everything unlocked: active ragdolls, visceral gore & dismemberment, 3D wall destruction, 50T Press, 3D X-Ray, Zombies, and 4 maps. This public build only receives minor bug fixes. All new systems, weapons, maps, and WIP builds (v0.6.0+) drop first in Discord & Patreon. Bought early on itch.io? Join Discord to claim your permanent Founding VIP role.",
+    "boton": "Join Official Discord (WIP Builds & Polls)"
   },
   "demo": {
     "activo": true,
-    "id": "v45_launch72h_demo_v3",
+    "id": "v052_opcionA_discord_v1",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
-    "titulo": "VENTANA 72 H: COMPLETA A $4.96 (-29%) · META $100 STEAM (39%)",
-    "texto": "Desbloquea la Prensa 50T, Rampa 9 m, muros 3D, Gel Balístico, C4, Claymore, Taser X26P, Enfermeros, Vista Médica 3D, Rayos X, Modo Zombis, 4 mapas y la próxima v0.0.0.46 (desmembramiento total + muros rompibles en todos los mapas) gratis para siempre. Solo 72 h a $4.96 USD antes de subir a $6.99 fijo el 5 dic.",
-    "boton": "Desbloquear Completa ($4.96 · -29%)",
-    "enlace": "https://itch.io/s/223039",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v052_superdemo_banner.jpg",
+    "titulo": "ENTRA AL DISCORD OFICIAL · BUILDS WIP v0.6.0+, AVANCES Y ENCUESTAS",
+    "texto": "Esta build publica (v0.5.2) esta congelada y solo recibe correcciones menores de errores. Todas las armas, mapas, mejoras de ragdoll/gore y builds anticipadas (v0.6.0+) salen primero en nuestro Discord y Patreon rumbo a Steam. Vota que entra en el proximo parche!",
+    "boton": "Entrar a Discord (Builds WIP & Encuestas)",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "72H LAUNCH WINDOW: FULL EDITION $4.96 (-29%) · $100 STEAM GOAL (39%)",
-      "texto": "Unlock the 50T Hydraulic Press, 9m Ramp, 3D walls, Ballistic Gel, C4, Claymore, Taser X26P, Auto Medics, 3D Medical View & X-Ray, Zombie Survival, 4 maps, and the upcoming v0.0.0.46 (full dismemberment + breakable walls in all 4 maps) free forever. 72 hours only at $4.96 USD before $6.99 permanent on Dec 5.",
-      "boton": "Unlock Full Edition ($4.96 · -29%)"
+      "titulo": "JOIN OFFICIAL DISCORD · v0.6.0+ WIP BUILDS, DEV LEAKS & POLLS",
+      "texto": "This public build (v0.5.2) is feature-frozen and only receives minor bug fixes. Every new weapon, map, ragdoll/gore upgrade, and early WIP build (v0.6.0+) drops first on Discord & Patreon as we build toward Steam. Jump in to see daily dev leaks and vote on what comes next!",
+      "boton": "Join Official Discord (WIP Builds & Polls)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v45_launch72h_full_v3",
+    "id": "v052_opcionA_founders_v1",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v46_dismember_banner.jpg",
-    "titulo": "¡GRACIAS! 39% DE LA META $100 STEAM · v0.0.0.46 VIENE GRATIS PARA TI",
-    "texto": "Ya llegamos al 39% de la meta de $100 USD para abrir nuestra página oficial en Steam. Como dueño de la Edición Completa recibirás gratis v0.0.0.46: desmembramiento completo con hueso expuesto, decapitaciones, heridos arrastrándose y boquetes en muros de los 4 mapas. Entra a Discord para votar qué llega después.",
-    "boton": "Ver v0.0.0.46 y votar en Discord",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v052_superdemo_banner.jpg",
+    "titulo": "APOYASTE DESDE CERO? RECLAMA TU ROL FOUNDING VIP EN DISCORD",
+    "texto": "Gracias por creer en FLOW FIRE desde el inicio. Ahora v0.5.2 queda como nuestra build publica congelada en itch.io y todas las nuevas versiones WIP (v0.6.0+) salen en Discord y Patreon rumbo a Steam. Si compraste antes en itch.io, entra a Discord y muestra tu compra para recibir tu rol permanente Founding VIP con acceso gratis a las builds VIP.",
+    "boton": "Reclamar Founding VIP en Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "THANK YOU! 39% TO OUR $100 STEAM GOAL · v0.0.0.46 IS FREE FOR YOU",
-      "texto": "We just hit 39% of our $100 USD goal to launch the official FLOW FIRE Steam page. As a Full Edition owner you get v0.0.0.46 free: full dismemberment with exposed bone, decapitations, wounded crawling, and breakable walls in all 4 maps. Jump into Discord to vote on what comes next.",
-      "boton": "See v0.0.0.46 & Vote on Discord"
+      "titulo": "EARLY ITCH.IO BUYER? CLAIM YOUR PERMANENT FOUNDING VIP ROLE IN DISCORD",
+      "texto": "Thank you for backing FLOW FIRE from day one. v0.5.2 is now our feature-frozen public build on itch.io, and all new WIP builds (v0.6.0+) drop in Discord & Patreon on the road to Steam. If you bought early on itch.io, join Discord and ping us with your receipt to receive your permanent Founding VIP role with free VIP build access.",
+      "boton": "Claim Founding VIP on Discord"
     }
   },
   "versiones": [
     {
-      "ver": "0.0.0.45",
-      "edicion": "AMBAS",
-      "resumen": "El mayor salto del Laboratorio: manos libres [4] para golpear, cargar corriendo y lanzar cuerpos u objetos contra muros y vidrio; fractura 3D con escombros reales en pisos, concreto y madera; Prensa Hidráulica 50T con baliza real; Rampa clínica 9 m; Taser X26P; enfermeros automáticos que entran y retiran cuerpos; colocación libre en rampas y cajas; modo pánico; cámara limpia sin ojo de pez y Sala Clínica renovada. En la Demo: Celda 01 renovada en Sala Clínica con 3 blancos, manos libres, vidrio rompible, barril explosivo, cámara lenta y reinicio con R.",
-      "en": "Our biggest Lab overhaul yet: bare hands [4] to punch, sprint-carry, and hurl bodies or props through glass and walls; 3D fracture with physical debris on floors, concrete, and wood; 50-Ton Hydraulic Press with live beacon; 9m Clinical Ramp; Taser X26P; automatic medics that enter and haul bodies out; free placement on ramps and crates; panic attitude; clean camera toggle; and the new Clinical Room. In the Demo: upgraded Test Cell 01 in the Clinical Room with 3 targets, bare hands, breakable glass, explosive barrel, slow-mo, and instant R reset."
+      "ver": "0.5.2",
+      "edicion": "PUBLICA",
+      "resumen": "Build publica congelada completa (cero candados): IA activa en el Laboratorio, colisiones fisicas solidas, desmembramiento visceral con hueso expuesto, boquetes atravesables en muros 3D, vidrio rompible, Prensa Hidraulica 50T, Gel Balistico, Vista Forense y Rayos X 3D, Zombis, Contacto Directo 4v4 + dron, 4 mapas y 5 armas. Solo recibira parches de errores menores; todo lo nuevo (v0.6.0+) sale en Discord y Patreon.",
+      "en": "Feature-frozen full public build (zero locks): Active AI in the Lab, solid physics collisions, visceral dismemberment with exposed bone, smash-through 3D wall destruction, tempered glass shattering, 50-Ton Hydraulic Press, Ballistic Gel, 3D Forensic & X-Ray view, Zombie Survival, 4v4 + drone, 4 maps, and 5 weapons. Minor bug fixes only going forward; all new systems & v0.6.0+ WIP builds drop in Discord & Patreon."
     },
     {
-      "ver": "0.0.0.44",
-      "edicion": "AMBAS",
-      "resumen": "Reacciones al disparo impulsadas por la física real: según dónde pega la bala y si corrían o caminaban, tropiezan y pelean por el equilibrio antes de caer. Explosiones de granada, C4, barril y Claymore con fuego, humo y lanzamiento realista desde los pies para tiradores y zombis. En el Laboratorio: cámara libre totalmente limpia sin brazos, letras mucho más legibles, vidrio transparente, gel balístico con canales de bala oscuros y sujetos que se sobresaltan con los disparos.",
-      "en": "True physics-driven hit reactions: based on where the bullet lands and their momentum, enemies stumble and fight for balance before going down. Grenade, C4, barrel, and Claymore blasts now feature full fire and smoke plumes and launch shooters and zombies realistically from the feet. In the Lab: completely clean free-cam with no arms, sharper readable text everywhere, clear tempered glass, ballistic gel with dark bullet channels, and idle subjects that flinch at nearby shots."
+      "ver": "0.5.1",
+      "edicion": "PUBLICA",
+      "resumen": "Correcciones de cierres, mayor fluidez en Laboratorio, Prensa 50T, enfermeros automaticos, zombis, sangre/escombros y explosiones.",
+      "en": "Crash fixes, smoother Lab performance, refined 50T Press, automatic medics, zombies, blood/debris, and explosions."
     },
     {
-      "ver": "0.0.0.43",
-      "edicion": "AMBAS",
-      "resumen": "Enemigos que reaccionan más natural al recibir disparos (incluyendo agarrarse la herida), botón de Discord oficial en el menú y nueva Celda de pruebas 01 gratis en la Demo con Glock, AK-47 y escopeta. En la Completa: Laboratorio renovado con catálogo visual, Vista Médica 3D interactiva, Rayos X, gel balístico con esqueleto interno, barril explosivo, Claymore, C4, torre de caída, repetir la cinta y sangre verde.",
-      "en": "More natural enemy reactions when shot (including clutching wounds), official Discord button right in the menu, and a new free Test Cell 01 inside the Demo with Glock, AK-47, and shotgun. In the Full Edition: upgraded Lab with visual catalog, interactive 3D Medical View, X-ray, ballistic gel with internal skeleton, explosive barrel, Claymore, C4, drop tower, slow-mo replay, and green blood."
-    },
-    {
-      "ver": "0.0.0.42",
-      "edicion": "AMBAS",
-      "resumen": "Combate más fluido sin tirones en los brazos al apuntar, sonidos reales en todo el juego y descarga más ligera. En la Completa: zombis con aspecto mucho más real que caen con peso de verdad (ya puedes arrastrarlos en el Laboratorio), sangre húmeda con charcos y rastros reales en el Laboratorio, La Casona mucho más fluida y retiro de Combate libre para enfocarnos en los 5 modos principales.",
-      "en": "Smoother fights with cleaner arm movement while aiming, real audio across the whole game, and a lighter download. In the Full Edition: far more realistic zombies with natural ragdoll falls you can drag in the Lab, glossy wet blood pools and trails, much smoother performance in the Manor, and Free-for-All removed to focus on the 5 core modes."
+      "ver": "0.5.0",
+      "edicion": "PUBLICA",
+      "resumen": "Salto mayor de fisica y gore: desmembramiento en las 3 apariencias, heridas con reaccion al impacto, muebles y muros rompibles en todos los mapas e iluminacion renovada.",
+      "en": "Major physics & gore leap: procedural dismemberment across all 3 character skins, impact-driven hit reactions, breakable furniture and walls across all maps, and rebuilt lighting."
     }
   ]
 }
