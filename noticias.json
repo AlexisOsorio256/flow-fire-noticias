@@ -1,8 +1,8 @@
 {
   "activo": true,
-  "version": "0.5.3",
+  "version": "0.5.4b",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v053_demo_banner.jpg",
-  "titulo": "v0.5.3 DEMO LIGERA EN VIVO · 3 MAPAS EXTRA, 4v4 Y v0.6.0+ EN DISCORD",
+  "titulo": "v0.5.4b DEMO EN VIVO · HOTFIX CASA DE TIRO + 5 ARMAS Y DISCORD",
   "texto": "Estas jugando la Demo publica gratuita v0.5.3 (Laboratorio completo, 5 armas, Prensa 50T, Rayos X 3D y Casa de Tiro en Una toma + Zombis). Los 3 mapas extra (La Casona, Cementerio, Oficinas), Contacto Directo 4v4, Dron y todas las builds WIP v0.6.0+ estan en nuestro Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
   "boton": "Entrar a Discord (Mapas Extra, WIP & Encuestas)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
@@ -51,6 +51,12 @@
     }
   },
   "versiones": [
+    {
+      "ver": "0.5.4b",
+      "edicion": "PUBLICA",
+      "resumen": "Hotfix urgente: corrige el cuelgue al disparar puertas en Casa de Tiro, habilita MP5 y Desert Eagle .50 AE reales en la Demo publica y restaura el audio real de C4 y Claymore en el Laboratorio.",
+      "en": "Urgent hotfix: fixes the freeze when shooting doors in Shoot House, unlocks MP5 and Desert Eagle .50 AE properly in the public Demo, and restores real C4/Claymore audio in the Lab."
+    },
     {
       "ver": "0.5.3",
       "edicion": "PUBLICA",
