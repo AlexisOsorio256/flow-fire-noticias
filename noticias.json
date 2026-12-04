@@ -1,73 +1,79 @@
-{
+﻿{
   "activo": true,
-  "version": "0.5.4b",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
-  "titulo": "v0.5.4b DEMO EN VIVO · HOTFIX CASA DE TIRO + 5 ARMAS Y DISCORD",
-  "texto": "Estas jugando la Demo publica gratuita v0.5.4b (Laboratorio completo, 5 armas, Prensa 50T, Rayos X 3D y Casa de Tiro en Una toma + Zombis). La edicion completa v0.5.4b con los 3 mapas extra (La Casona, Cementerio, Oficinas), 4v4, Dron y las builds WIP v0.6.0+ salen en Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
-  "boton": "Entrar a Discord (Mapas Extra, WIP & Encuestas)",
+  "version": "0.6.0",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
+  "titulo": "v0.6.0-dev #1 YA ES JUGABLE EN DISCORD Y PATREON",
+  "texto": "Acaba de salir v0.6.0-dev #1 con enemigos que se levantan heridos de verdad, paredes y pisos rompibles con C4, Sierra 400V y nuevos soldados. Esta Demo gratis se queda en v0.5.4b: entra a Discord para ver clips diarios, jugar las builds nuevas y votar que entra en v0.6.0-dev #2.",
+  "boton": "Entrar a Discord (v0.6.0 + Clips)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "v0.5.4b FREE DEMO LIVE · FULL BUILD, 3 EXTRA MAPS & WIP ON DISCORD",
-    "texto": "You are playing the free v0.5.4b public Demo (Full Lab, all 5 weapons, 50T Press, 3D X-Ray & Shoot House One Take + Zombies). The full v0.5.4b edition with 3 extra maps (The Manor, Cemetery, Offices), 4v4 Squads, Free Drone, and upcoming v0.6.0+ WIP builds live on Discord & Patreon. Bought early on itch.io? Join Discord to claim your permanent Founding VIP role.",
-    "boton": "Join Official Discord (Full Builds, WIP & Polls)"
+    "titulo": "v0.6.0-dev #1 IS PLAYABLE NOW ON DISCORD & PATREON",
+    "texto": "v0.6.0-dev #1 just dropped with real injured get-ups, smashable walls and floors with bent rebar, the 400V Rail Saw, and new soldiers. This free Demo stays on v0.5.4b. Jump into Discord for daily raw clips, playable VIP builds, and votes for v0.6.0-dev #2.",
+    "boton": "Join Discord (v0.6.0 + Clips)"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD — BUILDS NUEVAS, CLIPS Y v0.6.0",
-    "nota": "Esta Demo gratuita queda congelada en parches menores. Entra al Discord oficial para ver clips diarios sin filtro, conseguir la edicion completa v0.5.4b (Patreon/Founders) y votar que entra primero a v0.6.0.",
+    "boton": "ENTRA A DISCORD · v0.6.0 LIVE",
+    "nota": "v0.6.0-dev #1 ya se puede jugar en Discord y Patreon: paredes rompibles, sierra 400V y levantadas reales.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD — LATEST BUILDS, CLIPS & v0.6.0",
-      "nota": "This free public Demo only gets minor bug fixes. Join our official Discord for daily raw dev clips, the full v0.5.4b supporter build (Patreon/Founders), and live polls on v0.6.0."
+      "boton": "JOIN DISCORD · v0.6.0 LIVE",
+      "nota": "v0.6.0-dev #1 is playable now: smashable walls, 400V rail saw, real injured get-ups & daily raw clips."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v054b_demo_discord_v4",
+    "id": "v060_dev1_demo_v5",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
-    "titulo": "v0.5.4b LIVE · QUIERES LOS 3 MAPAS EXTRA Y BUILDS WIP?",
-    "texto": "Hotfix listo en la Demo gratuita (Casa de Tiro corregida, MP5 y Deagle activas y C4/Claymore con audio real). Esta Demo solo recibe parches de errores; la build completa v0.5.4b (La Casona, Cementerio, Oficinas + 4v4) y los avances de v0.6.0+ salen en nuestro Discord y Patreon. Entra hoy y vota que construimos primero!",
-    "boton": "Entrar a Discord (Builds, Clips & Votaciones)",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
+    "titulo": "v0.6.0-dev #1 YA ES JUGABLE EN DISCORD Y PATREON",
+    "texto": "Acaba de salir v0.6.0-dev #1 con enemigos que se levantan heridos de verdad, paredes y pisos rompibles con C4 dejando varillas dobladas, Sierra 400V y nuevos soldados. Esta Demo gratis se queda en v0.5.4b: entra a Discord para ver clips diarios, jugar lo nuevo y votar que sigue.",
+    "boton": "Entrar a Discord (v0.6.0 + Clips)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.5.4b LIVE · WANT THE 3 EXTRA MAPS & WIP BUILDS?",
-      "texto": "Hotfix is live in the Free Demo (Shoot House fix, all 5 weapons, and Lab explosive audio restored). This Demo only gets bug fixes; the full v0.5.4b build (The Manor, Cemetery, Blackout Offices + 4v4), daily raw clips, and v0.6.0+ WIP updates drop on Discord & Patreon. Join and vote on what gets built next!",
-      "boton": "Join Official Discord (Builds, WIP & Polls)"
+      "titulo": "v0.6.0-dev #1 IS PLAYABLE NOW ON DISCORD & PATREON",
+      "texto": "v0.6.0-dev #1 just dropped with real injured get-ups, smashable concrete walls and floors with bent rebar, the 400V Rail Saw, and new soldiers. This free Demo stays on v0.5.4b. Jump into Discord for raw daily clips, early access builds, and live polls for v0.6.0-dev #2.",
+      "boton": "Join Discord (v0.6.0 + Clips)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v054b_vip_founders_v4",
+    "id": "v060_dev1_vip_v5",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
-    "titulo": "APOYASTE DESDE CERO? RECLAMA TU ROL FOUNDING VIP EN DISCORD",
-    "texto": "Gracias por creer en FLOW FIRE desde el inicio. La build v0.5.4b Completa ya esta activa en Discord y Patreon rumbo a Steam. Si compraste antes en itch.io, entra a Discord y muestra tu recibo para recibir tu rol dorado permanente Founding VIP con acceso gratis a todas las builds VIP.",
-    "boton": "Reclamar Founding VIP en Discord",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
+    "titulo": "v0.6.0-dev #1 EN VIVO EN BLACKBOX DIRECTOR",
+    "texto": "La primera build jugable de v0.6.0 ya cayo en Discord (#builds-blackbox-director) y Patreon ($20): levantadas reales de heridos, paredes y pisos rompibles con C4, Sierra 400V y 18 zombis pulidos. Compraste antes en itch? Entra a Discord con tu recibo para reclamar gratis tu rol dorado Founding VIP.",
+    "boton": "Ir a Discord (Descarga v0.6.0)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "EARLY ITCH.IO BUYER? CLAIM YOUR PERMANENT FOUNDING VIP ROLE IN DISCORD",
-      "texto": "Thank you for backing FLOW FIRE from day one. The v0.5.4b Full build is live in Discord & Patreon on the road to Steam. If you bought early on itch.io, join Discord and ping us with your receipt to claim your permanent gold Founding VIP role.",
-      "boton": "Claim Founding VIP on Discord"
+      "titulo": "v0.6.0-dev #1 IS LIVE IN BLACKBOX DIRECTOR",
+      "texto": "The first playable v0.6.0 build just dropped in Discord (#builds-blackbox-director) and Patreon ($20): real injured get-ups, smashable walls and floors, 400V Rail Saw, and 18 cleaned-up zombies. Bought early on itch? Show your receipt in Discord to claim your permanent gold Founding VIP role.",
+      "boton": "Open Discord (Download v0.6.0)"
     }
   },
   "versiones": [
     {
+      "ver": "0.6.0",
+      "edicion": "COMPLETA",
+      "resumen": "v0.6.0-dev #1 YA JUGABLE en Blackbox Director ($20) y Founding VIP: enemigos heridos que reaccionan a como cayeron y se levantan de verdad (si estan muy mal les falla el brazo antes de volver a empujar). Paredes, pisos y techos rompibles con C4 dejando varillas dobladas. Sierra electrica 400V en el Laboratorio. Nuevos soldados urbanos, sangre mas limpia y 18 zombis pulidos con combates mas fluidos. En camino (dev #2): reflejos reales contra muros y en el aire.",
+      "en": "v0.6.0-dev #1 PLAYABLE NOW for Blackbox Director ($20) and Founding VIP: wounded enemies react to how they fell and struggle back up for real (their arm can even buckle on the first push if badly hurt). Smashable concrete walls, floors, and ceilings with C4 leaving bent rebar. 400V Rail Saw in the Lab. New urban soldiers, cleaner blood splatter, and 18 cleaned-up zombies with smoother big crowd fights. Next up (dev #2): wall-brace and mid-air reflexes."
+    },
+    {
       "ver": "0.5.4b",
       "edicion": "PUBLICA",
-      "resumen": "Hotfix urgente: corrige el cuelgue al disparar puertas en Casa de Tiro, habilita MP5 y Desert Eagle .50 AE reales en la Demo publica y restaura el audio real de C4 y Claymore en el Laboratorio.",
-      "en": "Urgent hotfix: fixes the freeze when shooting doors in Shoot House, unlocks MP5 and Desert Eagle .50 AE properly in the public Demo, and restores real C4/Claymore audio in the Lab."
+      "resumen": "Demo publica congelada y Completa estable (Patreon todos los tiers): corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio. La Completa incluye La Casona, Cementerio, Oficinas, 4v4 y Dron.",
+      "en": "Frozen public Demo and stable Full Edition (all Patreon tiers): fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab. Full Edition adds The Manor, Cemetery, Blackout Offices, 4v4 Squads, and Free Drone."
     },
     {
       "ver": "0.5.3",
       "edicion": "PUBLICA",
-      "resumen": "Demo ligera (descarga mucho mas liviana) + gran salto de fluidez en Laboratorio sin tirones al acumular cuerpos. Corrige puertas flotantes, spawn sobre la Prensa 50T, recorte de camara al agarrar, polvo volumetrico en Casa de Tiro, gotas bajo linterna y tarjeta en vivo de Discord. Los mapas extra y builds v0.6.0+ siguen en Discord y Patreon.",
-      "en": "Streamlined light public Demo (much lighter download) + major heavy-Lab smoothness boost with zero stutters. Fixes floating door debris, 50T Press spawns, close grab camera clipping, volumetric dust in Shoot House, flashlight blood trails, and adds live Discord community card. Extra maps, 4v4 & v0.6.0+ WIP drops live in Discord & Patreon."
+      "resumen": "Descarga mas ligera y gran salto de fluidez en el Laboratorio lleno de cuerpos. Corrige puertas flotantes, spawn sobre la Prensa 50T, agarre sin atravesar camara, polvo en Casa de Tiro, gotas bajo linterna y tarjeta en vivo de Discord.",
+      "en": "Lighter download and major smoothness jump in a packed Lab. Fixes floating door debris, 50T Press spawns, close grab camera clipping, Shoot House dust, flashlight blood trails, and adds live Discord card."
     },
     {
       "ver": "0.5.2",
       "edicion": "PUBLICA",
-      "resumen": "Vista Medica 3D re-esculpida en Blender, Rayos X 3D, Gel Balistico con cavidad interna, enemigos activos en Laboratorio, Prensa Hidraulica 50T y sangre carmesi ampliada.",
-      "en": "Blender-sculpted 3D Medical View, 3D X-Ray, Ballistic Gel with internal wound cavity, active Lab enemies, 50T Hydraulic Press, and expanded arterial blood."
+      "resumen": "Vista Medica 3D re-esculpida, Rayos X 3D, Gel Balistico con cavidad interna, enemigos activos en Laboratorio, Prensa Hidraulica 50T y sangre carmesi ampliada.",
+      "en": "Re-sculpted 3D Medical View, 3D X-Ray, Ballistic Gel with internal wound cavity, active Lab enemies, 50T Hydraulic Press, and vivid crimson blood."
     },
     {
       "ver": "0.5.1",
