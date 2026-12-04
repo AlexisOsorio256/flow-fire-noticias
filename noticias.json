@@ -1,7 +1,7 @@
 {
   "activo": true,
   "version": "0.5.4b",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_demo_banner.jpg",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
   "titulo": "v0.5.4b DEMO EN VIVO · HOTFIX CASA DE TIRO + 5 ARMAS Y DISCORD",
   "texto": "Estas jugando la Demo publica gratuita v0.5.4b (Laboratorio completo, 5 armas, Prensa 50T, Rayos X 3D y Casa de Tiro en Una toma + Zombis). La edicion completa v0.5.4b con los 3 mapas extra (La Casona, Cementerio, Oficinas), 4v4, Dron y las builds WIP v0.6.0+ salen en Discord y Patreon. Si compraste antes en itch.io, entra a Discord para reclamar tu rol Founding VIP gratis.",
   "boton": "Entrar a Discord (Mapas Extra, WIP & Encuestas)",
@@ -22,9 +22,9 @@
   },
   "demo": {
     "activo": true,
-    "id": "v054b_demo_discord_v3",
+    "id": "v054b_demo_discord_v4",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_demo_banner.jpg",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
     "titulo": "v0.5.4b LIVE · QUIERES LOS 3 MAPAS EXTRA Y BUILDS WIP?",
     "texto": "Hotfix listo en la Demo gratuita (Casa de Tiro corregida, MP5 y Deagle activas y C4/Claymore con audio real). Esta Demo solo recibe parches de errores; la build completa v0.5.4b (La Casona, Cementerio, Oficinas + 4v4) y los avances de v0.6.0+ salen en nuestro Discord y Patreon. Entra hoy y vota que construimos primero!",
     "boton": "Entrar a Discord (Builds, Clips & Votaciones)",
@@ -37,9 +37,9 @@
   },
   "completa": {
     "activo": true,
-    "id": "v054b_vip_founders_v3",
+    "id": "v054b_vip_founders_v4",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_demo_banner.jpg",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v054b_banner_clean.jpg",
     "titulo": "APOYASTE DESDE CERO? RECLAMA TU ROL FOUNDING VIP EN DISCORD",
     "texto": "Gracias por creer en FLOW FIRE desde el inicio. La build v0.5.4b Completa ya esta activa en Discord y Patreon rumbo a Steam. Si compraste antes en itch.io, entra a Discord y muestra tu recibo para recibir tu rol dorado permanente Founding VIP con acceso gratis a todas las builds VIP.",
     "boton": "Reclamar Founding VIP en Discord",
