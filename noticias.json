@@ -41,12 +41,12 @@
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
     "titulo": "v0.6.0-dev #1 EN VIVO EN BLACKBOX DIRECTOR",
-    "texto": "La primera build jugable de v0.6.0 ya cayo en Discord (#builds-blackbox-director) y Patreon ($20): levantadas reales de heridos, paredes y pisos rompibles con C4, Sierra 400V y 18 zombis pulidos. Compraste antes en itch? Entra a Discord con tu recibo para reclamar gratis tu rol dorado Founding VIP.",
+    "texto": "La primera build jugable de v0.6.0 ya cayo en Discord (#builds-blackbox-director) y Patreon ($12): levantadas reales de heridos, paredes y pisos rompibles con C4, Sierra 400V y 18 zombis pulidos. Compraste antes en itch? Entra a Discord con tu recibo para reclamar gratis tu rol dorado Founding VIP.",
     "boton": "Ir a Discord (Descarga v0.6.0)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "titulo": "v0.6.0-dev #1 IS LIVE IN BLACKBOX DIRECTOR",
-      "texto": "The first playable v0.6.0 build just dropped in Discord (#builds-blackbox-director) and Patreon ($20): real injured get-ups, smashable walls and floors, 400V Rail Saw, and 18 cleaned-up zombies. Bought early on itch? Show your receipt in Discord to claim your permanent gold Founding VIP role.",
+      "texto": "The first playable v0.6.0 build just dropped in Discord (#builds-blackbox-director) and Patreon ($12): real injured get-ups, smashable walls and floors, 400V Rail Saw, and 18 cleaned-up zombies. Bought early on itch? Show your receipt in Discord to claim your permanent gold Founding VIP role.",
       "boton": "Open Discord (Download v0.6.0)"
     }
   },
@@ -54,8 +54,8 @@
     {
       "ver": "0.6.0",
       "edicion": "COMPLETA",
-      "resumen": "v0.6.0-dev #1 YA JUGABLE en Blackbox Director ($20) y Founding VIP: enemigos heridos que reaccionan a como cayeron y se levantan de verdad (si estan muy mal les falla el brazo antes de volver a empujar). Paredes, pisos y techos rompibles con C4 dejando varillas dobladas. Sierra electrica 400V en el Laboratorio. Nuevos soldados urbanos, sangre mas limpia y 18 zombis pulidos con combates mas fluidos. En camino (dev #2): reflejos reales contra muros y en el aire.",
-      "en": "v0.6.0-dev #1 PLAYABLE NOW for Blackbox Director ($20) and Founding VIP: wounded enemies react to how they fell and struggle back up for real (their arm can even buckle on the first push if badly hurt). Smashable concrete walls, floors, and ceilings with C4 leaving bent rebar. 400V Rail Saw in the Lab. New urban soldiers, cleaner blood splatter, and 18 cleaned-up zombies with smoother big crowd fights. Next up (dev #2): wall-brace and mid-air reflexes."
+      "resumen": "v0.6.0-dev #1 YA JUGABLE en Blackbox Director ($12) y Founding VIP: enemigos heridos que reaccionan a como cayeron y se levantan de verdad (si estan muy mal les falla el brazo antes de volver a empujar). Paredes, pisos y techos rompibles con C4 dejando varillas dobladas. Sierra electrica 400V en el Laboratorio. Nuevos soldados urbanos, sangre mas limpia y 18 zombis pulidos con combates mas fluidos. En camino (dev #2): reflejos reales contra muros y en el aire.",
+      "en": "v0.6.0-dev #1 PLAYABLE NOW for Blackbox Director ($12) and Founding VIP: wounded enemies react to how they fell and struggle back up for real (their arm can even buckle on the first push if badly hurt). Smashable concrete walls, floors, and ceilings with C4 leaving bent rebar. 400V Rail Saw in the Lab. New urban soldiers, cleaner blood splatter, and 18 cleaned-up zombies with smoother big crowd fights. Next up (dev #2): wall-brace and mid-air reflexes."
     },
     {
       "ver": "0.5.4b",
