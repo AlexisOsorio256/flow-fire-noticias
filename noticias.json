@@ -1,67 +1,73 @@
 {
   "activo": true,
-  "version": "0.6.0",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
-  "titulo": "v0.6.0-dev #1 YA ES JUGABLE EN DISCORD Y PATREON",
-  "texto": "Acaba de salir v0.6.0-dev #1 con enemigos que se levantan heridos de verdad, paredes y pisos rompibles con C4, Sierra 400V y nuevos soldados. Esta Demo gratis se queda en v0.5.4b: entra a Discord para ver clips diarios, jugar las builds nuevas y votar que entra en v0.6.0-dev #2.",
-  "boton": "Entrar a Discord (v0.6.0 + Clips)",
+  "version": "0.6.1",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
+  "titulo": "v0.6.1 YA ES JUGABLE (WIN + LINUX) + v0.6.0 BAJO A $8",
+  "texto": "Ya salio v0.6.1 en Blackbox ($12) con cojera fisica real por zona de herida, acustica 3D a traves de muros y pisos, gore 3D anatomico con Sierra 400V y Prensa 50T, sangre liquida y destruccion persistente en los 5 mapas. Ademas v0.6.0-dev #1 ya abrio en Breach ($8) y los 5 mapas completos siguen en $4. Todos votan igual en Discord.",
+  "boton": "Entrar a Discord (v0.6.1 + Clips)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "v0.6.0-dev #1 IS PLAYABLE NOW ON DISCORD & PATREON",
-    "texto": "v0.6.0-dev #1 just dropped with real injured get-ups, smashable walls and floors with bent rebar, the 400V Rail Saw, and new soldiers. This free Demo stays on v0.5.4b. Jump into Discord for daily raw clips, playable VIP builds, and votes for v0.6.0-dev #2.",
-    "boton": "Join Discord (v0.6.0 + Clips)"
+    "titulo": "v0.6.1 IS LIVE (WIN + LINUX) + v0.6.0 UNLOCKED AT $8",
+    "texto": "v0.6.1 just dropped in Blackbox ($12) with real physical limping by hit zone, 3D acoustics through walls and floors, anatomical 3D gore with the 400V Rail Saw and 50T Press, glossy liquid blood, and persistent destruction across all 5 maps. Plus v0.6.0-dev #1 just unlocked in Breach ($8) and all 5 maps stay live at $4. Equal votes for everyone in Discord.",
+    "boton": "Join Discord (v0.6.1 + Clips)"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD · v0.6.0 LIVE",
-    "nota": "v0.6.0-dev #1 ya se puede jugar en Discord y Patreon: paredes rompibles, sierra 400V y levantadas reales.",
+    "boton": "ENTRA A DISCORD · v0.6.1 LIVE",
+    "nota": "v0.6.1 ya es jugable en $12 (cojera fisica, acustica 3D, gore 3D), v0.6.0 abrio en $8 y 5 mapas en $4.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD · v0.6.0 LIVE",
-      "nota": "v0.6.0-dev #1 is playable now: smashable walls, 400V rail saw, real injured get-ups & daily raw clips."
+      "boton": "JOIN DISCORD · v0.6.1 LIVE",
+      "nota": "v0.6.1 is live at $12 (physical limping, 3D wall acoustics, 3D gore), v0.6.0 unlocked at $8 & 5 maps at $4."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v060_dev1_demo_v5",
+    "id": "v061_launch_demo_v6",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
-    "titulo": "v0.6.0-dev #1 YA ES JUGABLE EN DISCORD Y PATREON",
-    "texto": "Acaba de salir v0.6.0-dev #1 con enemigos que se levantan heridos de verdad, paredes y pisos rompibles con C4 dejando varillas dobladas, Sierra 400V y nuevos soldados. Esta Demo gratis se queda en v0.5.4b: entra a Discord para ver clips diarios, jugar lo nuevo y votar que sigue.",
-    "boton": "Entrar a Discord (v0.6.0 + Clips)",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
+    "titulo": "v0.6.1 YA ES JUGABLE EN PATREON Y DISCORD (WIN + LINUX)",
+    "texto": "Acaba de caer v0.6.1 en Blackbox ($12): si les disparas en pierna o cadera cojean de verdad segun la herida, los disparos y pasos se apagan detras de concreto, gore 3D con hueso y cortes de Sierra 400V, sangre liquida brillante, fuego vivo y techos colapsables en los 5 mapas. Hoy tambien bajo v0.6.0-dev #1 a Breach ($8) y los 5 mapas completos siguen en $4. Esta Demo gratis se queda en v0.5.4b.",
+    "boton": "Entrar a Discord (v0.6.1 + Clips)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.6.0-dev #1 IS PLAYABLE NOW ON DISCORD & PATREON",
-      "texto": "v0.6.0-dev #1 just dropped with real injured get-ups, smashable concrete walls and floors with bent rebar, the 400V Rail Saw, and new soldiers. This free Demo stays on v0.5.4b. Jump into Discord for raw daily clips, early access builds, and live polls for v0.6.0-dev #2.",
-      "boton": "Join Discord (v0.6.0 + Clips)"
+      "titulo": "v0.6.1 IS LIVE NOW ON PATREON & DISCORD (WIN + LINUX)",
+      "texto": "v0.6.1 just dropped in Blackbox ($12): shoot a guy in the leg or hip and he physically limps and reacts to pain by hit zone, gunshots and footsteps muffle naturally behind concrete walls and floors, plus rebuilt 3D anatomical gore, glossy blood pools, live fire, and collapsing ceilings across all 5 maps. Today v0.6.0-dev #1 also unlocked in Breach ($8), and all 5 maps stay playable at $4. This Free Demo stays on v0.5.4b.",
+      "boton": "Join Discord (v0.6.1 + Clips)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v060_dev1_vip_v5",
+    "id": "v061_launch_vip_v6",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v060_dev1_banner.jpg",
-    "titulo": "v0.6.0-dev #1 EN VIVO EN BLACKBOX DIRECTOR",
-    "texto": "La primera build jugable de v0.6.0 ya cayo en Discord (#builds-blackbox-director) y Patreon ($12): levantadas reales de heridos, paredes y pisos rompibles con C4, Sierra 400V y 18 zombis pulidos. Compraste antes en itch? Entra a Discord con tu recibo para reclamar gratis tu rol dorado Founding VIP.",
-    "boton": "Ir a Discord (Descarga v0.6.0)",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
+    "titulo": "v0.6.1 EN VIVO (WIN + LINUX) + v0.6.0 ABIERTO EN $8 BREACH",
+    "texto": "Ya puedes bajar v0.6.1 en Windows y Linux nativo desde #builds-blackbox-director ($12 y Founding VIP): cojera fisica real por herida, acustica 3D por muros y pisos, gore 3D anatomico con Sierra 400V y Prensa 50T, sangre liquida y destruccion persistente en los 5 mapas. Si estas en Breach ($8), ya tienes v0.6.0-dev #1 desbloqueada en #builds-breach-specialist.",
+    "boton": "Ir a Discord (Descargas VIP)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.6.0-dev #1 IS LIVE IN BLACKBOX DIRECTOR",
-      "texto": "The first playable v0.6.0 build just dropped in Discord (#builds-blackbox-director) and Patreon ($12): real injured get-ups, smashable walls and floors, 400V Rail Saw, and 18 cleaned-up zombies. Bought early on itch? Show your receipt in Discord to claim your permanent gold Founding VIP role.",
-      "boton": "Open Discord (Download v0.6.0)"
+      "titulo": "v0.6.1 LIVE (WIN + LINUX) + v0.6.0 UNLOCKED IN $8 BREACH",
+      "texto": "v0.6.1 is ready to download for both Windows and Native Linux in #builds-blackbox-director ($12 & Founding VIP): real physical limping by hit zone, 3D wall and floor acoustics, rebuilt 3D anatomical gore with the 400V Rail Saw and 50T Press, glossy liquid blood, and persistent destruction across all 5 maps. Breach Specialist ($8) just unlocked v0.6.0-dev #1 in #builds-breach-specialist.",
+      "boton": "Open Discord (VIP Downloads)"
     }
   },
   "versiones": [
     {
+      "ver": "0.6.1",
+      "edicion": "COMPLETA",
+      "resumen": "v0.6.1 YA JUGABLE en Windows y Linux nativo para Blackbox Director ($12) y Founding VIP: dolor por zona con cojera fisica real y caidas segun donde les diste, acustica 3D real con disparos y pasos amortiguados detras de muros y pisos, gore 3D anatomico con hueso y cortes limpios en Sierra 400V y Prensa 50T, sangre liquida brillante, reflejos al chocar o caer, levantadas fisicas desde el suelo, fuego vivo, techos colapsables y escombros persistentes en los 5 mapas.",
+      "en": "v0.6.1 PLAYABLE NOW for Windows and Native Linux in Blackbox Director ($12) and Founding VIP: real hit-zone pain with physical limping and zone-based falls, 3D room and wall acoustics muffling shots and footsteps behind concrete, rebuilt 3D anatomical gore with exposed bone and clean cuts on the 400V Rail Saw and 50T Press, glossy liquid blood pools, wall-brace and mid-air reflexes, physical floor get-ups, live fire, collapsing ceilings, and persistent rubble across all 5 maps."
+    },
+    {
       "ver": "0.6.0",
       "edicion": "COMPLETA",
-      "resumen": "v0.6.0-dev #1 YA JUGABLE en Blackbox Director ($12) y Founding VIP: enemigos heridos que reaccionan a como cayeron y se levantan de verdad (si estan muy mal les falla el brazo antes de volver a empujar). Paredes, pisos y techos rompibles con C4 dejando varillas dobladas. Sierra electrica 400V en el Laboratorio. Nuevos soldados urbanos, sangre mas limpia y 18 zombis pulidos con combates mas fluidos. En camino (dev #2): reflejos reales contra muros y en el aire.",
-      "en": "v0.6.0-dev #1 PLAYABLE NOW for Blackbox Director ($12) and Founding VIP: wounded enemies react to how they fell and struggle back up for real (their arm can even buckle on the first push if badly hurt). Smashable concrete walls, floors, and ceilings with C4 leaving bent rebar. 400V Rail Saw in the Lab. New urban soldiers, cleaner blood splatter, and 18 cleaned-up zombies with smoother big crowd fights. Next up (dev #2): wall-brace and mid-air reflexes."
+      "resumen": "v0.6.0-dev #1 YA DESBLOQUEADA en Breach Specialist ($8) y Blackbox ($12): enemigos heridos que se levantan de verdad, paredes y pisos rompibles con C4 dejando varillas dobladas, Sierra electrica 400V, nuevos soldados urbanos y 18 zombis pulidos en los 5 mapas.",
+      "en": "v0.6.0-dev #1 NOW UNLOCKED for Breach Specialist ($8) and Blackbox ($12): real injured get-ups, smashable concrete walls and floors leaving bent steel rebar, 400V Rail Saw in the Lab, urban soldiers, and 18 cleaned-up zombies across all 5 maps."
     },
     {
       "ver": "0.5.4b",
       "edicion": "PUBLICA",
-      "resumen": "Demo publica congelada y Completa estable (Patreon todos los tiers): corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio. La Completa incluye La Casona, Cementerio, Oficinas, 4v4 y Dron.",
-      "en": "Frozen public Demo and stable Full Edition (all Patreon tiers): fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab. Full Edition adds The Manor, Cemetery, Blackout Offices, 4v4 Squads, and Free Drone."
+      "resumen": "Demo publica congelada y Completa estable ($4 Field Operative y superiores): corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio. La Completa incluye La Casona, Cementerio, Oficinas, 4v4 y Dron.",
+      "en": "Frozen public Demo and stable Full Edition ($4 Field Operative and up): fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab. Full Edition adds The Manor, Cemetery, Blackout Offices, 4v4 Squads, and Free Drone."
     },
     {
       "ver": "0.5.3",
