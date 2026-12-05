@@ -2,51 +2,51 @@
   "activo": true,
   "version": "0.6.1",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-  "titulo": "v0.6.1 YA ES JUGABLE (WIN + LINUX) + v0.6.0 BAJO A $8",
-  "texto": "Ya salio v0.6.1 en Blackbox ($12) con cojera fisica real por zona de herida, acustica 3D a traves de muros y pisos, gore 3D anatomico con Sierra 400V y Prensa 50T, sangre liquida y destruccion persistente en los 5 mapas. Ademas v0.6.0-dev #1 ya abrio en Breach ($8) y los 5 mapas completos siguen en $4. Todos votan igual en Discord.",
-  "boton": "Entrar a Discord (v0.6.1 + Clips)",
+  "titulo": "JUEGO COMPLETO ($5) Y EARLY ACCESS DIA 1 ($10) EN VIVO",
+  "texto": "Ya puedes jugar la version mas nueva en Blackbox Early Access ($10): cojera fisica real por zona de impacto, acustica 3D detras de muros, gore anatomico reconstruido, fuego vivo y techos colapsables. O desbloquea todos los mapas completos (La Casona, Oficinas, Cementerio), 4v4 y Zombis en Full Game Access ($5).",
+  "boton": "Entrar a Discord (Clips + Descargas)",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "v0.6.1 IS LIVE (WIN + LINUX) + v0.6.0 UNLOCKED AT $8",
-    "texto": "v0.6.1 just dropped in Blackbox ($12) with real physical limping by hit zone, 3D acoustics through walls and floors, anatomical 3D gore with the 400V Rail Saw and 50T Press, glossy liquid blood, and persistent destruction across all 5 maps. Plus v0.6.0-dev #1 just unlocked in Breach ($8) and all 5 maps stay live at $4. Equal votes for everyone in Discord.",
-    "boton": "Join Discord (v0.6.1 + Clips)"
+    "titulo": "FULL GAME ($5) & DAY-1 EARLY ACCESS ($10) LIVE NOW",
+    "texto": "Play the latest experimental build in Blackbox Early Access ($10): real physical limping by hit zone, 3D wall acoustics, rebuilt anatomical gore, live fire, and collapsing ceilings. Or unlock all full combat and zombie maps (The Manor, Blackout Offices, Midnight Cemetery), 4v4 Squads, and Free Recon Drone in Full Game Access ($5).",
+    "boton": "Join Discord (Clips + Downloads)"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD · v0.6.1 LIVE",
-    "nota": "v0.6.1 ya es jugable en $12 (cojera fisica, acustica 3D, gore 3D), v0.6.0 abrio en $8 y 5 mapas en $4.",
+    "boton": "ENTRA A DISCORD · CLIPS Y BUILDS",
+    "nota": "Juego completo con todos los mapas ($5) y builds experimentales dia 1 ($10) en Windows y Linux.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD · v0.6.1 LIVE",
-      "nota": "v0.6.1 is live at $12 (physical limping, 3D wall acoustics, 3D gore), v0.6.0 unlocked at $8 & 5 maps at $4."
+      "boton": "JOIN DISCORD · CLIPS & BUILDS",
+      "nota": "Full Game with all extra maps ($5) & Day-1 experimental builds ($10) on Windows & Linux."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v061_launch_demo_v6",
+    "id": "v061_launch_demo_v7",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "v0.6.1 YA ES JUGABLE EN PATREON Y DISCORD (WIN + LINUX)",
-    "texto": "Acaba de caer v0.6.1 en Blackbox ($12): si les disparas en pierna o cadera cojean de verdad segun la herida, los disparos y pasos se apagan detras de concreto, gore 3D con hueso y cortes de Sierra 400V, sangre liquida brillante, fuego vivo y techos colapsables en los 5 mapas. Hoy tambien bajo v0.6.0-dev #1 a Breach ($8) y los 5 mapas completos siguen en $4. Esta Demo gratis se queda en v0.5.4b.",
-    "boton": "Entrar a Discord (v0.6.1 + Clips)",
+    "titulo": "DESBLOQUEA EL JUEGO COMPLETO EN PATREON Y DISCORD",
+    "texto": "Juega todos los mapas completos (La Casona, Oficinas, Cementerio), Escuadrones 4v4, Dron y Zombis con Full Game Access ($5/mes), o entra desde el dia 1 a las nuevas fisicas de cojera, acustica 3D, gore reconstruido y fuego vivo en Blackbox Early Access ($10/mes). Descarga en 1 clic para Windows y Linux.",
+    "boton": "Entrar a Discord (Clips + Juego Completo)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.6.1 IS LIVE NOW ON PATREON & DISCORD (WIN + LINUX)",
-      "texto": "v0.6.1 just dropped in Blackbox ($12): shoot a guy in the leg or hip and he physically limps and reacts to pain by hit zone, gunshots and footsteps muffle naturally behind concrete walls and floors, plus rebuilt 3D anatomical gore, glossy blood pools, live fire, and collapsing ceilings across all 5 maps. Today v0.6.0-dev #1 also unlocked in Breach ($8), and all 5 maps stay playable at $4. This Free Demo stays on v0.5.4b.",
-      "boton": "Join Discord (v0.6.1 + Clips)"
+      "titulo": "UNLOCK THE FULL GAME ON PATREON & DISCORD",
+      "texto": "Unlock all full maps (The Manor, Blackout Offices, Midnight Cemetery), 4v4 Squads, Recon Drone, and Zombie Survival with Full Game Access ($5/mo), or play Day-1 experimental builds (physical limping, 3D wall acoustics, rebuilt gore, live fire) in Blackbox Early Access ($10/mo). 1-click Windows & Linux downloads.",
+      "boton": "Join Discord (Clips + Full Game)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v061_launch_vip_v6",
+    "id": "v061_launch_vip_v7",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "v0.6.1 EN VIVO (WIN + LINUX) + v0.6.0 ABIERTO EN $8 BREACH",
-    "texto": "Ya puedes bajar v0.6.1 en Windows y Linux nativo desde #builds-blackbox-director ($12 y Founding VIP): cojera fisica real por herida, acustica 3D por muros y pisos, gore 3D anatomico con Sierra 400V y Prensa 50T, sangre liquida y destruccion persistente en los 5 mapas. Si estas en Breach ($8), ya tienes v0.6.0-dev #1 desbloqueada en #builds-breach-specialist.",
+    "titulo": "BUILDS VIP ACTUALIZADAS (WIN + LINUX)",
+    "texto": "La ultima build experimental ya esta lista en #builds-blackbox-director ($10 Blackbox Early Access y Founding VIP). El Juego Completo estable ya esta actualizado en #builds-breach-specialist ($5 Full Game Access y primeros supporters de $4).",
     "boton": "Ir a Discord (Descargas VIP)",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "v0.6.1 LIVE (WIN + LINUX) + v0.6.0 UNLOCKED IN $8 BREACH",
-      "texto": "v0.6.1 is ready to download for both Windows and Native Linux in #builds-blackbox-director ($12 & Founding VIP): real physical limping by hit zone, 3D wall and floor acoustics, rebuilt 3D anatomical gore with the 400V Rail Saw and 50T Press, glossy liquid blood, and persistent destruction across all 5 maps. Breach Specialist ($8) just unlocked v0.6.0-dev #1 in #builds-breach-specialist.",
+      "titulo": "VIP BUILDS UPDATED (WIN + LINUX)",
+      "texto": "The latest experimental build is ready for Windows and Linux in #builds-blackbox-director ($10 Blackbox Early Access & Founding VIP). The stable Full Game build is updated in #builds-breach-specialist ($5 Full Game Access & early $4 supporters).",
       "boton": "Open Discord (VIP Downloads)"
     }
   },
@@ -54,38 +54,26 @@
     {
       "ver": "0.6.1",
       "edicion": "COMPLETA",
-      "resumen": "v0.6.1 YA JUGABLE en Windows y Linux nativo para Blackbox Director ($12) y Founding VIP: dolor por zona con cojera fisica real y caidas segun donde les diste, acustica 3D real con disparos y pasos amortiguados detras de muros y pisos, gore 3D anatomico con hueso y cortes limpios en Sierra 400V y Prensa 50T, sangre liquida brillante, reflejos al chocar o caer, levantadas fisicas desde el suelo, fuego vivo, techos colapsables y escombros persistentes en los 5 mapas.",
-      "en": "v0.6.1 PLAYABLE NOW for Windows and Native Linux in Blackbox Director ($12) and Founding VIP: real hit-zone pain with physical limping and zone-based falls, 3D room and wall acoustics muffling shots and footsteps behind concrete, rebuilt 3D anatomical gore with exposed bone and clean cuts on the 400V Rail Saw and 50T Press, glossy liquid blood pools, wall-brace and mid-air reflexes, physical floor get-ups, live fire, collapsing ceilings, and persistent rubble across all 5 maps."
+      "resumen": "Disponible en Windows y Linux nativo para Blackbox Early Access ($10) y Founding VIP: dolor por zona con cojera fisica real, acustica 3D detras de muros y pisos, gore anatomico reconstruido con hueso expuesto, sangre liquida brillante, reflejos fisicos, fuego vivo, techos colapsables y escombros persistentes.",
+      "en": "Live for Windows and Native Linux in Blackbox Early Access ($10) and Founding VIP: hit-zone pain with real physical limping, 3D wall and floor acoustics, rebuilt anatomical gore with exposed bone, glossy liquid blood, physical reflexes, live fire, collapsing ceilings, and persistent rubble."
     },
     {
       "ver": "0.6.0",
       "edicion": "COMPLETA",
-      "resumen": "v0.6.0-dev #1 YA DESBLOQUEADA en Breach Specialist ($8) y Blackbox ($12): enemigos heridos que se levantan de verdad, paredes y pisos rompibles con C4 dejando varillas dobladas, Sierra electrica 400V, nuevos soldados urbanos y 18 zombis pulidos en los 5 mapas.",
-      "en": "v0.6.0-dev #1 NOW UNLOCKED for Breach Specialist ($8) and Blackbox ($12): real injured get-ups, smashable concrete walls and floors leaving bent steel rebar, 400V Rail Saw in the Lab, urban soldiers, and 18 cleaned-up zombies across all 5 maps."
+      "resumen": "Disponible en Full Game Access ($5) y Blackbox ($10): todos los mapas completos (La Casona, Oficinas, Cementerio, Casa de Tiro, Lab), enemigos heridos que se levantan, paredes y pisos rompibles con varillas dobladas, Sierra 400V, soldados urbanos y 18 zombis pulidos.",
+      "en": "Live in Full Game Access ($5) and Blackbox ($10): all full maps (The Manor, Blackout Offices, Midnight Cemetery, Shoot House, Lab), injured get-ups, smashable concrete with bent rebar, 400V Rail Saw, urban soldiers, and 18 reworked zombies."
     },
     {
       "ver": "0.5.4b",
       "edicion": "PUBLICA",
-      "resumen": "Demo publica congelada y Completa estable ($4 Field Operative y superiores): corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio. La Completa incluye La Casona, Cementerio, Oficinas, 4v4 y Dron.",
-      "en": "Frozen public Demo and stable Full Edition ($4 Field Operative and up): fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab. Full Edition adds The Manor, Cemetery, Blackout Offices, 4v4 Squads, and Free Drone."
+      "resumen": "Demo publica gratuita: corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio.",
+      "en": "Free public Demo: fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab."
     },
     {
       "ver": "0.5.3",
       "edicion": "PUBLICA",
-      "resumen": "Descarga mas ligera y gran salto de fluidez en el Laboratorio lleno de cuerpos. Corrige puertas flotantes, spawn sobre la Prensa 50T, agarre sin atravesar camara, polvo en Casa de Tiro, gotas bajo linterna y tarjeta en vivo de Discord.",
-      "en": "Lighter download and major smoothness jump in a packed Lab. Fixes floating door debris, 50T Press spawns, close grab camera clipping, Shoot House dust, flashlight blood trails, and adds live Discord card."
-    },
-    {
-      "ver": "0.5.2",
-      "edicion": "PUBLICA",
-      "resumen": "Vista Medica 3D re-esculpida, Rayos X 3D, Gel Balistico con cavidad interna, enemigos activos en Laboratorio, Prensa Hidraulica 50T y sangre carmesi ampliada.",
-      "en": "Re-sculpted 3D Medical View, 3D X-Ray, Ballistic Gel with internal wound cavity, active Lab enemies, 50T Hydraulic Press, and vivid crimson blood."
-    },
-    {
-      "ver": "0.5.1",
-      "edicion": "PUBLICA",
-      "resumen": "Correcciones de cierres, enfermeros automaticos, zombis agarrables, explosiones con onda expansiva y Taser X26P.",
-      "en": "Crash fixes, automatic medics, grabbable zombies, shockwave explosions, and Taser X26P."
+      "resumen": "Descarga mas ligera y gran salto de fluidez en el Laboratorio lleno de cuerpos. Corrige puertas flotantes, spawn sobre la Prensa 50T, agarre sin atravesar camara, polvo en Casa de Tiro y gotas bajo linterna.",
+      "en": "Lighter download and major smoothness jump in a packed Lab. Fixes floating door debris, 50T Press spawns, close grab camera clipping, Shoot House dust, and flashlight blood trails."
     }
   ]
 }
