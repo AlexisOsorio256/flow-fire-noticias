@@ -2,52 +2,52 @@
   "activo": true,
   "version": "0.6.1",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-  "titulo": "JUEGO COMPLETO ($5) Y EARLY ACCESS DIA 1 ($10) EN VIVO",
-  "texto": "Ya puedes jugar la version mas nueva en Blackbox Early Access ($10): cojera fisica real por zona de impacto, acustica 3D detras de muros, gore anatomico reconstruido, fuego vivo y techos colapsables. O desbloquea todos los mapas completos (La Casona, Oficinas, Cementerio), 4v4 y Zombis en Full Game Access ($5).",
-  "boton": "Entrar a Discord (Clips + Descargas)",
+  "titulo": "UNETE AL DISCORD OFICIAL · NUEVA ACTUALIZACION EN CAMINO",
+  "texto": "Se viene una actualizacion grande para FLOW FIRE con nuevos mapas, mejoras de combate/armas y la nueva build para Windows y Linux. Entra al Discord oficial para ver avances reales en vivo, mandar feedback directo y enterarte primero apenas salga (ademas de acceso al Juego Completo $5 y Early Access $10).",
+  "boton": "Entrar al Discord Oficial",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FULL GAME ($5) & DAY-1 EARLY ACCESS ($10) LIVE NOW",
-    "texto": "Play the latest experimental build in Blackbox Early Access ($10): real physical limping by hit zone, 3D wall acoustics, rebuilt anatomical gore, live fire, and collapsing ceilings. Or unlock all full combat and zombie maps (The Manor, Blackout Offices, Midnight Cemetery), 4v4 Squads, and Free Recon Drone in Full Game Access ($5).",
-    "boton": "Join Discord (Clips + Downloads)"
+    "titulo": "JOIN OFFICIAL DISCORD · MAJOR UPDATE IN THE WORKS",
+    "texto": "A major FLOW FIRE update is on the way with new maps, weapon and combat upgrades, and a new Windows & Linux build. Join the official Discord to watch raw dev progress, share direct feedback, and be first to know when the new build drops (plus Full Game $5 and Day-1 Early Access $10 vaults).",
+    "boton": "Join Official Discord"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD · CLIPS Y BUILDS",
-    "nota": "Juego completo con todos los mapas ($5) y builds experimentales dia 1 ($10) en Windows y Linux.",
+    "boton": "ENTRA AL DISCORD OFICIAL",
+    "nota": "Avances en vivo de la proxima actualizacion, feedback directo y descargas (Windows y Linux).",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD · CLIPS & BUILDS",
-      "nota": "Full Game with all extra maps ($5) & Day-1 experimental builds ($10) on Windows & Linux."
+      "boton": "JOIN OFFICIAL DISCORD",
+      "nota": "Live progress on the next major update, direct feedback, and full builds (Windows & Linux)."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v061_launch_demo_v7",
+    "id": "discord_major_update_v8",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "DESBLOQUEA EL JUEGO COMPLETO EN PATREON Y DISCORD",
-    "texto": "Juega todos los mapas completos (La Casona, Oficinas, Cementerio), Escuadrones 4v4, Dron y Zombis con Full Game Access ($5/mes), o entra desde el dia 1 a las nuevas fisicas de cojera, acustica 3D, gore reconstruido y fuego vivo en Blackbox Early Access ($10/mes). Descarga en 1 clic para Windows y Linux.",
-    "boton": "Entrar a Discord (Clips + Juego Completo)",
+    "titulo": "UNETE AL DISCORD OFICIAL · SE VIENE NUEVA BUILD",
+    "texto": "Estamos cerrando una actualizacion grande de FLOW FIRE (mapas nuevos, mejoras de armas y combate). Entra gratis al Discord oficial para ver los avances en vivo en #sneak-peeks, proponer ideas y ser de los primeros en probar la nueva build en Windows y Linux. Tambien ahi encuentras el Juego Completo ($5) y Early Access Dia 1 ($10).",
+    "boton": "Entrar al Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "UNLOCK THE FULL GAME ON PATREON & DISCORD",
-      "texto": "Unlock all full maps (The Manor, Blackout Offices, Midnight Cemetery), 4v4 Squads, Recon Drone, and Zombie Survival with Full Game Access ($5/mo), or play Day-1 experimental builds (physical limping, 3D wall acoustics, rebuilt gore, live fire) in Blackbox Early Access ($10/mo). 1-click Windows & Linux downloads.",
-      "boton": "Join Discord (Clips + Full Game)"
+      "titulo": "JOIN OFFICIAL DISCORD · MAJOR BUILD COMING SOON",
+      "texto": "We are wrapping up a major FLOW FIRE update (new maps, weapon and combat upgrades). Join the official Discord free to watch raw progress in #sneak-peeks, share feedback directly, and be first to know when the new Windows & Linux build drops. Full Game ($5) and Day-1 Early Access ($10) vaults live there too.",
+      "boton": "Join Official Discord"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v061_launch_vip_v7",
+    "id": "discord_vip_update_v8",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "BUILDS VIP ACTUALIZADAS (WIN + LINUX)",
-    "texto": "La ultima build experimental ya esta lista en #builds-blackbox-director ($10 Blackbox Early Access y Founding VIP). El Juego Completo estable ya esta actualizado en #builds-breach-specialist ($5 Full Game Access y primeros supporters de $4).",
-    "boton": "Ir a Discord (Descargas VIP)",
+    "titulo": "SE VIENE NUEVA BUILD VIP EN DISCORD (WIN + LINUX)",
+    "texto": "Estamos cerrando la proxima actualizacion grande de FLOW FIRE. Asegurate de estar en el Discord oficial para ver avances en #sneak-peeks y descargar la nueva build apenas caiga en #builds-blackbox ($10 Blackbox y Founding VIP) y #builds-full-game ($5 Full Game y supporters OG de $4).",
+    "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "VIP BUILDS UPDATED (WIN + LINUX)",
-      "texto": "The latest experimental build is ready for Windows and Linux in #builds-blackbox-director ($10 Blackbox Early Access & Founding VIP). The stable Full Game build is updated in #builds-breach-specialist ($5 Full Game Access & early $4 supporters).",
-      "boton": "Open Discord (VIP Downloads)"
+      "titulo": "NEW VIP BUILD DROPPING SOON IN DISCORD (WIN + LINUX)",
+      "texto": "We are wrapping up the next major FLOW FIRE update. Stay plugged into the official Discord for raw previews in #sneak-peeks and 1-click downloads the moment the new build drops in #builds-blackbox ($10 Blackbox & Founding VIP) and #builds-full-game ($5 Full Game & early $4 supporters).",
+      "boton": "Open Official Discord"
     }
   },
   "versiones": [
