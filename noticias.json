@@ -1,15 +1,15 @@
 {
   "activo": true,
   "version": "0.6.3",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-  "titulo": "FLOW FIRE v0.6.3 · JUEGO COMPLETO EN PATREON",
-  "texto": "La Demo Gratuita incluye Casa de Tiro y una probadita de la Armeria 3D (AK-47, Glock 19 y mira EXPS3). Desbloquea todos los mapas completos, Modo Zombis, arsenal completo con miras y laseres tacticos, y builds experimentales Dia 1 en Patreon ($5 Juego Completo / $10 Blackbox).",
-  "boton": "Desbloquear en Patreon",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
+  "titulo": "FLOW FIRE v0.6.3 · VERSION COMPLETA",
+  "texto": "La Demo incluye Casa de Tiro y muestra de la Armeria 3D (AK-47, Glock 19, EXPS3). La version completa desbloquea los 4 mapas, Modo Zombis, arsenal completo y builds anticipadas en Patreon.",
+  "boton": "Ver version completa",
   "enlace": "https://www.patreon.com/c/FlowFire/membership",
   "en": {
-    "titulo": "FLOW FIRE v0.6.3 · FULL GAME ON PATREON",
-    "texto": "The Free Demo covers Shoot House and a 3D Armory preview (AK-47, Glock 19, EXPS3 optic). Unlock every full map, Zombie Survival, the full weapon/optics/laser arsenal, and Day-1 experimental builds on Patreon ($5 Full Game / $10 Blackbox).",
-    "boton": "Unlock on Patreon"
+    "titulo": "FLOW FIRE v0.6.3 · FULL GAME",
+    "texto": "The Demo covers Shoot House and a 3D Armory preview (AK-47, Glock 19, EXPS3). The Full Game unlocks all 4 maps, Zombie Survival, the full weapon/optics roster, and early builds on Patreon.",
+    "boton": "View Full Game"
   },
   "discord_card": {
     "boton": "ENTRA AL DISCORD OFICIAL",
@@ -22,31 +22,31 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3_demo_full_upgrade",
-    "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-    "titulo": "ESTAS JUGANDO LA DEMO GRATUITA v0.6.3",
-    "texto": "Esta Demo incluye Casa de Tiro con la nueva lente Bodycam y una probadita de la Armeria 3D (AK-47, Glock 19 y EXPS3). El Juego Completo en Patreon desbloquea el resto de mapas y modos (incluido Zombis), todas las armas, miras y laseres tacticos, y builds Dia 1 ($5 Juego Completo / $10 Blackbox).",
-    "boton": "Ver el Juego Completo (Patreon)",
+    "id": "v0_6_3_demo_clean",
+    "popup": false,
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
+    "titulo": "FLOW FIRE · DEMO v0.6.3",
+    "texto": "Incluye Casa de Tiro y muestra de la Armeria 3D (AK-47, Glock 19, EXPS3). La version completa desbloquea los 4 mapas, Modo Zombis, arsenal completo y builds anticipadas en Patreon.",
+    "boton": "Ver version completa",
     "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "titulo": "YOU ARE PLAYING FREE DEMO v0.6.3",
-      "texto": "This Demo includes Shoot House with the rebuilt Bodycam lens and a 3D Armory preview (AK-47, Glock 19, EXPS3). Full Game builds on Patreon unlock the remaining maps and modes (including Zombies), the full weapon/optics/laser roster, and Day-1 builds ($5 Full Game / $10 Blackbox).",
-      "boton": "Get the Full Game (Patreon)"
+      "titulo": "FLOW FIRE · DEMO v0.6.3",
+      "texto": "Includes Shoot House and a 3D Armory preview (AK-47, Glock 19, EXPS3). The Full Game unlocks all 4 maps, Zombie Survival, the full weapon/optics roster, and early builds on Patreon.",
+      "boton": "View Full Game"
     }
   },
   "completa": {
     "activo": true,
     "id": "v0_6_3_full_live",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-    "titulo": "BUILD v0.6.3 EN VIVO · DESCARGA EN PATREON",
-    "texto": "Ya salio v0.6.3 en Patreon ($10 Blackbox): nueva lente bodycam con mejor contraste nocturno, miras ADS reales (EXPS3, T-2, Glock RMR) con laseres tacticos y fisicas afinadas. La build estable completa (v0.6.2) sigue actualizada para miembros de $5. Descarga tu build directo desde tu post en Patreon.",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
+    "titulo": "BUILD v0.6.3 DISPONIBLE EN PATREON",
+    "texto": "Nueva lente bodycam con contraste nocturno mejorado, miras ADS (EXPS3, T-2, Glock RMR) con laseres tacticos y fisicas afinadas. Descarga tu build actualizada desde tu post en Patreon.",
     "boton": "Abrir Patreon",
     "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "titulo": "BUILD v0.6.3 LIVE · DOWNLOAD ON PATREON",
-      "texto": "v0.6.3 is live on Patreon ($10 Blackbox): rebuilt bodycam lens with deeper night contrast, crisp ADS optics (EXPS3, T-2, Glock RMR) with tactical lasers, and refined hit physics. Stable Full Game (v0.6.2) is updated for $5 members. Grab your latest build directly from your Patreon post.",
+      "titulo": "BUILD v0.6.3 LIVE ON PATREON",
+      "texto": "Rebuilt bodycam lens with deeper night contrast, crisp ADS optics (EXPS3, T-2, Glock RMR) with tactical lasers, and refined hit physics. Grab your updated build from your Patreon post.",
       "boton": "Open Patreon"
     }
   },
