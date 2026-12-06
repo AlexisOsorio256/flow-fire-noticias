@@ -1,52 +1,52 @@
 {
   "activo": true,
   "version": "0.6.2",
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-  "titulo": "NUEVA ACTUALIZACION EN VIVO (WIN + LINUX) · PATREON $5 / $10",
-  "texto": "Ya disponible en Blackbox Early Access ($10): Armeria 3D interactiva con vista real al apuntar, miras y monturas reales estilo Bodycam (AK B-13, MP5 claw, Glock MOS, Desert Eagle con miras de hierro), laser tactico reactivo al humo en V, audio MEMS crudo, mejoras de fogonazo, linterna, impactos y sangre oscura, censura facial con profundidad, fisicas Euphoria mas suaves y fuerte mejora de rendimiento. Ademas el Juego Completo (todos los mapas, 4v4 y zombis) esta activo en Full Game Access ($5).",
-  "boton": "Entrar a Discord (Clips + Descargas)",
-  "enlace": "https://discord.gg/nAEc3Mn4r",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
+  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
+  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones. Redisenamos mapas, iluminacion, miras y laseres reales, una Armeria 3D mucho mas completa y ambiciosa, el gore y una nueva evolucion en nuestro motor de animaciones fisicas avanzadas. Entra al Discord oficial y desbloquea el Juego Completo ($5) o las Builds Experimentales Dia 1 ($10) en Patreon.",
+  "boton": "Jugar la version actual (Patreon)",
+  "enlace": "https://www.patreon.com/c/FlowFire/membership",
   "en": {
-    "titulo": "NEW UPDATE LIVE (WIN + LINUX) · PATREON $5 / $10",
-    "texto": "Live now in Blackbox Early Access ($10): 3D Gunsmith Armory workbench with live ADS sight preview, realistic Bodycam optics and real rail mounts (AK B-13, MP5 claw, Glock MOS, pure iron sights on Desert Eagle), smoke-reactive tactical laser on V, raw MEMS bodycam audio, upgraded muzzle flash, flashlight, bullet impacts and venous blood, depth-aware face blur, smoother Euphoria physics, and major CPU/GPU performance gains. Plus the complete Full Game (all extra maps, 4v4 squads & zombies) is live at $5.",
-    "boton": "Join Discord (Clips + Downloads)"
+    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
+    "texto": "This early Demo of FLOW FIRE is far behind the latest updates. Rebuilt maps, sharper lighting, real optics and tactical lasers, a much more complete and ambitious 3D Armory, rawer gore, and a major leap in our advanced physical animation engine. Join our official Discord and unlock the Full PC Game ($5) or Day-1 Experimental Builds ($10) on Patreon.",
+    "boton": "Play the Current Build (Patreon)"
   },
   "discord_card": {
-    "boton": "ENTRA A DISCORD · CLIPS Y BUILDS",
-    "nota": "Juego completo ($5) y builds experimentales dia 1 ($10) en Windows y Linux.",
+    "boton": "ENTRA AL DISCORD OFICIAL",
+    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($5) o Builds Dia 1 ($10) en Patreon.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "boton": "JOIN DISCORD · CLIPS & BUILDS",
-      "nota": "Full Game ($5) & Day-1 experimental builds ($10) for Windows & Linux."
+      "boton": "JOIN THE OFFICIAL DISCORD",
+      "nota": "Raw dev footage, clips, and Full Game ($5) or Day-1 Experimental Builds ($10) on Patreon."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_2_demo",
+    "id": "v0_6_2_demo_leap",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "JUEGO COMPLETO Y BUILDS DIA 1 EN PATREON Y DISCORD",
-    "texto": "Nuevo salto jugable en Blackbox Early Access ($10): Armeria 3D interactiva con vista real al apuntar, miras y monturas reales estilo Bodycam (AK B-13, MP5 claw, Glock MOS, Desert Eagle con miras de hierro), laser tactico reactivo al humo en V, audio MEMS crudo, mejoras de fogonazo, linterna, impactos y sangre oscura, censura facial con profundidad, fisicas Euphoria mas suaves y fuerte mejora de rendimiento. Tambien puedes desbloquear todos los mapas completos, 4v4 y Zombis en Full Game Access ($5).",
-    "boton": "Entrar a Discord (Clips + Juego Completo)",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
+    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
+    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel frente a esta demo inicial: mapas redisenados, mejor iluminacion, miras reales y laseres tacticos, una Armeria 3D mucho mas completa y ambiciosa, gore mas crudo y una nueva evolucion en nuestro motor de animaciones fisicas avanzadas. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($5 Juego Completo / $10 Builds Experimentales Dia 1) y en nuestro Discord oficial.",
+    "boton": "Jugar la version actual (Patreon)",
+    "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "titulo": "FULL GAME & DAY-1 BUILDS LIVE ON PATREON & DISCORD",
-      "texto": "New playable upgrade in Blackbox Early Access ($10): 3D Gunsmith Armory workbench with live ADS sight preview, realistic Bodycam optics and real rail mounts (AK B-13, MP5 claw, Glock MOS, pure iron sights on Desert Eagle), smoke-reactive tactical laser on V, raw MEMS bodycam audio, upgraded muzzle flash, flashlight, bullet impacts and venous blood, depth-aware face blur, smoother Euphoria physics, and major CPU/GPU performance gains. Or unlock all full maps, 4v4 Squads and Zombies with Full Game Access ($5).",
-      "boton": "Join Discord (Clips + Full Game)"
+      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
+      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo: rebuilt maps, sharper lighting, real optics and tactical lasers, a much more complete and ambitious 3D Armory, rawer gore, and a major evolution in our advanced physical animation engine. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($5 Full Game / $10 Day-1 Experimental Builds) and in our official Discord.",
+      "boton": "Play the Current Build (Patreon)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_6_2_vip",
+    "id": "v0_6_2_full_leap",
     "popup": true,
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v061_launch_banner_ingame.jpg",
-    "titulo": "NUEVA BUILD VIP EN VIVO (WIN + LINUX)",
-    "texto": "Ya puedes descargar la nueva build en #builds-blackbox-director ($10 y Founding VIP): Armeria 3D interactiva con vista real al apuntar, miras y monturas reales estilo Bodycam (AK B-13, MP5 claw, Glock MOS, Desert Eagle con miras de hierro), laser tactico reactivo al humo en V, audio MEMS crudo, mejoras de fogonazo, linterna, impactos y sangre oscura, censura facial con profundidad, fisicas Euphoria mas suaves y fuerte mejora de rendimiento. La version estable completa esta actualizada en #builds-breach-specialist ($5).",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
+    "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
+    "texto": "El salto mas grande de FLOW FIRE ya esta disponible en #builds-blackbox ($10): nueva Armeria 3D interactiva con miras y laseres reales, mapas y combate nocturno renovados, evolucion de nuestro motor de animaciones fisicas avanzadas y mejor rendimiento. La version estable completa sigue al dia en #builds-full-game ($5). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "NEW VIP BUILD LIVE (WIN + LINUX)",
-      "texto": "Ready to download for Windows and Linux in #builds-blackbox-director ($10 & Founding VIP): 3D Gunsmith Armory workbench with live ADS sight preview, realistic Bodycam optics and real rail mounts (AK B-13, MP5 claw, Glock MOS, pure iron sights on Desert Eagle), smoke-reactive tactical laser on V, raw MEMS bodycam audio, upgraded muzzle flash, flashlight, bullet impacts and venous blood, depth-aware face blur, smoother Euphoria physics, and major CPU/GPU performance gains. Stable Full Game is updated in #builds-breach-specialist ($5).",
+      "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
+      "texto": "The biggest leap in FLOW FIRE is live right now in #builds-blackbox ($10): new interactive 3D Armory with real optics and tactical lasers, reworked maps and night combat, major evolution in our advanced physical animation engine, and sharper performance. Stable Full Game builds stay updated in #builds-full-game ($5). Open our official Discord or check Patreon for 1-click downloads.",
       "boton": "Open Official Discord"
     }
   },
@@ -54,32 +54,14 @@
     {
       "ver": "0.6.2",
       "edicion": "COMPLETA",
-      "resumen": "Armeria 3D interactiva con vista real al apuntar, miras y monturas reales estilo Bodycam (AK B-13, MP5 claw, Glock MOS, Desert Eagle con miras de hierro), laser tactico reactivo al humo en V, audio MEMS crudo, mejoras de fogonazo, linterna, impactos y sangre oscura, censura facial con profundidad, fisicas Euphoria mas suaves y fuerte mejora de rendimiento.",
-      "en": "3D Gunsmith Armory workbench with live ADS sight preview, realistic Bodycam optics and real rail mounts (AK B-13, MP5 claw, Glock MOS, pure iron sights on Desert Eagle), smoke-reactive tactical laser on V, raw MEMS bodycam audio, upgraded muzzle flash, flashlight, bullet impacts and venous blood, depth-aware face blur, smoother Euphoria physics, and major CPU/GPU performance gains."
-    },
-    {
-      "ver": "0.6.1",
-      "edicion": "COMPLETA",
-      "resumen": "Disponible en Windows y Linux nativo para Blackbox Early Access ($10) y Founding VIP: dolor por zona con cojera fisica real, acustica 3D detras de muros y pisos, gore anatomico reconstruido con hueso expuesto, sangre liquida brillante, reflejos fisicos, fuego vivo, techos colapsables y escombros persistentes.",
-      "en": "Live for Windows and Native Linux in Blackbox Early Access ($10) and Founding VIP: hit-zone pain with real physical limping, 3D wall and floor acoustics, rebuilt anatomical gore with exposed bone, glossy liquid blood, physical reflexes, live fire, collapsing ceilings, and persistent rubble."
-    },
-    {
-      "ver": "0.6.0",
-      "edicion": "COMPLETA",
-      "resumen": "Disponible en Full Game Access ($5) y Blackbox ($10): todos los mapas completos (La Casona, Oficinas, Cementerio, Casa de Tiro, Lab), enemigos heridos que se levantan, paredes y pisos rompibles con varillas dobladas, Sierra 400V, soldados urbanos y 18 zombis pulidos.",
-      "en": "Live in Full Game Access ($5) and Blackbox ($10): all full maps (The Manor, Blackout Offices, Midnight Cemetery, Shoot House, Lab), injured get-ups, smashable concrete with bent rebar, 400V Rail Saw, urban soldiers, and 18 reworked zombies."
+      "resumen": "El mayor salto hasta hoy: mapas e iluminacion redisenados, Armeria 3D mucho mas completa con miras y laseres reales, evolucion del motor de animaciones fisicas avanzadas, gore mas crudo y mejor rendimiento. Disponible en Patreon y Discord.",
+      "en": "The biggest leap yet: rebuilt maps and lighting, a much more ambitious 3D Armory with real optics and tactical lasers, major evolution in our advanced physical animation engine, rawer gore, and sharper performance. Live on Patreon & Discord."
     },
     {
       "ver": "0.5.4b",
       "edicion": "PUBLICA",
-      "resumen": "Demo publica gratuita: corrige el cuelgue al disparar puertas en Casa de Tiro, habilita las 5 armas reales en la Demo y restaura el audio de C4 y Claymore en el Laboratorio.",
-      "en": "Free public Demo: fixes the Shoot House door freeze, unlocks all 5 weapons cleanly in the Demo, and restores real C4 and Claymore audio in the Lab."
-    },
-    {
-      "ver": "0.5.3",
-      "edicion": "PUBLICA",
-      "resumen": "Descarga mas ligera y gran salto de fluidez en el Laboratorio lleno de cuerpos. Corrige puertas flotantes, spawn sobre la Prensa 50T, agarre sin atravesar camara, polvo en Casa de Tiro y gotas bajo linterna.",
-      "en": "Lighter download and major smoothness jump in a packed Lab. Fixes floating door debris, 50T Press spawns, close grab camera clipping, Shoot House dust, and flashlight blood trails."
+      "resumen": "Demo publica inicial congelada (Shoot House y Laboratorio base). Ideal para probar el rendimiento en tu PC antes de saltar a las builds actuales en Patreon y Discord.",
+      "en": "Frozen early public demo (Shoot House and base Lab). Built to test performance on your PC before jumping into the current builds on Patreon & Discord."
     }
   ]
 }
