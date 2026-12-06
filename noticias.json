@@ -2,72 +2,72 @@
   "activo": true,
   "version": "0.6.3",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
-  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.6.3): Lente bodycam reconstruida con iluminacion realista y contraste nocturno mucho mas profundo, nuevas miras reales al apuntar (EXPS3 holografica, T-2 y Glock RMR) con laseres tacticos, reacciones fisicas mejoradas y mejor rendimiento en Windows y Linux. Entra al Discord oficial y desbloquea el Juego Completo ($5) o las Builds Experimentales Dia 1 ($10) en Patreon.",
-  "boton": "Jugar la version actual (Patreon)",
+  "titulo": "FLOW FIRE v0.6.3 · JUEGO COMPLETO EN PATREON",
+  "texto": "La Demo Gratuita incluye Casa de Tiro y una probadita de la Armeria 3D (AK-47, Glock 19 y mira EXPS3). Desbloquea todos los mapas completos, Modo Zombis, arsenal completo con miras y laseres tacticos, y builds experimentales Dia 1 en Patreon ($5 Juego Completo / $10 Blackbox).",
+  "boton": "Desbloquear en Patreon",
   "enlace": "https://www.patreon.com/c/FlowFire/membership",
   "en": {
-    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
-    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.6.3): Rebuilt bodycam optical lens with realistic light bloom and deeper night contrast, crisp new ADS optics (EXPS3 holographic, T-2 micro dot, Glock RMR) with tactical lasers, refined physical hit reactions, and smoother performance across Windows and Native Linux. Join our official Discord and unlock the Full PC Game ($5) or Day-1 Experimental Builds ($10) on Patreon.",
-    "boton": "Play the Current Build (Patreon)"
+    "titulo": "FLOW FIRE v0.6.3 · FULL GAME ON PATREON",
+    "texto": "The Free Demo covers Shoot House and a 3D Armory preview (AK-47, Glock 19, EXPS3 optic). Unlock every full map, Zombie Survival, the full weapon/optics/laser arsenal, and Day-1 experimental builds on Patreon ($5 Full Game / $10 Blackbox).",
+    "boton": "Unlock on Patreon"
   },
   "discord_card": {
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($5) o Builds Dia 1 ($10) en Patreon.",
+    "nota": "Clips reales, avances del desarrollo y comunidad oficial de FLOW FIRE.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev footage, clips, and Full Game ($5) or Day-1 Experimental Builds ($10) on Patreon."
+      "nota": "Raw dev footage, player clips, and the official FLOW FIRE community."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3_demo_leap",
+    "id": "v0_6_3_demo_full_upgrade",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
-    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.6.3): Lente bodycam reconstruida con iluminacion realista y contraste nocturno mucho mas profundo, nuevas miras reales al apuntar (EXPS3 holografica, T-2 y Glock RMR) con laseres tacticos, reacciones fisicas mejoradas y mejor rendimiento en Windows y Linux. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($5 Juego Completo / $10 Builds Experimentales Dia 1) y en nuestro Discord oficial.",
-    "boton": "Jugar la version actual (Patreon)",
+    "titulo": "ESTAS JUGANDO LA DEMO GRATUITA v0.6.3",
+    "texto": "Esta Demo incluye Casa de Tiro con la nueva lente Bodycam y una probadita de la Armeria 3D (AK-47, Glock 19 y EXPS3). El Juego Completo en Patreon desbloquea el resto de mapas y modos (incluido Zombis), todas las armas, miras y laseres tacticos, y builds Dia 1 ($5 Juego Completo / $10 Blackbox).",
+    "boton": "Ver el Juego Completo (Patreon)",
     "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
-      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.6.3): Rebuilt bodycam optical lens with realistic light bloom and deeper night contrast, crisp new ADS optics (EXPS3 holographic, T-2 micro dot, Glock RMR) with tactical lasers, refined physical hit reactions, and smoother performance across Windows and Native Linux. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($5 Full Game / $10 Day-1 Experimental Builds) and in our official Discord.",
-      "boton": "Play the Current Build (Patreon)"
+      "titulo": "YOU ARE PLAYING FREE DEMO v0.6.3",
+      "texto": "This Demo includes Shoot House with the rebuilt Bodycam lens and a 3D Armory preview (AK-47, Glock 19, EXPS3). Full Game builds on Patreon unlock the remaining maps and modes (including Zombies), the full weapon/optics/laser roster, and Day-1 builds ($5 Full Game / $10 Blackbox).",
+      "boton": "Get the Full Game (Patreon)"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_6_3_full_leap",
+    "id": "v0_6_3_full_live",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v062_armory_banner_ingame.jpg",
-    "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
-    "texto": "Ya salio la nueva build v0.6.3 en #builds-blackbox ($10): Lente bodycam reconstruida con iluminacion realista y contraste nocturno mucho mas profundo, nuevas miras reales al apuntar (EXPS3 holografica, T-2 y Glock RMR) con laseres tacticos, reacciones fisicas mejoradas y mejor rendimiento en Windows y Linux. La version estable completa (v0.6.2) sigue al dia en #builds-full-game ($5). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
-    "boton": "Abrir Discord Oficial",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "titulo": "BUILD v0.6.3 EN VIVO · DESCARGA EN PATREON",
+    "texto": "Ya salio v0.6.3 en Patreon ($10 Blackbox): nueva lente bodycam con mejor contraste nocturno, miras ADS reales (EXPS3, T-2, Glock RMR) con laseres tacticos y fisicas afinadas. La build estable completa (v0.6.2) sigue actualizada para miembros de $5. Descarga tu build directo desde tu post en Patreon.",
+    "boton": "Abrir Patreon",
+    "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
-      "texto": "Build v0.6.3 is live right now in #builds-blackbox ($10): Rebuilt bodycam optical lens with realistic light bloom and deeper night contrast, crisp new ADS optics (EXPS3 holographic, T-2 micro dot, Glock RMR) with tactical lasers, refined physical hit reactions, and smoother performance across Windows and Native Linux. Stable Full Game (v0.6.2) stays updated in #builds-full-game ($5). Open our official Discord or check Patreon for 1-click downloads.",
-      "boton": "Open Official Discord"
+      "titulo": "BUILD v0.6.3 LIVE · DOWNLOAD ON PATREON",
+      "texto": "v0.6.3 is live on Patreon ($10 Blackbox): rebuilt bodycam lens with deeper night contrast, crisp ADS optics (EXPS3, T-2, Glock RMR) with tactical lasers, and refined hit physics. Stable Full Game (v0.6.2) is updated for $5 members. Grab your latest build directly from your Patreon post.",
+      "boton": "Open Patreon"
     }
   },
   "versiones": [
     {
       "ver": "0.6.3",
       "edicion": "COMPLETA",
-      "resumen": "Lente bodycam reconstruida con iluminacion realista y contraste nocturno mucho mas profundo, nuevas miras reales al apuntar (EXPS3 holografica, T-2 y Glock RMR) con laseres tacticos, reacciones fisicas mejoradas y mejor rendimiento en Windows y Linux.",
-      "en": "Rebuilt bodycam optical lens with realistic light bloom and deeper night contrast, crisp new ADS optics (EXPS3 holographic, T-2 micro dot, Glock RMR) with tactical lasers, refined physical hit reactions, and smoother performance across Windows and Native Linux."
+      "resumen": "Lente bodycam reconstruida con iluminacion realista y contraste nocturno mas profundo, nuevas miras ADS (EXPS3, T-2, Glock RMR) con laseres tacticos, reacciones fisicas afinadas y mejor rendimiento en Windows y Linux.",
+      "en": "Rebuilt bodycam optical lens with realistic light bloom and deeper night contrast, crisp new ADS optics (EXPS3, T-2, Glock RMR) with tactical lasers, refined physical hit reactions, and smoother performance on Windows and Native Linux."
     },
     {
       "ver": "0.6.2",
       "edicion": "COMPLETA",
-      "resumen": "El mayor salto hasta hoy: mapas e iluminacion redisenados, Armeria 3D mucho mas completa con miras y laseres reales, evolucion del motor de animaciones fisicas avanzadas, gore mas crudo y mejor rendimiento. Disponible en Patreon y Discord.",
-      "en": "The biggest leap yet: rebuilt maps and lighting, a much more ambitious 3D Armory with real optics and tactical lasers, major evolution in our advanced physical animation engine, rawer gore, and sharper performance. Live on Patreon & Discord."
+      "resumen": "Armeria 3D con miras y laseres reales, mapas e iluminacion redisenados, evolucion del sistema fisico de impacto y mejor rendimiento. Disponible en Patreon.",
+      "en": "3D Armory with rail-mounted optics and tactical lasers, rebuilt maps and lighting, upgraded physical hit reactions, and stronger performance. Live on Patreon."
     },
     {
-      "ver": "0.5.4b",
+      "ver": "0.6.3-demo",
       "edicion": "PUBLICA",
-      "resumen": "Demo publica inicial congelada (Shoot House y Laboratorio base). Ideal para probar el rendimiento en tu PC antes de saltar a las builds actuales en Patreon y Discord.",
-      "en": "Frozen early public demo (Shoot House and base Lab). Built to test performance on your PC before jumping into the current builds on Patreon & Discord."
+      "resumen": "Demo gratuita en itch.io: Casa de Tiro con la nueva lente Bodycam y probadita de Armeria 3D (AK-47, Glock 19 y EXPS3).",
+      "en": "Free PC Demo on itch.io: Shoot House with the rebuilt Bodycam lens plus a 3D Armory preview (AK-47, Glock 19, EXPS3)."
     }
   ]
 }
