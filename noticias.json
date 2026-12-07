@@ -22,17 +22,18 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3_demo_clean",
-    "popup": false,
+    "id": "v0_6_3_demo_discord_dec07",
+    "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "FLOW FIRE · DEMO v0.6.3",
-    "texto": "Incluye Casa de Tiro y muestra de la Armeria 3D (AK-47, Glock 19, EXPS3). La version completa desbloquea los 4 mapas, Modo Zombis, arsenal completo y builds anticipadas en Patreon.",
-    "boton": "Ver version completa",
-    "enlace": "https://www.patreon.com/c/FlowFire/membership",
+    "titulo": "AVANCES NUEVOS EN EL DISCORD OFICIAL",
+    "texto": "Ya subimos las primeras capturas de los mapas y sistemas en pruebas (Trincheras, Redada y Armeria 3D expandida) en el Discord oficial. Entra para ver los avances, reportar bugs y seguir el camino hacia Steam.",
+    "boton": "Entrar al Discord",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "FLOW FIRE · DEMO v0.6.3",
-      "texto": "Includes Shoot House and a 3D Armory preview (AK-47, Glock 19, EXPS3). The Full Game unlocks all 4 maps, Zombie Survival, the full weapon/optics roster, and early builds on Patreon.",
-      "boton": "View Full Game"
+      "titulo": "NEW DEV PREVIEWS IN OUR DISCORD",
+      "texto": "First screenshots of upcoming maps and systems in internal testing (Trenches, SWAT Raid, and the expanded 3D Armory) are live in the official Discord. Join to see dev previews, report bugs, and follow the road to Steam.",
+      "boton": "Join Discord",
+      "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
