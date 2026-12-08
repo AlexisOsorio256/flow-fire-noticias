@@ -2,38 +2,38 @@
   "activo": true,
   "version": "0.6.3.1",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-  "titulo": "ÚNETE AL DISCORD OFICIAL DE FLOW FIRE",
-  "texto": "Mira avances crudos del nuevo sistema de física active ragdoll, captura de movimiento real, mapas completos (Trincheras, Redada SWAT, Cementerio, La Casona) y reporta bugs directo al dev. Entra gratis al Discord oficial para seguir cada actualización y ver cómo acceder a las ramas completas en desarrollo.",
-  "boton": "Entrar al Discord Oficial",
-  "enlace": "https://discord.gg/nAEc3Mn4r",
+  "titulo": "NUEVA DEMO v0.6.3d EN VIVO · ÚNETE AL DISCORD",
+  "texto": "Ya salió el parche v0.6.3d de la Demo Gratis (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al iniciar en 4 GB RAM y mejora el rendimiento general. Bájala en itch.io y entra gratis al Discord oficial (discord.gg/nAEc3Mn4r) para ver avances de física active ragdoll, mocap real, mapas completos y reportar bugs directo al dev.",
+  "boton": "Descargar v0.6.3d (itch.io)",
+  "enlace": "https://masterinc.itch.io/flow-fire",
   "en": {
-    "titulo": "JOIN THE OFFICIAL FLOW FIRE DISCORD",
-    "texto": "Follow raw previews of our upcoming neural active ragdoll physics, real motion capture, full maps (Trenches, SWAT Raid, Cemetery, The Manor), and report bugs directly to the dev. Join the official Discord free to track every update and access the live dev branches.",
-    "boton": "Join Official Discord"
+    "titulo": "FREE DEMO v0.6.3d LIVE · JOIN OUR DISCORD",
+    "texto": "Demo hotfix v0.6.3d is live now (Windows & Linux): fixes the Shoot House loading lock, startup freezes on 4 GB RAM PCs, and boosts overall stability. Grab the fresh build on itch.io and join our official Discord (discord.gg/nAEc3Mn4r) for raw previews of active ragdoll physics, real mocap, full maps, and direct bug reports.",
+    "boton": "Download v0.6.3d (itch.io)"
   },
   "discord_card": {
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Avances crudos, reportes de bugs directo al dev, comunidad PC y acceso a las ramas en desarrollo.",
+    "nota": "Avances crudos de mocap y active ragdoll, reportes de bugs directo al dev y acceso a las ramas completas.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev previews, direct bug reports, PC community, and access to live dev branches."
+      "nota": "Raw mocap & active ragdoll previews, direct bug reports to the dev, and access to live dev branches."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3_1_demo_discord_dic08",
+    "id": "v0_6_3d_demo_hotfix_discord_dic08",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "ÚNETE AL DISCORD OFICIAL DE FLOW FIRE",
-    "texto": "Mira avances crudos del nuevo sistema de física active ragdoll, captura de movimiento real, mapas completos (Trincheras, Redada SWAT, Cementerio, La Casona) y reporta bugs directo al dev. Entra gratis al Discord oficial para seguir cada actualización y ver cómo acceder a las ramas completas en desarrollo.",
-    "boton": "Entrar al Discord Oficial",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "titulo": "NUEVA DEMO v0.6.3d EN VIVO · ÚNETE AL DISCORD",
+    "texto": "Ya salió el parche v0.6.3d de la Demo Gratis (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al iniciar en 4 GB RAM y mejora el rendimiento general. Bájala en itch.io y entra gratis al Discord oficial (discord.gg/nAEc3Mn4r) para ver avances de física active ragdoll, mocap real, mapas completos y reportar bugs directo al dev.",
+    "boton": "Descargar v0.6.3d (itch.io)",
+    "enlace": "https://masterinc.itch.io/flow-fire",
     "en": {
-      "titulo": "JOIN THE OFFICIAL FLOW FIRE DISCORD",
-      "texto": "Follow raw previews of our upcoming neural active ragdoll physics, real motion capture, full maps (Trenches, SWAT Raid, Cemetery, The Manor), and report bugs directly to the dev. Join the official Discord free to track every update and access the live dev branches.",
-      "boton": "Join Official Discord",
-      "enlace": "https://discord.gg/nAEc3Mn4r"
+      "titulo": "FREE DEMO v0.6.3d LIVE · JOIN OUR DISCORD",
+      "texto": "Demo hotfix v0.6.3d is live now (Windows & Linux): fixes the Shoot House loading lock, startup freezes on 4 GB RAM PCs, and boosts overall stability. Grab the fresh build on itch.io and join our official Discord (discord.gg/nAEc3Mn4r) for raw previews of active ragdoll physics, real mocap, full maps, and direct bug reports.",
+      "boton": "Download v0.6.3d (itch.io)",
+      "enlace": "https://masterinc.itch.io/flow-fire"
     }
   },
   "completa": {
@@ -59,10 +59,10 @@
       "en": "Upgraded bodycam lens with cleaner low-light contrast and natural light halos, realistic curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight and bounced lighting across maps, green bodycam ally frames, cleaner first-person death camera, and smoother Lab physics."
     },
     {
-      "ver": "0.6.3b-demo",
+      "ver": "0.6.3d-demo",
       "edicion": "DEMO PUBLICA",
-      "resumen": "Demo Feature Complete optimizada (Windows y Linux): Laboratorio completo, Casa de Tiro, Oficinas (Una sola toma + Modo Zombis) y Armeria 3D base, con gran salto de FPS y menor consumo de RAM.",
-      "en": "Optimized Feature Complete Free Demo (Windows & Linux): Full Lab, Shoot House, Offices (One Take + Zombie Mode), and base 3D Armory, with major FPS gains and lower RAM usage."
+      "resumen": "Hotfix de estabilidad y carga (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al arrancar en 4 GB RAM y mejora el rendimiento en los 3 mapas (Laboratorio, Casa de Tiro, Oficinas + Zombis) y Armeria 3D base.",
+      "en": "Stability and loading hotfix (Windows & Linux): fixes Shoot House loading lock, startup freezes on 4 GB RAM PCs, and improves performance across all 3 demo maps (Full Lab, Shoot House, Offices + Zombies) and base 3D Armory."
     }
   ]
 }
