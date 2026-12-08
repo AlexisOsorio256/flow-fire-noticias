@@ -2,37 +2,37 @@
   "activo": true,
   "version": "0.6.3.1",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
-  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.6.3.1): Lente de camara corporal mejorado con mejor contraste nocturno y halos de luz naturales, reflejos de cristal curvo real en miras T-2, EXPS3 y RMR, mejor luz solar y rebote ambiental en los mapas, cuadros verdes de camara corporal para identificar aliados, muerte en primera persona mas limpia y fisicas afinadas en el Laboratorio. Entra al Discord oficial y desbloquea el Juego Completo ($5) o las Builds Experimentales Dia 1 ($10) en Patreon.",
-  "boton": "Jugar la version actual (Patreon)",
-  "enlace": "https://www.patreon.com/c/FlowFire/membership",
+  "titulo": "ÚNETE AL DISCORD OFICIAL DE FLOW FIRE",
+  "texto": "Mira avances crudos del nuevo sistema de física active ragdoll, captura de movimiento real, mapas completos (Trincheras, Redada SWAT, Cementerio, La Casona) y reporta bugs directo al dev. Entra gratis al Discord oficial para seguir cada actualización y ver cómo acceder a las ramas completas en desarrollo.",
+  "boton": "Entrar al Discord Oficial",
+  "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
-    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.6.3.1): Upgraded bodycam lens with cleaner low-light contrast and natural light halos, realistic curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight and bounced lighting across maps, green bodycam ally frames, cleaner first-person death camera, and smoother Lab physics. Join our official Discord and unlock the Full PC Game ($5) or Day-1 Experimental Builds ($10) on Patreon.",
-    "boton": "Play the Current Build (Patreon)"
+    "titulo": "JOIN THE OFFICIAL FLOW FIRE DISCORD",
+    "texto": "Follow raw previews of our upcoming neural active ragdoll physics, real motion capture, full maps (Trenches, SWAT Raid, Cemetery, The Manor), and report bugs directly to the dev. Join the official Discord free to track every update and access the live dev branches.",
+    "boton": "Join Official Discord"
   },
   "discord_card": {
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($5) o Builds Dia 1 ($10) en Patreon.",
+    "nota": "Avances crudos, reportes de bugs directo al dev, comunidad PC y acceso a las ramas en desarrollo.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev footage, clips, and Full Game ($5) or Day-1 Experimental Builds ($10) on Patreon."
+      "nota": "Raw dev previews, direct bug reports, PC community, and access to live dev branches."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3_1_demo_leap",
+    "id": "v0_6_3_1_demo_discord_dic08",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
-    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.6.3.1): Lente de camara corporal mejorado con mejor contraste nocturno y halos de luz naturales, reflejos de cristal curvo real en miras T-2, EXPS3 y RMR, mejor luz solar y rebote ambiental en los mapas, cuadros verdes de camara corporal para identificar aliados, muerte en primera persona mas limpia y fisicas afinadas en el Laboratorio. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($5 Juego Completo / $10 Builds Experimentales Dia 1) y en nuestro Discord oficial.",
-    "boton": "Jugar la version actual (Patreon)",
-    "enlace": "https://www.patreon.com/c/FlowFire/membership",
+    "titulo": "ÚNETE AL DISCORD OFICIAL DE FLOW FIRE",
+    "texto": "Mira avances crudos del nuevo sistema de física active ragdoll, captura de movimiento real, mapas completos (Trincheras, Redada SWAT, Cementerio, La Casona) y reporta bugs directo al dev. Entra gratis al Discord oficial para seguir cada actualización y ver cómo acceder a las ramas completas en desarrollo.",
+    "boton": "Entrar al Discord Oficial",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
-      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.6.3.1): Upgraded bodycam lens with cleaner low-light contrast and natural light halos, realistic curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight and bounced lighting across maps, green bodycam ally frames, cleaner first-person death camera, and smoother Lab physics. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($5 Full Game / $10 Day-1 Experimental Builds) and in our official Discord.",
-      "boton": "Play the Current Build (Patreon)",
+      "titulo": "JOIN THE OFFICIAL FLOW FIRE DISCORD",
+      "texto": "Follow raw previews of our upcoming neural active ragdoll physics, real motion capture, full maps (Trenches, SWAT Raid, Cemetery, The Manor), and report bugs directly to the dev. Join the official Discord free to track every update and access the live dev branches.",
+      "boton": "Join Official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
