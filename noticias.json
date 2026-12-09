@@ -1,68 +1,74 @@
 {
   "activo": true,
-  "version": "0.6.3.1",
+  "version": "0.6.4",
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-  "titulo": "NUEVA DEMO v0.6.3d EN VIVO · ÚNETE AL DISCORD",
-  "texto": "Ya salió el parche v0.6.3d de la Demo Gratis (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al iniciar en 4 GB RAM y mejora el rendimiento general. Bájala en itch.io y entra gratis al Discord oficial (discord.gg/nAEc3Mn4r) para ver avances de física active ragdoll, mocap real, mapas completos y reportar bugs directo al dev.",
-  "boton": "Descargar v0.6.3d (itch.io)",
-  "enlace": "https://masterinc.itch.io/flow-fire",
+  "titulo": "NUEVA ACTUALIZACION v0.6.4 EN VIVO · UNETE AL DISCORD",
+  "texto": "Ya salio la nueva actualizacion v0.6.4 (Windows y Linux): cargas mucho mas suaves sin cierres inesperados, cuerpos siempre firmes sobre el piso en todos los mapas, difuminado facial real de camara corporal en el Lobby y un gran salto de fluidez. La Demo gratis (v0.6.4-demo) ya tiene todas estas mejoras en itch.io, y la version completa v0.6.4 con nuevas reacciones fisicas de impacto, todos los mapas y modos ya esta lista en nuestro Discord oficial y Patreon.",
+  "boton": "Entrar al Discord Oficial",
+  "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FREE DEMO v0.6.3d LIVE · JOIN OUR DISCORD",
-    "texto": "Demo hotfix v0.6.3d is live now (Windows & Linux): fixes the Shoot House loading lock, startup freezes on 4 GB RAM PCs, and boosts overall stability. Grab the fresh build on itch.io and join our official Discord (discord.gg/nAEc3Mn4r) for raw previews of active ragdoll physics, real mocap, full maps, and direct bug reports.",
-    "boton": "Download v0.6.3d (itch.io)"
+    "titulo": "NEW UPDATE v0.6.4 LIVE · JOIN OUR DISCORD",
+    "texto": "Update v0.6.4 is live now (Windows & Linux): smoother map loading with no sudden crashes, bodies always staying solid on the floor across every map, real bodycam face blur in the Lobby, and a big boost in smoothness. The free Demo (v0.6.4-demo) already has all these improvements on itch.io, and the full v0.6.4 build with new realistic hit reactions, every map and every mode is live in our official Discord and Patreon.",
+    "boton": "Join Official Discord"
   },
   "discord_card": {
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Avances crudos de mocap y active ragdoll, reportes de bugs directo al dev y acceso a las ramas completas.",
+    "nota": "Unete a la comunidad para ver avances reales, votar novedades, reportar bugs y jugar la version completa v0.6.4.",
     "url": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw mocap & active ragdoll previews, direct bug reports to the dev, and access to live dev branches."
+      "nota": "Join the community for raw gameplay previews, polls, bug reports, and access to the full v0.6.4 build."
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_3d_demo_hotfix_discord_dic08",
+    "id": "v0_6_4_demo_discord_dic09",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "NUEVA DEMO v0.6.3d EN VIVO · ÚNETE AL DISCORD",
-    "texto": "Ya salió el parche v0.6.3d de la Demo Gratis (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al iniciar en 4 GB RAM y mejora el rendimiento general. Bájala en itch.io y entra gratis al Discord oficial (discord.gg/nAEc3Mn4r) para ver avances de física active ragdoll, mocap real, mapas completos y reportar bugs directo al dev.",
-    "boton": "Descargar v0.6.3d (itch.io)",
-    "enlace": "https://masterinc.itch.io/flow-fire",
+    "titulo": "DEMO ACTUALIZADA v0.6.4 · UNETE AL DISCORD OFICIAL",
+    "texto": "La Demo gratis ya se actualizo a v0.6.4-demo (Windows y Linux) con cargas mucho mas suaves sin cierres, cuerpos firmes sobre el piso, difuminado facial real en el Lobby y juego mucho mas fluido. ¿Quieres vivir la experiencia completa con nuevas reacciones fisicas al recibir impactos, todos los mapas, 16 vs 16, Operacion SWAT, dron y las 5 armas? Entra al Discord oficial (discord.gg/nAEc3Mn4r) y revisa los accesos en Patreon.",
+    "boton": "Entrar al Discord Oficial",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "FREE DEMO v0.6.3d LIVE · JOIN OUR DISCORD",
-      "texto": "Demo hotfix v0.6.3d is live now (Windows & Linux): fixes the Shoot House loading lock, startup freezes on 4 GB RAM PCs, and boosts overall stability. Grab the fresh build on itch.io and join our official Discord (discord.gg/nAEc3Mn4r) for raw previews of active ragdoll physics, real mocap, full maps, and direct bug reports.",
-      "boton": "Download v0.6.3d (itch.io)",
-      "enlace": "https://masterinc.itch.io/flow-fire"
+      "titulo": "DEMO UPDATED v0.6.4 · JOIN OUR OFFICIAL DISCORD",
+      "texto": "The free Demo is now updated to v0.6.4-demo (Windows & Linux) with smoother loading and no sudden crashes, bodies staying solid on the floor, real bodycam face blur in the Lobby, and a big smoothness boost. Want the full experience with new realistic hit reactions, every map, 16 vs 16, SWAT Operation, tactical drone, and all 5 weapons? Join our official Discord (discord.gg/nAEc3Mn4r) and check Patreon.",
+      "boton": "Join Official Discord",
+      "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_6_3_1_full_leap",
+    "id": "v0_6_4_full_discord_dic09",
     "popup": true,
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
-    "texto": "Ya salio la nueva build v0.6.3.1 en #builds-blackbox ($10): Lente de camara corporal mejorado con mejor contraste nocturno y halos de luz naturales, reflejos de cristal curvo real en miras T-2, EXPS3 y RMR, mejor luz solar y rebote ambiental en los mapas, cuadros verdes de camara corporal para identificar aliados, muerte en primera persona mas limpia y fisicas afinadas en el Laboratorio. La version estable completa (v0.6.3) sigue al dia en #builds-full-game ($5). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
+    "titulo": "NUEVA BUILD v0.6.4 EN VIVO · DISCORD Y PATREON",
+    "texto": "Ya esta en vivo v0.6.4 en #builds-blackbox ($10): nuevas reacciones fisicas mas realistas al recibir impactos y al caer, cargas mucho mas suaves sin cierres inesperados, cuerpos siempre firmes sobre el piso en los 7 mapas, difuminado facial real en el Lobby y un gran salto de fluidez en cada mapa. Ademas, v0.6.3.1 ya bajo a #builds-full-game ($5). Entra al Discord oficial para descargar en 1 clic y enterarte primero de lo que viene.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
-      "texto": "Build v0.6.3.1 is live right now in #builds-blackbox ($10): Upgraded bodycam lens with cleaner low-light contrast and natural light halos, realistic curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight and bounced lighting across maps, green bodycam ally frames, cleaner first-person death camera, and smoother Lab physics. Stable Full Game (v0.6.3) stays updated in #builds-full-game ($5). Open our official Discord or check Patreon for 1-click downloads.",
+      "titulo": "NEW BUILD v0.6.4 LIVE · DISCORD & PATREON",
+      "texto": "Build v0.6.4 is live right now in #builds-blackbox ($10): new realistic body reactions when getting shot or knocked down, smoother loading with no sudden crashes, bodies always staying solid on the floor across all 7 maps, real bodycam face blur in the Lobby, and a big boost in smoothness everywhere. Build v0.6.3.1 is also now live in #builds-full-game ($5). Hop into our official Discord for 1-click downloads and upcoming previews.",
       "boton": "Open Official Discord"
     }
   },
   "versiones": [
     {
-      "ver": "0.6.3.1",
+      "ver": "0.6.4",
       "edicion": "COMPLETA",
-      "resumen": "Lente de camara corporal mejorado con mejor contraste nocturno y halos de luz naturales, reflejos de cristal curvo real en miras T-2, EXPS3 y RMR, mejor luz solar y rebote ambiental en los mapas, cuadros verdes de camara corporal para identificar aliados, muerte en primera persona mas limpia y fisicas afinadas en el Laboratorio.",
-      "en": "Upgraded bodycam lens with cleaner low-light contrast and natural light halos, realistic curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight and bounced lighting across maps, green bodycam ally frames, cleaner first-person death camera, and smoother Lab physics."
+      "resumen": "Nuevas reacciones fisicas al recibir impactos y caer, cargas mas suaves sin cierres inesperados, cuerpos siempre firmes sobre el piso en todos los mapas, difuminado facial real de camara corporal en el Lobby y gran salto de fluidez.",
+      "en": "New realistic body reactions on hits and falls, smoother loading with no sudden crashes, bodies always solid on the floor across all maps, real bodycam face blur in the Lobby, and a big boost in smoothness."
     },
     {
-      "ver": "0.6.3d-demo",
+      "ver": "0.6.4-demo",
       "edicion": "DEMO PUBLICA",
-      "resumen": "Hotfix de estabilidad y carga (Windows y Linux): corrige el bloqueo de carga en Casa de Tiro, congelamientos al arrancar en 4 GB RAM y mejora el rendimiento en los 3 mapas (Laboratorio, Casa de Tiro, Oficinas + Zombis) y Armeria 3D base.",
-      "en": "Stability and loading hotfix (Windows & Linux): fixes Shoot House loading lock, startup freezes on 4 GB RAM PCs, and improves performance across all 3 demo maps (Full Lab, Shoot House, Offices + Zombies) and base 3D Armory."
+      "resumen": "Actualizacion de estabilidad y fluidez (Windows y Linux): cargas mas suaves sin cierres, cuerpos firmes sobre el piso, difuminado facial real en el Lobby y mejor rendimiento en Laboratorio, Casa de Tiro, Oficinas y Supervivencia.",
+      "en": "Stability and smoothness update (Windows & Linux): smoother loading with no sudden crashes, bodies solid on the floor, real bodycam face blur in the Lobby, and better performance across Lab, Shoot House, Offices, and Survival."
+    },
+    {
+      "ver": "0.6.3.1",
+      "edicion": "COMPLETA",
+      "resumen": "Lente de camara corporal mejorado con mejor contraste nocturno y halos de luz naturales, reflejos de cristal curvo real en miras T-2, EXPS3 y RMR, mejor luz solar en los mapas, cuadros verdes para aliados y mejoras en el Laboratorio.",
+      "en": "Upgraded bodycam lens with deeper night contrast and natural light halos, curved glass reflections on T-2, EXPS3 and RMR sights, richer sunlight across maps, green bodycam ally frames, and smoother Lab physics."
     }
   ]
 }
