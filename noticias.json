@@ -71,18 +71,18 @@
     "id": "v0_6_4c_demo_support_dic09_v2",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "APOYA EL DESARROLLO",
+    "etiqueta": "COMUNIDAD DE FLOW FIRE",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "SI TE GUSTA FLOW FIRE · APOYA EL DESARROLLO",
-    "texto": "FLOW FIRE es desarrollado completamente en solitario y esta demo es apenas el punto de partida frente a la version actual (v0.6.4c). Si disfrutas el juego, puedes apoyar el desarrollo y jugar hoy las builds mas recientes en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) o compartirlo con tus amigos.",
-    "boton": "Apoyar y jugar lo actual",
-    "enlace": "https://www.patreon.com/c/FlowFire/membership",
+    "titulo": "¿Te gustó la demo? Entra al Discord",
+    "texto": "Pásate por el Discord de Flow Fire. Ahí subimos avances del juego, compartimos clips y leemos tus ideas. Si algo falló o te aventaste una buena partida, cuéntanos. La demo es gratis y puedes seguir jugando sin entrar al servidor.",
+    "boton": "Entrar al Discord",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "SUPPORT DEVELOPMENT",
-      "titulo": "ENJOYING FLOW FIRE? SUPPORT DEVELOPMENT",
-      "texto": "FLOW FIRE is built completely solo and this free demo is only the starting point compared to the live dev builds (v0.6.4c). If you enjoy the game, you can support active development and play the latest builds today on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) or share it with friends.",
-      "boton": "Support & Play Latest Builds",
-      "enlace": "https://www.patreon.com/c/FlowFire/membership"
+      "etiqueta": "FLOW FIRE COMMUNITY",
+      "titulo": "Enjoying the demo? Join us on Discord",
+      "texto": "Come hang out in the Flow Fire Discord. We share work in progress, swap gameplay clips, and listen to your ideas. Hit a bug or had a great run? Tell us about it. The demo is free and you don't need Discord to play.",
+      "boton": "Join the Discord",
+      "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
