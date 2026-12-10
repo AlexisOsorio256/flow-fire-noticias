@@ -48,41 +48,41 @@
       }
     },
     "completa": {
-      "titulo": "Tu base de operaciones VIP",
-      "nota": "Canales privados, encuestas y clips del estudio",
+      "titulo": "Tu base de operaciones",
+      "nota": "Canales privados, avances y clips del estudio",
       "beneficios": [
         "Builds nuevas el Dia 1",
         "Reporta bugs directo al estudio",
-        "Vota lo que sigue"
+        "Sigue cada avance en vivo"
       ],
       "en": {
-        "titulo": "Your VIP base of operations",
-        "nota": "VIP channels, polls & studio clips",
+        "titulo": "Your operations hub",
+        "nota": "Private channels, previews & studio clips",
         "beneficios": [
           "Day-1 experimental builds",
           "Report bugs directly to the studio",
-          "Vote on what comes next"
+          "Follow every dev update live"
         ]
       }
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_4c_demo_leap",
+    "id": "v0_6_4c_demo_support_dic09",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "PARCHE v0.6.4a",
+    "etiqueta": "APOYA EL PROYECTO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
-    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.6.4c): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) y en nuestro Discord oficial.",
-    "boton": "Jugar la version actual (Patreon)",
+    "titulo": "SI TE GUSTA FLOW FIRE · APOYA EL DESARROLLO RUMBO A STEAM",
+    "texto": "FLOW FIRE es desarrollado completamente en solitario y esta demo es apenas el punto de partida frente a la version actual (v0.6.4c). Si disfrutas el juego y quieres jugar las builds actuales y ayudar a empujar el proyecto mas rapido hacia Steam, apoya en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) o comparte el juego con tus amigos.",
+    "boton": "Apoyar en Patreon",
     "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "etiqueta": "PATCH v0.6.4a",
-      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
-      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.6.4c): Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) and in our official Discord.",
-      "boton": "Play the Current Build (Patreon)",
-      "enlace": "https://discord.gg/nAEc3Mn4r"
+      "etiqueta": "BACK THE PROJECT",
+      "titulo": "ENJOYING FLOW FIRE? HELP PUSH IT TOWARD STEAM",
+      "texto": "FLOW FIRE is built completely solo and this free demo is only the starting point compared to the live dev builds (v0.6.4c). If you are enjoying the game and want to play the latest builds while fueling faster development toward Steam, back the project on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) or share it with friends.",
+      "boton": "Back on Patreon",
+      "enlace": "https://www.patreon.com/c/FlowFire/membership"
     }
   },
   "completa": {
@@ -90,7 +90,7 @@
     "id": "v0_6_4c_full_leap",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "BUILD v0.6.4a",
+    "etiqueta": "BUILD v0.6.4c",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
     "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
     "texto": "Ya salio la nueva build v0.6.4c en #builds-blackbox ($15 / $25): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. La version estable completa (v0.6.3.1) sigue al dia en #builds-full-game ($10). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
