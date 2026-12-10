@@ -1,16 +1,16 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.6.4b",
+  "version": "0.6.4c",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
   "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
-  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.6.4b): Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas. Entra al Discord oficial y desbloquea el Juego Completo ($5) o las Builds Experimentales Dia 1 ($10) en Patreon.",
+  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.6.4c): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. Entra al Discord oficial y apoya en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) rumbo a Steam.",
   "boton": "Jugar la version actual (Patreon)",
   "enlace": "https://www.patreon.com/c/FlowFire/membership",
   "en": {
     "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
-    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.6.4b): Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners. Join our official Discord and unlock the Full PC Game ($5) or Day-1 Experimental Builds ($10) on Patreon.",
+    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.6.4c): Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement. Join our official Discord and support development on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) toward Steam.",
     "boton": "Play the Current Build (Patreon)"
   },
   "discord_card": {
@@ -22,7 +22,7 @@
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "Lo nuevo se juega primero en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($5) o Builds Dia 1 ($10) en Patreon.",
+    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($10) o Blackbox Dia 1 ($15) en Patreon.",
     "beneficios": [
       "Avances reales antes que nadie",
       "Vota las proximas mecanicas y mapas",
@@ -32,7 +32,7 @@
       "etiqueta": "OFFICIAL COMMUNITY",
       "titulo": "New content drops on Discord first",
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev footage, clips, and Full Game ($5) or Day-1 Experimental Builds ($10) on Patreon.",
+      "nota": "Raw dev footage, clips, and Full Game ($10) or Blackbox Day-1 ($15) on Patreon.",
       "beneficios": [
         "Raw dev previews before anyone else",
         "Vote on upcoming features and maps",
@@ -68,65 +68,53 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_6_4b_demo_leap",
+    "id": "v0_6_4c_demo_leap",
     "popup": true,
     "mostrar_en_inicio": true,
     "etiqueta": "PARCHE v0.6.4a",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
     "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
-    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.6.4b): Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($5 Juego Completo / $10 Builds Experimentales Dia 1) y en nuestro Discord oficial.",
+    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.6.4c): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) y en nuestro Discord oficial.",
     "boton": "Jugar la version actual (Patreon)",
     "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
       "etiqueta": "PATCH v0.6.4a",
       "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
-      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.6.4b): Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($5 Full Game / $10 Day-1 Experimental Builds) and in our official Discord.",
+      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.6.4c): Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) and in our official Discord.",
       "boton": "Play the Current Build (Patreon)",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_6_4b_full_leap",
+    "id": "v0_6_4c_full_leap",
     "popup": true,
     "mostrar_en_inicio": true,
     "etiqueta": "BUILD v0.6.4a",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
     "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
-    "texto": "Ya salio la nueva build v0.6.4b en #builds-blackbox ($10): Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas. La version estable completa (v0.6.3.1) sigue al dia en #builds-full-game ($5). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
+    "texto": "Ya salio la nueva build v0.6.4c en #builds-blackbox ($15 / $25): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. La version estable completa (v0.6.3.1) sigue al dia en #builds-full-game ($10). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "etiqueta": "BUILD v0.6.4a",
       "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
-      "texto": "Build v0.6.4b is live right now in #builds-blackbox ($10): Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners. Stable Full Game (v0.6.3.1) stays updated in #builds-full-game ($5). Open our official Discord or check Patreon for 1-click downloads.",
+      "texto": "Build v0.6.4c is live right now in #builds-blackbox ($15 / $25): Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement. Stable Full Game (v0.6.3.1) stays updated in #builds-full-game ($10). Open our official Discord or check Patreon for 1-click downloads.",
       "boton": "Open Official Discord"
     }
   },
   "versiones": [
     {
+      "ver": "0.6.4c",
+      "edicion": "COMPLETA",
+      "resumen": "Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis.",
+      "en": "Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement."
+    },
+    {
       "ver": "0.6.4b",
       "edicion": "COMPLETA",
       "resumen": "Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas.",
       "en": "Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners."
-    },
-    {
-      "ver": "0.6.4a",
-      "edicion": "COMPLETA",
-      "resumen": "Parche visual y de comunidad: Lobby, Novedades, avisos y Pausa renovados sin costo de FPS, mas todas las mejoras fisicas y de fluidez de v0.6.4.",
-      "en": "Visual & community patch: overhauled Lobby, News, popup and Pause with zero FPS cost, plus all v0.6.4 physics and performance upgrades.",
-      "puntos": [
-        "Lobby, Novedades, avisos y menu de Pausa renovados manteniendo los FPS al maximo",
-        "Nuevas reacciones fisicas al recibir impactos y al caer",
-        "Cargas mas suaves sin cierres inesperados y cuerpos firmes en los 7 mapas",
-        "Difuminado facial real de camara corporal en el Lobby y salto general de fluidez"
-      ],
-      "en_puntos": [
-        "Upgraded Lobby, News, popup and Pause visuals with zero FPS cost",
-        "New realistic body reactions on hits and falls",
-        "Smoother map loading with no sudden crashes and solid bodies across all 7 maps",
-        "Real bodycam face blur in the Lobby and an overall smoothness boost"
-      ]
     }
   ]
 }
