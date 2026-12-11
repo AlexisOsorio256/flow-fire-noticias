@@ -69,8 +69,8 @@
   "demo": {
     "activo": true,
     "id": "demo_optimizacion_en_progreso_dic10",
-    "popup": true,
-    "mostrar_en_inicio": true,
+    "popup": false,
+    "mostrar_en_inicio": false,
     "etiqueta": "AVANCE DE DESARROLLO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
     "titulo": "Seguimos trabajando en la optimización",
@@ -88,8 +88,8 @@
   "completa": {
     "activo": true,
     "id": "completa_optimizacion_en_progreso_dic10",
-    "popup": true,
-    "mostrar_en_inicio": true,
+    "popup": false,
+    "mostrar_en_inicio": false,
     "etiqueta": "AVANCE DE DESARROLLO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
     "titulo": "Seguimos trabajando en la optimización",
