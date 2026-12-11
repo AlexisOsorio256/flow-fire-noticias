@@ -67,40 +67,41 @@
     }
   },
   "demo": {
-    "activo": false,
-    "id": "demo_optimizacion_en_progreso_dic10",
-    "popup": false,
+    "activo": true,
+    "id": "demo_064d_rendimiento_diciembre",
+    "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "AVANCE DE DESARROLLO",
+    "etiqueta": "DEMO ACTUALIZADA",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "Seguimos trabajando en la optimización",
-    "texto": "Estamos a full probando cómo hacer que la demo vaya más fluida sin perder la sensación de bodycam. Todavía estamos afinando los tirones. Si uno te corta la partida, cuéntanos en Discord en qué mapa te pasó.",
+    "titulo": "Ya salió el parche de la demo",
+    "texto": "La demo para PC tiene mejoras de rendimiento y estabilidad, además de correcciones de errores. Entra al Discord de Flow Fire y cuéntame cómo te corre.",
     "boton": "Entrar al Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DEV UPDATE",
-      "titulo": "Still working on performance",
-      "texto": "We're putting a lot of time into making the demo run smoother without losing the bodycam feel. We're still tracking down some hitches. If you hit one, tell us which map you were on in Discord.",
-      "boton": "Join the Discord",
+      "etiqueta": "DEMO UPDATE",
+      "titulo": "The demo patch is out",
+      "texto": "The free PC demo has performance and stability improvements and bug fixes. Join the Flow Fire Discord and tell me how it runs.",
+      "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
-    "activo": false,
-    "id": "completa_optimizacion_en_progreso_dic10",
-    "popup": false,
+    "activo": true,
+    "id": "experimental_064d_armeria_diciembre",
+    "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "AVANCE DE DESARROLLO",
+    "etiqueta": "RAMA EXPERIMENTAL",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "Seguimos trabajando en la optimización",
-    "texto": "Estamos a full probando mejoras de rendimiento en el juego completo. Queremos que las partidas vayan más fluidas sin perder la sensación de bodycam. Si se te traba, cuéntanos en Discord en qué mapa y qué estabas haciendo.",
-    "boton": "Abrir Discord Oficial",
+    "titulo": "Hay una actualización en la rama experimental",
+    "texto": "Afiné la cámara, los pasos de los zombis y el ambiente. También mejoré el rendimiento, renové la armería y añadí una nueva mira con aumento 1.25×. Entra al Discord y cuéntame cómo te corre.",
+    "boton": "Entrar al Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DEV UPDATE",
-      "titulo": "Still working on performance",
-      "texto": "We're putting a lot of time into improving performance in the full game. We want matches to run smoother without losing the bodycam feel. If you hit a hitch, tell us the map and what you were doing in Discord.",
-      "boton": "Open Official Discord"
+      "etiqueta": "EXPERIMENTAL BRANCH",
+      "titulo": "New update on the experimental branch",
+      "texto": "I tuned the camera, zombie footsteps and atmosphere, improved performance, revamped the armory and added a new 1.25× optic. Join Discord and tell me how it runs.",
+      "boton": "Join Discord",
+      "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
