@@ -67,7 +67,7 @@
     }
   },
   "demo": {
-    "activo": true,
+    "activo": false,
     "id": "demo_optimizacion_en_progreso_dic10",
     "popup": false,
     "mostrar_en_inicio": false,
@@ -86,7 +86,7 @@
     }
   },
   "completa": {
-    "activo": true,
+    "activo": false,
     "id": "completa_optimizacion_en_progreso_dic10",
     "popup": false,
     "mostrar_en_inicio": false,
