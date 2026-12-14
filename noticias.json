@@ -71,16 +71,16 @@
     "id": "demo_lab_horda_discord_dic13_2026",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "RETO DE DISCORD · 6 INFECTADOS",
+    "etiqueta": "DISCORD DE FLOW FIRE",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo_lab_horda_dic13.jpg",
-    "titulo": "¿Sobreviven tus 3 aliados?",
-    "texto": "Entra al Laboratorio. Sin moverte, pulsa Tab → Escenas → Horda Zombi. No los ayudes. Al final pulsa Tab. A mí me quedaron 2. ¿Y a ti? Cuéntame en #general.",
+    "titulo": "Únete a la comunidad",
+    "texto": "Subo avances en #sneak-peeks y noticias del juego en #game-updates. ¿Grabaste algo en la demo? Enséñamelo en #clips.",
     "boton": "Entrar al Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DISCORD CHALLENGE · 6 INFECTED",
-      "titulo": "Can all 3 of your allies survive?",
-      "texto": "Enter the Lab. Stay put and press Tab → Scenes → Zombie Horde. Don’t help them. Hit Tab at the end. Two of mine survived. How about yours? Tell me in #general.",
+      "etiqueta": "FLOW FIRE DISCORD",
+      "titulo": "Join the community",
+      "texto": "I share early footage in #sneak-peeks and game news in #game-updates. Got a clip from the demo? I’d love to see it in #clips.",
       "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
