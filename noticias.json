@@ -68,19 +68,19 @@
   },
   "demo": {
     "activo": true,
-    "id": "demo_064d_rendimiento_diciembre",
+    "id": "demo_lab_horda_discord_dic13_2026",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "DEMO ACTUALIZADA",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "Ya salió el parche de la demo",
-    "texto": "La demo para PC tiene mejoras de rendimiento y estabilidad, además de correcciones de errores. Entra al Discord de Flow Fire y cuéntame cómo te corre.",
+    "etiqueta": "RETO DE DISCORD · 6 INFECTADOS",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo_lab_horda_dic13.jpg",
+    "titulo": "¿Sobreviven tus 3 aliados?",
+    "texto": "Entra al Laboratorio. Sin moverte, pulsa Tab → Escenas → Horda Zombi. No los ayudes. Al final pulsa Tab. A mí me quedaron 2. ¿Y a ti? Cuéntame en #general.",
     "boton": "Entrar al Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DEMO UPDATE",
-      "titulo": "The demo patch is out",
-      "texto": "The free PC demo has performance and stability improvements and bug fixes. Join the Flow Fire Discord and tell me how it runs.",
+      "etiqueta": "DISCORD CHALLENGE · 6 INFECTED",
+      "titulo": "Can all 3 of your allies survive?",
+      "texto": "Enter the Lab. Stay put and press Tab → Scenes → Zombie Horde. Don’t help them. Hit Tab at the end. Two of mine survived. How about yours? Tell me in #general.",
       "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
