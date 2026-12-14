@@ -106,6 +106,18 @@
   },
   "versiones": [
     {
+      "ver": "0.6.4d",
+      "edicion": "COMPLETA",
+      "resumen": "Rama experimental: ajusté el movimiento de la cámara, los pasos de los zombis y el ambiente de Redada. También mejoré el rendimiento.",
+      "en": "Experimental branch: I tuned camera movement, zombie footsteps and the atmosphere in Raid. I also improved performance."
+    },
+    {
+      "ver": "0.6.4d-demo",
+      "edicion": "DEMO PUBLICA",
+      "resumen": "Mejoré el rendimiento y la estabilidad de la demo en Windows y Linux. También corregí errores.",
+      "en": "I improved performance and stability in the Windows and Linux demo. I also fixed bugs."
+    },
+    {
       "ver": "0.6.4c",
       "edicion": "COMPLETA",
       "resumen": "Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis.",
