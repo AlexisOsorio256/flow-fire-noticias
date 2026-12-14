@@ -74,13 +74,13 @@
     "etiqueta": "DISCORD DE FLOW FIRE",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo_lab_horda_dic13.jpg",
     "titulo": "Únete a la comunidad",
-    "texto": "Subo avances en #sneak-peeks y noticias del juego en #game-updates. ¿Grabaste algo en la demo? Enséñamelo en #clips.",
+    "texto": "Subo avances en #sneak-peeks y noticias del juego en #game-updates. ¿Grabaste algo en la demo? Compártelo con la comunidad en #clips.",
     "boton": "Entrar al Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "etiqueta": "FLOW FIRE DISCORD",
       "titulo": "Join the community",
-      "texto": "I share early footage in #sneak-peeks and game news in #game-updates. Got a clip from the demo? I’d love to see it in #clips.",
+      "texto": "I share early footage in #sneak-peeks and game news in #game-updates. Got a clip from the demo? Share it with the community in #clips.",
       "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
