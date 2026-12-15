@@ -1,17 +1,18 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.6.4c",
+  "version": "0.6.4d",
   "mostrar_en_inicio": true,
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
-  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.6.4c): Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis. Entra al Discord oficial y apoya en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) rumbo a Steam.",
-  "boton": "Jugar la version actual (Patreon)",
-  "enlace": "https://www.patreon.com/c/FlowFire/membership",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo-064e-shoot-house-wip.png",
+  "titulo": "Comunidad de Flow Fire",
+  "texto": "En Discord publico avances del desarrollo y las notas de cada versión. También puedes compartir tus partidas en #clips.\n\nImagen: Casa de Tiro, Demo 0.6.4e en desarrollo.",
+  "boton": "Únete a Discord",
+  "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
-    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.6.4c): Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement. Join our official Discord and support development on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) toward Steam.",
-    "boton": "Play the Current Build (Patreon)"
+    "titulo": "Flow Fire community",
+    "texto": "I post development previews and release notes on Discord. You can also share your gameplay in #clips.\n\nImage: Shoot House during development of Demo 0.6.4e.",
+    "boton": "Join Discord",
+    "enlace": "https://discord.gg/nAEc3Mn4r"
   },
   "discord_card": {
     "activo": true,
@@ -68,48 +69,92 @@
   },
   "demo": {
     "activo": true,
-    "id": "demo_lab_horda_discord_dic13_2026",
+    "id": "demo_064e_renovacion",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "DISCORD DE FLOW FIRE",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo_lab_horda_dic13.jpg",
-    "titulo": "Únete a la comunidad",
-    "texto": "Subo avances en #sneak-peeks y noticias del juego en #game-updates. ¿Grabaste algo en la demo? Compártelo con la comunidad en #clips.",
-    "boton": "Entrar al Discord",
+    "etiqueta": "DEMO PÚBLICA",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo-064e-shoot-house-wip.png",
+    "titulo": "Demo 0.6.4e: cámara, audio y movimiento",
+    "texto": "Rediseñé la presentación de la Demo sin cambiar los mapas ni los modos. El aro acompaña mejor los giros, las pisadas se distinguen del ambiente y las animaciones siguen el ritmo de tus pasos. En Discord puedes compartir tus partidas.\n\nImagen: Casa de Tiro, Demo 0.6.4e en desarrollo.",
+    "boton": "Únete a Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "FLOW FIRE DISCORD",
-      "titulo": "Join the community",
-      "texto": "I share early footage in #sneak-peeks and game news in #game-updates. Got a clip from the demo? Share it with the community in #clips.",
+      "etiqueta": "PUBLIC DEMO",
+      "titulo": "Demo 0.6.4e: camera, audio and movement",
+      "texto": "I overhauled how the demo looks and feels without changing the maps or modes. The camera rim follows turns faster, footsteps stand out from the room around you, and arm movement matches your stride. Share your clips on Discord.\n\nImage: Shoot House during development of Demo 0.6.4e.",
       "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "experimental_064d_armeria_diciembre",
+    "id": "completa_estable_064d_experimental_070",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "RAMA EXPERIMENTAL",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v063_offices_banner_ingame.jpg",
-    "titulo": "Hay una actualización en la rama experimental",
-    "texto": "Afiné la cámara, los pasos de los zombis y el ambiente. También mejoré el rendimiento, renové la armería y añadí una nueva mira con aumento 1.25×. Entra al Discord y cuéntame cómo te corre.",
-    "boton": "Entrar al Discord",
+    "etiqueta": "JUEGO COMPLETO",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/blackbox-070-the-manor-wip.png",
+    "titulo": "Estable 0.6.4d y Experimental 0.7.0",
+    "texto": "Estable 0.6.4d: armería renovada, mira 1.25× y cámara más fluida.\nBlackbox 0.7.0: materiales y sonido ambiental renovados en los siete mapas.\nImagen: La Casona, desarrollo de Blackbox.",
+    "boton": "Únete a Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "EXPERIMENTAL BRANCH",
-      "titulo": "New update on the experimental branch",
-      "texto": "I tuned the camera, zombie footsteps and atmosphere, improved performance, revamped the armory and added a new 1.25× optic. Join Discord and tell me how it runs.",
+      "etiqueta": "FULL GAME",
+      "titulo": "Stable 0.6.4d and Experimental 0.7.0",
+      "texto": "Stable 0.6.4d: revamped armory, 1.25× sight and smoother camera movement.\nBlackbox 0.7.0: new materials and ambient sound across all seven maps.\nImage: The Manor in the Blackbox dev build.",
       "boton": "Join Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
     {
+      "ver": "0.7.0",
+      "edicion": "COMPLETA",
+      "resumen": "Blackbox, rama experimental: rediseñé el ambiente de los siete mapas, los materiales y los reflejos. Cambié cómo se mezclan la respiración, las pisadas y el entorno con el micrófono de la cámara. La tableta aparece al pausar la partida y el lobby conserva su menú.",
+      "en": "Blackbox, experimental branch: I reworked the atmosphere across all seven maps, along with materials and reflections. I changed how breathing, footsteps and the room come through the bodycam mic. Pausing brings up a tablet in a match. The lobby keeps its usual menu.",
+      "puntos": [
+        "Blackbox 0.7.0 es la rama experimental del juego completo. La versión Estable es la 0.6.4d.",
+        "En La Casona trabajé la madera de los escalones, el yeso y el suelo. En Cementerio, la piedra con musgo y la tierra húmeda.",
+        "En Redada rehice el ladrillo y la loseta. En Oficinas cambié la alfombra y el terrazo. También ajusté cómo se reflejan las luces al moverte.",
+        "Cada mapa tiene sus propias fuentes de sonido. En Redada puedes distinguir el agua del lavadero y el ruido de la calle. En Cementerio, la lluvia en el vitral y el canalón.",
+        "En Trincheras cambia el sonido de tus pasos al pasar del barro a las tablas. Ajusté cómo se mezclan la respiración, los roces y el ambiente con el micrófono de la cámara.",
+        "Al pausar una partida, la tableta muestra tu objetivo, Ajustes y Comunidad. El lobby conserva sus menús.",
+        "Puedes activar la presencia de Discord desde Ajustes. Viene desactivada."
+      ],
+      "en_puntos": [
+        "Blackbox 0.7.0 is the experimental branch of the full game. The stable release is 0.6.4d.",
+        "In The Manor I reworked the wooden stairs, plaster and flooring. In Cemetery I worked on the mossy stone and damp ground.",
+        "I changed the brick and tile in Raid and the carpet and terrazzo in Offices. I also adjusted how nearby lights reflect as you move.",
+        "Each map has its own sound sources. In Raid you can hear water by the sink and the street outside. In Cemetery, listen for rain on the stained glass and water in the gutter.",
+        "In Trenches your footsteps sound different when you step out of the mud onto wooden boards. I retuned the balance between breathing, clothing rustle and the world around the bodycam mic.",
+        "Pause a match to see your objective, Settings and Community on the tablet. The lobby keeps its usual menus.",
+        "Discord activity is optional. It’s off by default and you can turn it on in Settings."
+      ]
+    },
+    {
+      "ver": "0.6.4e-demo",
+      "edicion": "DEMO PUBLICA",
+      "resumen": "Rediseñé la cámara, los reflejos y las animaciones de brazos y personajes. Ajusté los pasos y la mezcla espacial. Renové la selección de mapas y el resumen de partida. La pausa ahora muestra una tableta. Repartí el trabajo de carga y mejoré el procesamiento de escombros. Mismos mapas y modos.",
+      "en": "I reworked the camera, reflections, arm movement and character animation. I retuned footsteps and spatial audio, redesigned map selection and the results screen, and added a tablet when you pause. I spread out loading and reduced repeated work on debris. Maps and modes are unchanged."
+    },
+    {
       "ver": "0.6.4d",
       "edicion": "COMPLETA",
-      "resumen": "Rama experimental: ajusté el movimiento de la cámara, los pasos de los zombis y el ambiente de Redada. También mejoré el rendimiento.",
-      "en": "Experimental branch: I tuned camera movement, zombie footsteps and the atmosphere in Raid. I also improved performance."
+      "resumen": "Estable 0.6.4d. La anterior versión experimental pasó a Estable con la armería renovada, una nueva mira de 1.25×, ajustes de cámara y mejoras de rendimiento.",
+      "en": "Stable 0.6.4d. The previous experimental build is now stable. It includes the redesigned armory, a new 1.25× sight, camera adjustments and performance improvements.",
+      "puntos": [
+        "Estable 0.6.4d para Windows y Linux. Esta es la versión que publiqué primero en la rama experimental.",
+        "Renové la armería con vistas previas de las piezas en 3D y añadí una nueva mira con aumento de 1.25×.",
+        "Ajusté el movimiento de la cámara al cambiar el ritmo de la marcha y el apoyo de los pies de los zombis.",
+        "En Redada sincronicé el sonido de los tubos fluorescentes con el parpadeo de la luz.",
+        "Repartí el trabajo que generan los escombros al romperse varios objetos a la vez."
+      ],
+      "en_puntos": [
+        "Stable 0.6.4d for Windows and Linux. This is the build I first released on the experimental branch.",
+        "I redesigned the armory with 3D previews of parts and added a new 1.25× sight.",
+        "I adjusted how the camera moves when you change pace and how zombies plant their feet on the ground.",
+        "In Raid, I synchronized the sound of the fluorescent lights with their flicker.",
+        "I spread out the work of processing debris when several objects break at once."
+      ]
     },
     {
       "ver": "0.6.4d-demo",
