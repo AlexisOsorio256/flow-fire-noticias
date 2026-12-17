@@ -1,17 +1,17 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.6.4d",
+  "version": "0.7.1",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "Mira el nuevo motor de luz en Discord",
-  "texto": "En Discord subo primero los clips crudos del nuevo motor de luz global, las armas renovadas y cada nueva build. Tambien puedes compartir tus partidas en #clips.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
-  "boton": "Entrar a Discord",
-  "enlace": "https://discord.gg/nAEc3Mn4r",
+  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
+  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.7.1): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. Entra al Discord oficial y apoya en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) rumbo a Steam.",
+  "boton": "Jugar la version actual (Patreon)",
+  "enlace": "https://www.patreon.com/c/FlowFire/membership",
   "en": {
-    "titulo": "See the new lighting engine on Discord",
-    "texto": "I post raw clips of the new live global lighting engine, reworked weapons, and every new build on Discord first. You can also share your gameplay in #clips.\n\nImage: The Manor with the new lighting engine in development.",
-    "boton": "Join Discord",
+    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
+    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.7.1): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Join our official Discord and support development on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) toward Steam.",
+    "boton": "Play the Current Build (Patreon)",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
   "discord_card": {
@@ -22,8 +22,8 @@
     "url": "https://discord.gg/nAEc3Mn4r",
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "El juego real se ve primero en Discord",
-    "boton": "ENTRAR AL DISCORD GRATIS",
-    "nota": "230+ jugadores · Entras en 1 clic",
+    "boton": "ENTRA AL DISCORD OFICIAL",
+    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($10) o Blackbox Dia 1 ($15) en Patreon.",
     "beneficios": [
       "Clips crudos del nuevo motor de luz",
       "Todas las actualizaciones salen ahi primero",
@@ -33,8 +33,8 @@
     "en": {
       "etiqueta": "OFFICIAL COMMUNITY",
       "titulo": "See the real build on Discord first",
-      "boton": "JOIN DISCORD FREE",
-      "nota": "230+ players · 1-click invite",
+      "boton": "JOIN THE OFFICIAL DISCORD",
+      "nota": "Raw dev footage, clips, and Full Game ($10) or Blackbox Day-1 ($15) on Patreon.",
       "beneficios": [
         "Raw footage of the new lighting engine",
         "Every dev update drops there first",
@@ -93,43 +93,49 @@
   },
   "demo": {
     "activo": true,
-    "id": "demo_discord_salto_dic16",
+    "id": "v0_7_1_demo_leap",
     "popup": true,
     "mostrar_en_inicio": false,
     "etiqueta": "AVANCE REAL · DISCORD",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Esta demo ya quedo atras · Mira el juego real en Discord",
-    "texto": "Si esta demo ya te gusto, espera a ver lo que estoy cocinando ahora mismo.\n\nEsta build se quedo atras frente al nuevo motor de luz global en vivo, el lente bodycam renovado, armas y recargas con peso real y los mapas completos con Supervivencia Zombies.\n\nTodos los clips crudos, avances y avisos de cada nueva build salen primero en Discord. Entra gratis en 1 clic para ver como evoluciona desde adentro.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
-    "boton": "Ver lo nuevo en Discord",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
+    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.7.1): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) y en nuestro Discord oficial.",
+    "boton": "Jugar la version actual (Patreon)",
+    "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
       "etiqueta": "DEV PREVIEW · DISCORD",
-      "titulo": "This demo is already behind · See the real build on Discord",
-      "texto": "If this demo already hooked you, wait until you see what I am building right now.\n\nThis build is way behind the new live GPU global lighting engine, overhauled bodycam optics, reworked weapon reloads, and the full maps with Survival Zombies.\n\nEvery raw clip, dev preview, and build drop goes to Discord first. Hop in free with 1 click to follow it from the inside.\n\nImage: The Manor with the new lighting engine in development.",
-      "boton": "See what is new on Discord",
+      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
+      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.7.1): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) and in our official Discord.",
+      "boton": "Play the Current Build (Patreon)",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "completa_luzviva_preview_dic16",
+    "id": "v0_7_1_full_leap",
     "popup": true,
     "mostrar_en_inicio": false,
     "etiqueta": "BLACKBOX 0.7.0 · EN DESARROLLO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Estable 0.6.4d / Blackbox 0.7.0 y el salto de luz en camino",
-    "texto": "Estable 0.6.4d sigue activa en #builds-full-game y Blackbox 0.7.0 en #builds-blackbox.\n\nYa estamos cerrando el salto mas grande hasta ahora: luz global en vivo en GPU en los 5 mapas, lente bodycam renovado, armas pulidas y optimizacion profunda de FPS.\n\nEntra a Discord para ver los avances crudos en #sneak-peeks y enterarte el minuto en que salga la siguiente build.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
-    "boton": "Abrir Discord oficial",
+    "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
+    "texto": "Ya salio la nueva build v0.7.1 en #builds-blackbox ($15 / $25): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. La version estable completa (v0.7.0) sigue al dia en #builds-full-game ($10). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
+    "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
       "etiqueta": "BLACKBOX 0.7.0 · IN DEVELOPMENT",
-      "titulo": "Stable 0.6.4d / Blackbox 0.7.0 & lighting leap ahead",
-      "texto": "Stable 0.6.4d is live in #builds-full-game and Blackbox 0.7.0 in #builds-blackbox.\n\nWe are wrapping up our biggest engine leap yet: live GPU global lighting across all 5 maps, overhauled bodycam optics, reworked weapons, and deep FPS optimization.\n\nJump into Discord for raw previews in #sneak-peeks and Day-1 alerts when the next build drops.\n\nImage: The Manor with the new lighting engine in development.",
-      "boton": "Open official Discord",
+      "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
+      "texto": "Build v0.7.1 is live right now in #builds-blackbox ($15 / $25): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Stable Full Game (v0.7.0) stays updated in #builds-full-game ($10). Open our official Discord or check Patreon for 1-click downloads.",
+      "boton": "Open Official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
+    {
+      "ver": "0.7.1",
+      "edicion": "COMPLETA",
+      "resumen": "Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas.",
+      "en": "Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality."
+    },
     {
       "ver": "0.7.0",
       "edicion": "COMPLETA",
@@ -153,50 +159,6 @@
         "Pause a match to see your objective, Settings and Community on the tablet. The lobby keeps its usual menus.",
         "Discord activity is optional. It’s off by default and you can turn it on in Settings."
       ]
-    },
-    {
-      "ver": "0.6.4e-demo",
-      "edicion": "DEMO PUBLICA",
-      "resumen": "Rediseñé la cámara, los reflejos y las animaciones de brazos y personajes. Ajusté los pasos y la mezcla espacial. Renové la selección de mapas y el resumen de partida. La pausa ahora muestra una tableta. Repartí el trabajo de carga y mejoré el procesamiento de escombros. Mismos mapas y modos.",
-      "en": "I reworked the camera, reflections, arm movement and character animation. I retuned footsteps and spatial audio, redesigned map selection and the results screen, and added a tablet when you pause. I spread out loading and reduced repeated work on debris. Maps and modes are unchanged."
-    },
-    {
-      "ver": "0.6.4d",
-      "edicion": "COMPLETA",
-      "resumen": "Estable 0.6.4d. La anterior versión experimental pasó a Estable con la armería renovada, una nueva mira de 1.25×, ajustes de cámara y mejoras de rendimiento.",
-      "en": "Stable 0.6.4d. The previous experimental build is now stable. It includes the redesigned armory, a new 1.25× sight, camera adjustments and performance improvements.",
-      "puntos": [
-        "Estable 0.6.4d para Windows y Linux. Esta es la versión que publiqué primero en la rama experimental.",
-        "Renové la armería con vistas previas de las piezas en 3D y añadí una nueva mira con aumento de 1.25×.",
-        "Ajusté el movimiento de la cámara al cambiar el ritmo de la marcha y el apoyo de los pies de los zombis.",
-        "En Redada sincronicé el sonido de los tubos fluorescentes con el parpadeo de la luz.",
-        "Repartí el trabajo que generan los escombros al romperse varios objetos a la vez."
-      ],
-      "en_puntos": [
-        "Stable 0.6.4d for Windows and Linux. This is the build I first released on the experimental branch.",
-        "I redesigned the armory with 3D previews of parts and added a new 1.25× sight.",
-        "I adjusted how the camera moves when you change pace and how zombies plant their feet on the ground.",
-        "In Raid, I synchronized the sound of the fluorescent lights with their flicker.",
-        "I spread out the work of processing debris when several objects break at once."
-      ]
-    },
-    {
-      "ver": "0.6.4d-demo",
-      "edicion": "DEMO PUBLICA",
-      "resumen": "Mejoré el rendimiento y la estabilidad de la demo en Windows y Linux. También corregí errores.",
-      "en": "I improved performance and stability in the Windows and Linux demo. I also fixed bugs."
-    },
-    {
-      "ver": "0.6.4c",
-      "edicion": "COMPLETA",
-      "resumen": "Parche de correccion v0.6.4c ya disponible para descargar: escaleras y objetos corregidos en Oficinas, desmembramiento sin partes flotando, disparos mas fluidos sin congelamientos y mejor movimiento de bots y zombis.",
-      "en": "Bugfix patch v0.6.4c is live and ready to download: smooth climbable stairs and grounded props in Offices, no more floating dismemberment stumps, smoother gunfights with zero mid-shot freezes, and cleaner bot and zombie movement."
-    },
-    {
-      "ver": "0.6.4b",
-      "edicion": "COMPLETA",
-      "resumen": "Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas.",
-      "en": "Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners."
     }
   ],
   "proximamente": [
