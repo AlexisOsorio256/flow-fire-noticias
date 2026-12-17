@@ -1,16 +1,16 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.7.1",
+  "version": "0.7.1b",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "FLOW FIRE v0.7.1 EN VIVO · DISCORD OFICIAL",
-  "texto": "Nueva actualizacion v0.7.1 ya disponible: luz global en vivo en GPU, salto fuerte de FPS, 0 cierres en Ultra y 15 opciones graficas avanzadas con calidad de texturas. Entra al Discord oficial para ver avances reales y todo lo que incluye la Edicion Completa.",
+  "titulo": "FLOW FIRE v0.7.1b EN VIVO · DISCORD OFICIAL",
+  "texto": "Hotfix v0.7.1b ya disponible: corrige cierres al 80%-88% en graficas integradas y DirectX 12, reduce la memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica si falla el arranque. Entra al Discord oficial para avances reales y la Edicion Completa.",
   "boton": "ENTRAR AL DISCORD GRATIS",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE v0.7.1 LIVE · OFFICIAL DISCORD",
-    "texto": "New v0.7.1 update is live: live GPU global lighting, major FPS boost, zero Ultra load crashes, and 15 advanced graphics options with texture quality. Join our official Discord for raw previews and everything inside the Full Edition.",
+    "titulo": "FLOW FIRE v0.7.1b LIVE · OFFICIAL DISCORD",
+    "texto": "Hotfix v0.7.1b is live: fixes 80%-88% loading crashes on integrated graphics and DirectX 12, lowers memory use during loading, adds a DirectX 12 / Vulkan selector in Graphics, and auto-recovers on next launch if loading fails. Join our official Discord for raw previews and the Full Edition.",
     "boton": "JOIN DISCORD FREE",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
@@ -93,43 +93,49 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_1_demo_discord",
+    "id": "v0_7_1b_demo_discord",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "FLOW FIRE v0.7.1 · DISCORD",
+    "etiqueta": "FLOW FIRE v0.7.1b · DISCORD",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
     "titulo": "TE GUSTO LA DEMO? ENTRA AL DISCORD OFICIAL",
-    "texto": "Ya esta en vivo v0.7.1 con luz global en GPU, salto de FPS y 15 opciones graficas (incluyendo calidad de texturas). En Discord ya somos 250+ jugadores viendo avances reales, opinando directo con el creador y probando la Edicion Completa (5 mapas, Modo Zombis y Armeria 3D).",
+    "texto": "Hotfix v0.7.1b-demo ya en vivo: corrige cierres al 80%-88% en graficas integradas/D3D12, baja la memoria al cargar y suma selector DirectX 12 / Vulkan con recuperacion automatica. En Discord ya somos 250+ jugadores viendo avances reales y probando la Edicion Completa (5 mapas, Modo Zombis y Armeria 3D).",
     "boton": "ENTRAR AL DISCORD GRATIS",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "FLOW FIRE v0.7.1 · DISCORD",
+      "etiqueta": "FLOW FIRE v0.7.1b · DISCORD",
       "titulo": "LIKED THE DEMO? JOIN THE OFFICIAL DISCORD",
-      "texto": "v0.7.1 is live with GPU global lighting, a major FPS boost, and 15 graphics options (including texture quality). Join 250+ players on our official Discord for raw previews, direct dev feedback, and everything inside the Full Edition (5 maps, Survival Zombies & 3D Armory).",
+      "texto": "Hotfix v0.7.1b-demo is live: fixes 80%-88% loading crashes on integrated graphics/D3D12, lowers memory use during loading, and adds a DirectX 12 / Vulkan selector with auto-recovery. Join 250+ players on our official Discord for raw previews and everything inside the Full Edition (5 maps, Survival Zombies & 3D Armory).",
       "boton": "JOIN DISCORD FREE",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_7_1_full_leap",
+    "id": "v0_7_1b_full_leap",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "BLACKBOX v0.7.1 · ESTABLE v0.7.0",
+    "etiqueta": "BLACKBOX v0.7.1b · ESTABLE v0.7.0",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "NUEVA BUILD v0.7.1 EN VIVO (WIN Y LINUX)",
-    "texto": "Ya salio v0.7.1 en #builds-blackbox ($15 Blackbox / $25 Official Playtester): luz global en GPU en los 5 mapas, salto fuerte de FPS, 0 cierres en Ultra, carga regulada y 15 opciones graficas con calidad de texturas. La rama Estable ya subio a v0.7.0 en #builds-full-game ($10). Entra al Discord oficial o Patreon para descargar en 1 clic.",
+    "titulo": "HOTFIX v0.7.1b EN VIVO (WIN Y LINUX)",
+    "texto": "Ya salio el hotfix v0.7.1b en #builds-blackbox ($15 Blackbox / $25 Official Playtester): corrige cierres al 80%-88% en graficas integradas y DirectX 12, baja la memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica. La rama Estable sigue en v0.7.0 en #builds-full-game ($10). Entra al Discord oficial o Patreon para descargar en 1 clic.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "BLACKBOX v0.7.1 · STABLE v0.7.0",
-      "titulo": "NEW BUILD v0.7.1 LIVE (WIN & LINUX)",
-      "texto": "Build v0.7.1 is live in #builds-blackbox ($15 Blackbox / $25 Official Playtester): live GPU global lighting across all 5 maps, major FPS jump, zero Ultra crashes, calm loading, and 15 graphics options with texture quality. Stable branch is now on v0.7.0 in #builds-full-game ($10). Open Discord or Patreon for 1-click downloads.",
+      "etiqueta": "BLACKBOX v0.7.1b · STABLE v0.7.0",
+      "titulo": "HOTFIX v0.7.1b LIVE (WIN & LINUX)",
+      "texto": "Hotfix v0.7.1b is live in #builds-blackbox ($15 Blackbox / $25 Official Playtester): fixes 80%-88% loading crashes on integrated graphics and DirectX 12, lowers memory use during loading, adds a DirectX 12 / Vulkan selector in Graphics, and auto-recovers on launch failure. Stable branch stays on v0.7.0 in #builds-full-game ($10). Open Discord or Patreon for 1-click downloads.",
       "boton": "Open Official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
+    {
+      "ver": "0.7.1b",
+      "edicion": "COMPLETA",
+      "resumen": "Hotfix de estabilidad y memoria: corrige cierres al 80%-88% en graficas integradas y DirectX 12, baja el consumo de memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica si falla el arranque.",
+      "en": "Stability and memory hotfix: fixes 80%-88% loading crashes on integrated graphics and DirectX 12, reduces memory use while loading, adds a DirectX 12 / Vulkan selector in Graphics settings, and automatically recovers if startup loading fails."
+    },
     {
       "ver": "0.7.1",
       "edicion": "COMPLETA",
