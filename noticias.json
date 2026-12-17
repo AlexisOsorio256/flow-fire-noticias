@@ -3,14 +3,14 @@
   "activo": true,
   "version": "0.6.4d",
   "mostrar_en_inicio": true,
-  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo-064e-shoot-house-wip.png",
-  "titulo": "Comunidad de Flow Fire",
-  "texto": "En Discord publico avances del desarrollo y las notas de cada versión. También puedes compartir tus partidas en #clips.\n\nImagen: Casa de Tiro, Demo 0.6.4e en desarrollo.",
-  "boton": "Únete a Discord",
+  "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
+  "titulo": "Mira el nuevo motor de luz en Discord",
+  "texto": "En Discord subo primero los clips crudos del nuevo motor de luz global, las armas renovadas y cada nueva build. Tambien puedes compartir tus partidas en #clips.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
+  "boton": "Entrar a Discord",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "Flow Fire community",
-    "texto": "I post development previews and release notes on Discord. You can also share your gameplay in #clips.\n\nImage: Shoot House during development of Demo 0.6.4e.",
+    "titulo": "See the new lighting engine on Discord",
+    "texto": "I post raw clips of the new live global lighting engine, reworked weapons, and every new build on Discord first. You can also share your gameplay in #clips.\n\nImage: The Manor with the new lighting engine in development.",
     "boton": "Join Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
@@ -21,47 +21,71 @@
     "imagen": "",
     "url": "https://discord.gg/nAEc3Mn4r",
     "etiqueta": "COMUNIDAD OFICIAL",
-    "titulo": "Lo nuevo se juega primero en Discord",
-    "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($10) o Blackbox Dia 1 ($15) en Patreon.",
+    "titulo": "El juego real se ve primero en Discord",
+    "boton": "ENTRAR AL DISCORD GRATIS",
+    "nota": "230+ jugadores · Entras en 1 clic",
     "beneficios": [
-      "Avances reales antes que nadie",
-      "Vota las proximas mecanicas y mapas",
-      "Acceso a la Version Completa"
+      "Clips crudos del nuevo motor de luz",
+      "Todas las actualizaciones salen ahi primero",
+      "Habla directo con el creador",
+      "Mira lo que trae la Version Completa"
     ],
     "en": {
       "etiqueta": "OFFICIAL COMMUNITY",
-      "titulo": "New content drops on Discord first",
-      "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev footage, clips, and Full Game ($10) or Blackbox Day-1 ($15) on Patreon.",
+      "titulo": "See the real build on Discord first",
+      "boton": "JOIN DISCORD FREE",
+      "nota": "230+ players · 1-click invite",
       "beneficios": [
-        "Raw dev previews before anyone else",
-        "Vote on upcoming features and maps",
-        "Path to the Full Version"
+        "Raw footage of the new lighting engine",
+        "Every dev update drops there first",
+        "Chat directly with the solo dev",
+        "See everything inside the Full Version"
       ]
     },
     "demo": {
-      "titulo": "Lo nuevo se juega primero en Discord",
-      "nota": "Gratis · Entras en 1 clic",
+      "etiqueta": "COMUNIDAD OFICIAL",
+      "titulo": "El juego real se ve primero en Discord",
+      "boton": "ENTRAR AL DISCORD GRATIS",
+      "nota": "230+ jugadores · Gratis en 1 clic",
+      "beneficios": [
+        "Clips crudos del nuevo motor de luz",
+        "Todas las actualizaciones salen ahi primero",
+        "Habla directo con el creador",
+        "Mira lo que trae la Version Completa"
+      ],
       "en": {
-        "titulo": "New content drops on Discord first",
-        "nota": "Free · 1-click invite"
+        "etiqueta": "OFFICIAL COMMUNITY",
+        "titulo": "See the real build on Discord first",
+        "boton": "JOIN DISCORD FREE",
+        "nota": "230+ players · Free 1-click invite",
+        "beneficios": [
+          "Raw footage of the new lighting engine",
+          "Every dev update drops there first",
+          "Chat directly with the solo dev",
+          "See everything inside the Full Version"
+        ]
       }
     },
     "completa": {
-      "titulo": "Tu base de operaciones",
-      "nota": "Canales privados, avances y clips del estudio",
+      "etiqueta": "COMUNIDAD VIP",
+      "titulo": "Tu base de operaciones en Discord",
+      "boton": "ABRIR DISCORD OFICIAL",
+      "nota": "Builds experimentales, previews y feedback directo",
       "beneficios": [
-        "Builds nuevas el Dia 1",
-        "Reporta bugs directo al estudio",
+        "Builds nuevas el Dia 1 en #builds-blackbox",
+        "Previews exclusivos del motor nuevo",
+        "Reporta bugs directo al creador",
         "Sigue cada avance en vivo"
       ],
       "en": {
-        "titulo": "Your operations hub",
-        "nota": "Private channels, previews & studio clips",
+        "etiqueta": "VIP COMMUNITY",
+        "titulo": "Your operations hub on Discord",
+        "boton": "OPEN OFFICIAL DISCORD",
+        "nota": "Experimental builds, previews & direct feedback",
         "beneficios": [
-          "Day-1 experimental builds",
-          "Report bugs directly to the studio",
+          "Day-1 builds in #builds-blackbox",
+          "Exclusive previews of the new engine",
+          "Report bugs directly to the solo dev",
           "Follow every dev update live"
         ]
       }
@@ -69,39 +93,39 @@
   },
   "demo": {
     "activo": true,
-    "id": "demo_064e_renovacion",
+    "id": "demo_discord_salto_dic16",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "DEMO PÚBLICA",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/demo-064e-shoot-house-wip.png",
-    "titulo": "Demo 0.6.4e: cámara, audio y movimiento",
-    "texto": "Rediseñé la presentación de la Demo sin cambiar los mapas ni los modos. El aro acompaña mejor los giros, las pisadas se distinguen del ambiente y las animaciones siguen el ritmo de tus pasos. En Discord puedes compartir tus partidas.\n\nImagen: Casa de Tiro, Demo 0.6.4e en desarrollo.",
-    "boton": "Únete a Discord",
+    "etiqueta": "AVANCE REAL · DISCORD",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
+    "titulo": "Esta demo ya quedo atras · Mira el juego real en Discord",
+    "texto": "Si esta demo ya te gusto, espera a ver lo que estoy cocinando ahora mismo.\n\nEsta build se quedo atras frente al nuevo motor de luz global en vivo, el lente bodycam renovado, armas y recargas con peso real y los mapas completos con Supervivencia Zombies.\n\nTodos los clips crudos, avances y avisos de cada nueva build salen primero en Discord. Entra gratis en 1 clic para ver como evoluciona desde adentro.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
+    "boton": "Ver lo nuevo en Discord",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "PUBLIC DEMO",
-      "titulo": "Demo 0.6.4e: camera, audio and movement",
-      "texto": "I overhauled how the demo looks and feels without changing the maps or modes. The camera rim follows turns faster, footsteps stand out from the room around you, and arm movement matches your stride. Share your clips on Discord.\n\nImage: Shoot House during development of Demo 0.6.4e.",
-      "boton": "Join Discord",
+      "etiqueta": "DEV PREVIEW · DISCORD",
+      "titulo": "This demo is already behind · See the real build on Discord",
+      "texto": "If this demo already hooked you, wait until you see what I am building right now.\n\nThis build is way behind the new live GPU global lighting engine, overhauled bodycam optics, reworked weapon reloads, and the full maps with Survival Zombies.\n\nEvery raw clip, dev preview, and build drop goes to Discord first. Hop in free with 1 click to follow it from the inside.\n\nImage: The Manor with the new lighting engine in development.",
+      "boton": "See what is new on Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "completa_estable_064d_experimental_070",
+    "id": "completa_luzviva_preview_dic16",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "JUEGO COMPLETO",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/blackbox-070-the-manor-wip.png",
-    "titulo": "Estable 0.6.4d y Experimental 0.7.0",
-    "texto": "Estable 0.6.4d: armería renovada, mira 1.25× y cámara más fluida.\nBlackbox 0.7.0: materiales y sonido ambiental renovados en los siete mapas.\nImagen: La Casona, desarrollo de Blackbox.",
-    "boton": "Únete a Discord",
+    "etiqueta": "BLACKBOX 0.7.0 · EN DESARROLLO",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
+    "titulo": "Estable 0.6.4d / Blackbox 0.7.0 y el salto de luz en camino",
+    "texto": "Estable 0.6.4d sigue activa en #builds-full-game y Blackbox 0.7.0 en #builds-blackbox.\n\nYa estamos cerrando el salto mas grande hasta ahora: luz global en vivo en GPU en los 5 mapas, lente bodycam renovado, armas pulidas y optimizacion profunda de FPS.\n\nEntra a Discord para ver los avances crudos en #sneak-peeks y enterarte el minuto en que salga la siguiente build.\n\nImagen: La Casona con el nuevo motor de luz en desarrollo.",
+    "boton": "Abrir Discord oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "FULL GAME",
-      "titulo": "Stable 0.6.4d and Experimental 0.7.0",
-      "texto": "Stable 0.6.4d: revamped armory, 1.25× sight and smoother camera movement.\nBlackbox 0.7.0: new materials and ambient sound across all seven maps.\nImage: The Manor in the Blackbox dev build.",
-      "boton": "Join Discord",
+      "etiqueta": "BLACKBOX 0.7.0 · IN DEVELOPMENT",
+      "titulo": "Stable 0.6.4d / Blackbox 0.7.0 & lighting leap ahead",
+      "texto": "Stable 0.6.4d is live in #builds-full-game and Blackbox 0.7.0 in #builds-blackbox.\n\nWe are wrapping up our biggest engine leap yet: live GPU global lighting across all 5 maps, overhauled bodycam optics, reworked weapons, and deep FPS optimization.\n\nJump into Discord for raw previews in #sneak-peeks and Day-1 alerts when the next build drops.\n\nImage: The Manor with the new lighting engine in development.",
+      "boton": "Open official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
@@ -173,6 +197,29 @@
       "edicion": "COMPLETA",
       "resumen": "Parche de correccion de errores ya disponible para descargar: idioma automatico al abrir por primera vez, menu de Ajustes fluido sin trabones, primer disparo sin tirones y mejor movimiento de bots y zombis alrededor de pilares y esquinas.",
       "en": "Bugfix patch live and ready to download: automatic language detection on first launch, smoother Settings menu with no freezes, no more first-shot stutter, and cleaner bot and zombie movement around pillars and corners."
+    }
+  ],
+  "proximamente": [
+    {
+      "estado": "EN CURSO",
+      "titulo": "Luz global en vivo en GPU",
+      "texto": "Los 5 mapas calculando su iluminacion real al cargar, reaccionando a focos rotos, puertas y apagones.",
+      "en_titulo": "Live GPU Global Lighting",
+      "en": "All 5 maps computing real global illumination on load, reacting to shattered lights, doors and blackouts."
+    },
+    {
+      "estado": "EN CURSO",
+      "titulo": "Lente bodycam y armas renovadas",
+      "texto": "Ojo de pez con prisma optico limpio, recargas con mas peso e inspeccion propia en cada arma.",
+      "en_titulo": "Overhauled Optics & Weapons",
+      "en": "Cleaner optical fisheye lens, heavier reloads and unique weapon inspections."
+    },
+    {
+      "estado": "EN CURSO",
+      "titulo": "Salto fuerte de rendimiento",
+      "texto": "Optimizacion profunda de raiz para exprimir mas FPS en PCs reales sin bajar calidad visual.",
+      "en_titulo": "Major Performance Overhaul",
+      "en": "Deep root-level optimization for higher FPS on real PCs without sacrificing image quality."
     }
   ]
 }
