@@ -4,14 +4,14 @@
   "version": "0.7.1",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "FLOW FIRE YA DIO UN SALTO ENORME · PATREON Y DISCORD",
-  "texto": "Esta Demo de FLOW FIRE ya quedo muy atras frente a las ultimas actualizaciones (v0.7.1): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. Entra al Discord oficial y apoya en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) rumbo a Steam.",
-  "boton": "Jugar la version actual (Patreon)",
-  "enlace": "https://www.patreon.com/c/FlowFire/membership",
+  "titulo": "FLOW FIRE v0.7.1 EN VIVO · DISCORD OFICIAL",
+  "texto": "Nueva actualizacion v0.7.1 ya disponible: luz global en vivo en GPU, salto fuerte de FPS, 0 cierres en Ultra y 15 opciones graficas avanzadas con calidad de texturas. Entra al Discord oficial para ver avances reales y todo lo que incluye la Edicion Completa.",
+  "boton": "ENTRAR AL DISCORD GRATIS",
+  "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE JUST LEAPED FORWARD · PATREON & DISCORD",
-    "texto": "This early Demo of FLOW FIRE is far behind the latest updates (v0.7.1): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Join our official Discord and support development on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) toward Steam.",
-    "boton": "Play the Current Build (Patreon)",
+    "titulo": "FLOW FIRE v0.7.1 LIVE · OFFICIAL DISCORD",
+    "texto": "New v0.7.1 update is live: live GPU global lighting, major FPS boost, zero Ultra load crashes, and 15 advanced graphics options with texture quality. Join our official Discord for raw previews and everything inside the Full Edition.",
+    "boton": "JOIN DISCORD FREE",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
   "discord_card": {
@@ -23,46 +23,46 @@
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "El juego real se ve primero en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Clips reales, avances del desarrollo y acceso al Juego Completo ($10) o Blackbox Dia 1 ($15) en Patreon.",
+    "nota": "250+ jugadores · Clips reales, avances y Edicion Completa",
     "beneficios": [
       "Clips crudos del nuevo motor de luz",
       "Todas las actualizaciones salen ahi primero",
       "Habla directo con el creador",
-      "Mira lo que trae la Version Completa"
+      "Mira lo que trae la Edicion Completa"
     ],
     "en": {
       "etiqueta": "OFFICIAL COMMUNITY",
       "titulo": "See the real build on Discord first",
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Raw dev footage, clips, and Full Game ($10) or Blackbox Day-1 ($15) on Patreon.",
+      "nota": "250+ players · Raw clips, dev previews & Full Edition",
       "beneficios": [
         "Raw footage of the new lighting engine",
         "Every dev update drops there first",
         "Chat directly with the solo dev",
-        "See everything inside the Full Version"
+        "See everything inside the Full Edition"
       ]
     },
     "demo": {
       "etiqueta": "COMUNIDAD OFICIAL",
       "titulo": "El juego real se ve primero en Discord",
       "boton": "ENTRAR AL DISCORD GRATIS",
-      "nota": "230+ jugadores · Gratis en 1 clic",
+      "nota": "250+ jugadores · Gratis en 1 clic",
       "beneficios": [
-        "Clips crudos del nuevo motor de luz",
+        "Clips crudos de los 5 mapas completos",
         "Todas las actualizaciones salen ahi primero",
         "Habla directo con el creador",
-        "Mira lo que trae la Version Completa"
+        "Mira lo que trae la Edicion Completa"
       ],
       "en": {
         "etiqueta": "OFFICIAL COMMUNITY",
         "titulo": "See the real build on Discord first",
         "boton": "JOIN DISCORD FREE",
-        "nota": "230+ players · Free 1-click invite",
+        "nota": "250+ players · Free 1-click invite",
         "beneficios": [
-          "Raw footage of the new lighting engine",
+          "Raw footage from all 5 full maps",
           "Every dev update drops there first",
           "Chat directly with the solo dev",
-          "See everything inside the Full Version"
+          "See everything inside the Full Edition"
         ]
       }
     },
@@ -73,7 +73,7 @@
       "nota": "Builds experimentales, previews y feedback directo",
       "beneficios": [
         "Builds nuevas el Dia 1 en #builds-blackbox",
-        "Previews exclusivos del motor nuevo",
+        "Previews exclusivos en vivo",
         "Reporta bugs directo al creador",
         "Sigue cada avance en vivo"
       ],
@@ -84,7 +84,7 @@
         "nota": "Experimental builds, previews & direct feedback",
         "beneficios": [
           "Day-1 builds in #builds-blackbox",
-          "Exclusive previews of the new engine",
+          "Exclusive live dev previews",
           "Report bugs directly to the solo dev",
           "Follow every dev update live"
         ]
@@ -93,20 +93,20 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_1_demo_leap",
+    "id": "v0_7_1_demo_discord",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "AVANCE REAL · DISCORD",
+    "etiqueta": "FLOW FIRE v0.7.1 · DISCORD",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "ESTA DEMO YA QUEDO MUY ATRAS DEL JUEGO ACTUAL",
-    "texto": "Lo que estas probando aqui es apenas el punto de partida. FLOW FIRE ya evoluciono a otro nivel (v0.7.1): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. Si quieres jugar como se ve y se siente FLOW FIRE hoy de verdad, te esperamos en Patreon ($10 Juego Completo / $15 Blackbox Dia 1 / $25 Project Patron) y en nuestro Discord oficial.",
-    "boton": "Jugar la version actual (Patreon)",
-    "enlace": "https://www.patreon.com/c/FlowFire/membership",
+    "titulo": "TE GUSTO LA DEMO? ENTRA AL DISCORD OFICIAL",
+    "texto": "Ya esta en vivo v0.7.1 con luz global en GPU, salto de FPS y 15 opciones graficas (incluyendo calidad de texturas). En Discord ya somos 250+ jugadores viendo avances reales, opinando directo con el creador y probando la Edicion Completa (5 mapas, Modo Zombis y Armeria 3D).",
+    "boton": "ENTRAR AL DISCORD GRATIS",
+    "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DEV PREVIEW · DISCORD",
-      "titulo": "THIS DEMO IS FAR BEHIND THE CURRENT GAME",
-      "texto": "What you are playing right now is only the starting point. FLOW FIRE has evolved far beyond this early demo (v0.7.1): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Ready to play what FLOW FIRE actually looks and feels like today? Join us on Patreon ($10 Full Game / $15 Blackbox Day-1 / $25 Project Patron) and in our official Discord.",
-      "boton": "Play the Current Build (Patreon)",
+      "etiqueta": "FLOW FIRE v0.7.1 · DISCORD",
+      "titulo": "LIKED THE DEMO? JOIN THE OFFICIAL DISCORD",
+      "texto": "v0.7.1 is live with GPU global lighting, a major FPS boost, and 15 graphics options (including texture quality). Join 250+ players on our official Discord for raw previews, direct dev feedback, and everything inside the Full Edition (5 maps, Survival Zombies & 3D Armory).",
+      "boton": "JOIN DISCORD FREE",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
@@ -115,16 +115,16 @@
     "id": "v0_7_1_full_leap",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "BLACKBOX 0.7.0 · EN DESARROLLO",
+    "etiqueta": "BLACKBOX v0.7.1 · ESTABLE v0.7.0",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "NUEVA BUILD EN VIVO (WIN Y LINUX) · DISCORD Y PATREON",
-    "texto": "Ya salio la nueva build v0.7.1 en #builds-blackbox ($15 / $25): Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas. La version estable completa (v0.7.0) sigue al dia en #builds-full-game ($10). Entra al Discord oficial o revisa Patreon para descargarla en 1 clic.",
+    "titulo": "NUEVA BUILD v0.7.1 EN VIVO (WIN Y LINUX)",
+    "texto": "Ya salio v0.7.1 en #builds-blackbox ($15 Blackbox / $25 Official Playtester): luz global en GPU en los 5 mapas, salto fuerte de FPS, 0 cierres en Ultra, carga regulada y 15 opciones graficas con calidad de texturas. La rama Estable ya subio a v0.7.0 en #builds-full-game ($10). Entra al Discord oficial o Patreon para descargar en 1 clic.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "BLACKBOX 0.7.0 · IN DEVELOPMENT",
-      "titulo": "NEW BUILD LIVE (WIN & LINUX) · DISCORD & PATREON",
-      "texto": "Build v0.7.1 is live right now in #builds-blackbox ($15 / $25): Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality. Stable Full Game (v0.7.0) stays updated in #builds-full-game ($10). Open our official Discord or check Patreon for 1-click downloads.",
+      "etiqueta": "BLACKBOX v0.7.1 · STABLE v0.7.0",
+      "titulo": "NEW BUILD v0.7.1 LIVE (WIN & LINUX)",
+      "texto": "Build v0.7.1 is live in #builds-blackbox ($15 Blackbox / $25 Official Playtester): live GPU global lighting across all 5 maps, major FPS jump, zero Ultra crashes, calm loading, and 15 graphics options with texture quality. Stable branch is now on v0.7.0 in #builds-full-game ($10). Open Discord or Patreon for 1-click downloads.",
       "boton": "Open Official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
@@ -164,24 +164,24 @@
   "proximamente": [
     {
       "estado": "EN CURSO",
-      "titulo": "Luz global en vivo en GPU",
-      "texto": "Los 5 mapas calculando su iluminacion real al cargar, reaccionando a focos rotos, puertas y apagones.",
-      "en_titulo": "Live GPU Global Lighting",
-      "en": "All 5 maps computing real global illumination on load, reacting to shattered lights, doors and blackouts."
+      "titulo": "Inmersion y combate al limite",
+      "texto": "Pulido profundo de sensacion al disparar, respuesta fisica del entorno y audio crudo de camara corporal.",
+      "en_titulo": "Next-Level Gunplay & Immersion",
+      "en": "Deep polish on shooting feel, physical world reaction and raw bodycam audio."
     },
     {
       "estado": "EN CURSO",
-      "titulo": "Lente bodycam y armas renovadas",
-      "texto": "Ojo de pez con prisma optico limpio, recargas con mas peso e inspeccion propia en cada arma.",
-      "en_titulo": "Overhauled Optics & Weapons",
-      "en": "Cleaner optical fisheye lens, heavier reloads and unique weapon inspections."
+      "titulo": "Profundidad fisica en los 5 mapas",
+      "texto": "Mas detalle arquitectonico, cobertura real y atmosfera creible en cada escenario sin perder FPS.",
+      "en_titulo": "Deeper Visual Realism Across All 5 Maps",
+      "en": "Richer architectural detail, believable wear and tactical depth across every map without losing FPS."
     },
     {
-      "estado": "EN CURSO",
-      "titulo": "Salto fuerte de rendimiento",
-      "texto": "Optimizacion profunda de raiz para exprimir mas FPS en PCs reales sin bajar calidad visual.",
-      "en_titulo": "Major Performance Overhaul",
-      "en": "Deep root-level optimization for higher FPS on real PCs without sacrificing image quality."
+      "estado": "META",
+      "titulo": "Camino a Steam",
+      "texto": "Preparando pagina oficial de Steam con la base nueva de luz, estabilidad y rendimiento.",
+      "en_titulo": "Road to Steam",
+      "en": "Preparing the official Steam page on top of our new lighting, stability and performance core."
     }
   ]
 }
