@@ -1,16 +1,16 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.7.1b",
+  "version": "0.7.2",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "FLOW FIRE v0.7.1b EN VIVO · DISCORD OFICIAL",
-  "texto": "Hotfix v0.7.1b ya disponible: corrige cierres al 80%-88% en graficas integradas y DirectX 12, reduce la memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica si falla el arranque. Entra al Discord oficial para avances reales y la Edicion Completa.",
+  "titulo": "FLOW FIRE v0.7.2 EN VIVO · DISCORD OFICIAL",
+  "texto": "Nueva actualizacion en vivo (v0.7.2): Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable). Entra al Discord oficial para ver avances reales, notas de version y todo lo que incluye la Edicion Completa.",
   "boton": "ENTRAR AL DISCORD GRATIS",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE v0.7.1b LIVE · OFFICIAL DISCORD",
-    "texto": "Hotfix v0.7.1b is live: fixes 80%-88% loading crashes on integrated graphics and DirectX 12, lowers memory use during loading, adds a DirectX 12 / Vulkan selector in Graphics, and auto-recovers on next launch if loading fails. Join our official Discord for raw previews and the Full Edition.",
+    "titulo": "FLOW FIRE v0.7.2 LIVE · OFFICIAL DISCORD",
+    "texto": "New update live (v0.7.2): Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable). Join the official Discord for raw dev previews, patch notes, and everything inside the Full Edition.",
     "boton": "JOIN DISCORD FREE",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
@@ -23,7 +23,7 @@
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "El juego real se ve primero en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "250+ jugadores · Clips reales, avances y Edicion Completa",
+    "nota": "380+ jugadores · Clips reales, avances y Edicion Completa",
     "beneficios": [
       "Clips crudos del nuevo motor de luz",
       "Todas las actualizaciones salen ahi primero",
@@ -34,7 +34,7 @@
       "etiqueta": "OFFICIAL COMMUNITY",
       "titulo": "See the real build on Discord first",
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "250+ players · Raw clips, dev previews & Full Edition",
+      "nota": "380+ players · Raw clips, dev previews & Full Edition",
       "beneficios": [
         "Raw footage of the new lighting engine",
         "Every dev update drops there first",
@@ -46,9 +46,9 @@
       "etiqueta": "COMUNIDAD OFICIAL",
       "titulo": "El juego real se ve primero en Discord",
       "boton": "ENTRAR AL DISCORD GRATIS",
-      "nota": "250+ jugadores · Gratis en 1 clic",
+      "nota": "380+ jugadores · Gratis en 1 clic",
       "beneficios": [
-        "Clips crudos de los 5 mapas completos",
+        "Clips crudos de los 3 mapas completos",
         "Todas las actualizaciones salen ahi primero",
         "Habla directo con el creador",
         "Mira lo que trae la Edicion Completa"
@@ -57,9 +57,9 @@
         "etiqueta": "OFFICIAL COMMUNITY",
         "titulo": "See the real build on Discord first",
         "boton": "JOIN DISCORD FREE",
-        "nota": "250+ players · Free 1-click invite",
+        "nota": "380+ players · Free 1-click invite",
         "beneficios": [
-          "Raw footage from all 5 full maps",
+          "Raw footage from all 3 full maps",
           "Every dev update drops there first",
           "Chat directly with the solo dev",
           "See everything inside the Full Edition"
@@ -93,78 +93,54 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_1b_demo_discord",
+    "id": "v0_7_2_demo_discord",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "FLOW FIRE v0.7.1b · DISCORD",
+    "etiqueta": "FLOW FIRE v0.7.2 · DISCORD",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
     "titulo": "TE GUSTO LA DEMO? ENTRA AL DISCORD OFICIAL",
-    "texto": "Hotfix v0.7.1b-demo ya en vivo: corrige cierres al 80%-88% en graficas integradas/D3D12, baja la memoria al cargar y suma selector DirectX 12 / Vulkan con recuperacion automatica. En Discord ya somos 250+ jugadores viendo avances reales y probando la Edicion Completa (5 mapas, Modo Zombis y Armeria 3D).",
+    "texto": "Lo nuevo en v0.7.2: Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable). Entra al Discord oficial para ver avances reales, hablar directo con el creador y conocer todo lo que incluye la Edicion Completa.",
     "boton": "ENTRAR AL DISCORD GRATIS",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "FLOW FIRE v0.7.1b · DISCORD",
+      "etiqueta": "FLOW FIRE v0.7.2 · DISCORD",
       "titulo": "LIKED THE DEMO? JOIN THE OFFICIAL DISCORD",
-      "texto": "Hotfix v0.7.1b-demo is live: fixes 80%-88% loading crashes on integrated graphics/D3D12, lowers memory use during loading, and adds a DirectX 12 / Vulkan selector with auto-recovery. Join 250+ players on our official Discord for raw previews and everything inside the Full Edition (5 maps, Survival Zombies & 3D Armory).",
+      "texto": "What's new in v0.7.2: Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable). Join our official Discord for raw dev previews, direct feedback with the solo dev, and everything inside the Full Edition.",
       "boton": "JOIN DISCORD FREE",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_7_1b_full_leap",
+    "id": "v0_7_2_full_leap",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "BLACKBOX v0.7.1b · ESTABLE v0.7.0",
+    "etiqueta": "BLACKBOX v0.7.2 · ESTABLE v0.7.1b",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "HOTFIX v0.7.1b EN VIVO (WIN Y LINUX)",
-    "texto": "Ya salio el hotfix v0.7.1b en #builds-blackbox ($15 Blackbox / $25 Official Playtester): corrige cierres al 80%-88% en graficas integradas y DirectX 12, baja la memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica. La rama Estable sigue en v0.7.0 en #builds-full-game ($10). Entra al Discord oficial o Patreon para descargar en 1 clic.",
+    "titulo": "NUEVA BUILD v0.7.2 EN VIVO (WIN Y LINUX)",
+    "texto": "Ya salio v0.7.2 en #builds-blackbox: Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable). La rama Estable ya subio a v0.7.1b en #builds-full-game. Entra al Discord oficial para descargarla en 1 clic.",
     "boton": "Abrir Discord Oficial",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "BLACKBOX v0.7.1b · STABLE v0.7.0",
-      "titulo": "HOTFIX v0.7.1b LIVE (WIN & LINUX)",
-      "texto": "Hotfix v0.7.1b is live in #builds-blackbox ($15 Blackbox / $25 Official Playtester): fixes 80%-88% loading crashes on integrated graphics and DirectX 12, lowers memory use during loading, adds a DirectX 12 / Vulkan selector in Graphics, and auto-recovers on launch failure. Stable branch stays on v0.7.0 in #builds-full-game ($10). Open Discord or Patreon for 1-click downloads.",
+      "etiqueta": "BLACKBOX v0.7.2 · STABLE v0.7.1b",
+      "titulo": "NEW BUILD v0.7.2 LIVE (WIN & LINUX)",
+      "texto": "Build v0.7.2 is live in #builds-blackbox: Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable). Stable branch is now on v0.7.1b in #builds-full-game. Open our official Discord for 1-click downloads.",
       "boton": "Open Official Discord",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
     {
+      "ver": "0.7.2",
+      "edicion": "COMPLETA",
+      "resumen": "Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable).",
+      "en": "Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable)."
+    },
+    {
       "ver": "0.7.1b",
       "edicion": "COMPLETA",
       "resumen": "Hotfix de estabilidad y memoria: corrige cierres al 80%-88% en graficas integradas y DirectX 12, baja el consumo de memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica si falla el arranque.",
       "en": "Stability and memory hotfix: fixes 80%-88% loading crashes on integrated graphics and DirectX 12, reduces memory use while loading, adds a DirectX 12 / Vulkan selector in Graphics settings, and automatically recovers if startup loading fails."
-    },
-    {
-      "ver": "0.7.1",
-      "edicion": "COMPLETA",
-      "resumen": "Gran actualización de cargas, estabilidad y ajustes: elimina congelamientos al cargar y cierres en Ultra, cuida el uso de CPU y GPU en carga y lobby, y añade opciones gráficas avanzadas con calidad de texturas.",
-      "en": "Major loading, stability and graphics settings update: fixes loading freezes and crashes on Ultra, keeps CPU and GPU usage calm during loading and lobby, and adds full advanced graphics options including texture quality."
-    },
-    {
-      "ver": "0.7.0",
-      "edicion": "COMPLETA",
-      "resumen": "Blackbox, rama experimental: rediseñé el ambiente de los siete mapas, los materiales y los reflejos. Cambié cómo se mezclan la respiración, las pisadas y el entorno con el micrófono de la cámara. La tableta aparece al pausar la partida y el lobby conserva su menú.",
-      "en": "Blackbox, experimental branch: I reworked the atmosphere across all seven maps, along with materials and reflections. I changed how breathing, footsteps and the room come through the bodycam mic. Pausing brings up a tablet in a match. The lobby keeps its usual menu.",
-      "puntos": [
-        "Blackbox 0.7.0 es la rama experimental del juego completo. La versión Estable es la 0.6.4d.",
-        "En La Casona trabajé la madera de los escalones, el yeso y el suelo. En Cementerio, la piedra con musgo y la tierra húmeda.",
-        "En Redada rehice el ladrillo y la loseta. En Oficinas cambié la alfombra y el terrazo. También ajusté cómo se reflejan las luces al moverte.",
-        "Cada mapa tiene sus propias fuentes de sonido. En Redada puedes distinguir el agua del lavadero y el ruido de la calle. En Cementerio, la lluvia en el vitral y el canalón.",
-        "En Trincheras cambia el sonido de tus pasos al pasar del barro a las tablas. Ajusté cómo se mezclan la respiración, los roces y el ambiente con el micrófono de la cámara.",
-        "Al pausar una partida, la tableta muestra tu objetivo, Ajustes y Comunidad. El lobby conserva sus menús.",
-        "Puedes activar la presencia de Discord desde Ajustes. Viene desactivada."
-      ],
-      "en_puntos": [
-        "Blackbox 0.7.0 is the experimental branch of the full game. The stable release is 0.6.4d.",
-        "In The Manor I reworked the wooden stairs, plaster and flooring. In Cemetery I worked on the mossy stone and damp ground.",
-        "I changed the brick and tile in Raid and the carpet and terrazzo in Offices. I also adjusted how nearby lights reflect as you move.",
-        "Each map has its own sound sources. In Raid you can hear water by the sink and the street outside. In Cemetery, listen for rain on the stained glass and water in the gutter.",
-        "In Trenches your footsteps sound different when you step out of the mud onto wooden boards. I retuned the balance between breathing, clothing rustle and the world around the bodycam mic.",
-        "Pause a match to see your objective, Settings and Community on the tablet. The lobby keeps its usual menus.",
-        "Discord activity is optional. It’s off by default and you can turn it on in Settings."
-      ]
     }
   ],
   "proximamente": [
@@ -177,9 +153,9 @@
     },
     {
       "estado": "EN CURSO",
-      "titulo": "Profundidad fisica en los 5 mapas",
+      "titulo": "Profundidad fisica en los 3 mapas",
       "texto": "Mas detalle arquitectonico, cobertura real y atmosfera creible en cada escenario sin perder FPS.",
-      "en_titulo": "Deeper Visual Realism Across All 5 Maps",
+      "en_titulo": "Deeper Visual Realism Across All 3 Maps",
       "en": "Richer architectural detail, believable wear and tactical depth across every map without losing FPS."
     },
     {
