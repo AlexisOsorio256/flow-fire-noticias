@@ -1,17 +1,17 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.7.2",
+  "version": "0.7.3",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "FLOW FIRE v0.7.2 EN VIVO · DISCORD OFICIAL",
-  "texto": "Nueva actualizacion en vivo (v0.7.2): Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable). Entra al Discord oficial para ver avances reales, notas de version y todo lo que incluye la Edicion Completa.",
-  "boton": "ENTRAR AL DISCORD GRATIS",
+  "titulo": "Flow Fire se renovó desde cero",
+  "texto": "La 0.7.3 ya está en Blackbox: iluminación, gráficos, animaciones y disparo rehechos desde el núcleo. En Discord están los avances y las notas completas.",
+  "boton": "ENTRAR A DISCORD",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "FLOW FIRE v0.7.2 LIVE · OFFICIAL DISCORD",
-    "texto": "New update live (v0.7.2): Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable). Join the official Discord for raw dev previews, patch notes, and everything inside the Full Edition.",
-    "boton": "JOIN DISCORD FREE",
+    "titulo": "Flow Fire, rebuilt from the ground up",
+    "texto": "0.7.3 is live in Blackbox: lighting, graphics, animations and gunplay rebuilt from the core. Previews and full notes are on Discord.",
+    "boton": "JOIN DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
   "discord_card": {
@@ -93,48 +93,92 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_2_demo_salto_dic21",
+    "id": "v0_7_2b_demo",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "DEMO GRATIS · EDICIÓN COMPLETA",
+    "etiqueta": "DEMO 0.7.2b · ACTUALIZADA",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "¿Te gustó la demo?",
-    "texto": "La demo es solo una pequeña muestra de Flow Fire. La Versión Completa va a dar un salto gigante en inmersión y rendimiento, con La Casona, Cementerio en tormenta, Modo Zombis, más armas y cada mejora nueva. Gracias por jugarlo; si te late, tu apoyo en la Completa me ayuda muchísimo en lo que llega a Steam.",
+    "titulo": "Casa de tiro, corregida y al día",
+    "texto": "La demo ya trae soldados nuevos que te rodean y caen con peso, recargas humanas y luz que reacciona. En la Completa están La Casona, Cementerio, Supervivencia y las cinco armas. Gracias por jugarlo; tu apoyo me ayuda muchísimo a seguir construyéndolo.",
     "boton": "ENTRAR A DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "FREE DEMO · FULL EDITION",
-      "titulo": "Enjoyed the demo?",
-      "texto": "The demo is just a small taste of Flow Fire. The Full Edition is about to take a huge leap in immersion and optimization, with The Manor, stormy Cemetery, Survival Zombies, more weapons, and every new update. Thanks for playing. If you're into it, supporting the Full Edition helps me a ton on the road to Steam.",
+      "etiqueta": "DEMO 0.7.2b · UPDATED",
+      "titulo": "Shoot House, fixed and up to date",
+      "texto": "The demo now has new soldiers who flank you and fall with real weight, human reloads and reactive light. The Full Edition has The Manor, Cemetery, Survival and all five weapons. Thanks for playing. Your support helps me a ton to keep building it.",
       "boton": "JOIN DISCORD",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_7_2_full_leap",
+    "id": "v0_7_3_renovacion",
     "popup": true,
     "mostrar_en_inicio": false,
-    "etiqueta": "BLACKBOX v0.7.2 · ESTABLE v0.7.1b",
+    "etiqueta": "BLACKBOX 0.7.3 · FULL GAME 0.7.2",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "NUEVA BUILD v0.7.2 EN VIVO (WIN Y LINUX)",
-    "texto": "Ya salio v0.7.2 en #builds-blackbox: Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable). La rama Estable ya subio a v0.7.1b en #builds-full-game. Entra al Discord oficial para descargarla en 1 clic.",
-    "boton": "Abrir Discord Oficial",
+    "titulo": "Renovado desde cero",
+    "texto": "Es el salto más grande que ha dado Flow Fire. Iluminación, gráficos, animaciones, disparo y enemigos rehechos desde el núcleo, en los tres mapas. Blackbox la descarga hoy y Full Game sube a la 0.7.2.",
+    "boton": "ABRIR DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "BLACKBOX v0.7.2 · STABLE v0.7.1b",
-      "titulo": "NEW BUILD v0.7.2 LIVE (WIN & LINUX)",
-      "texto": "Build v0.7.2 is live in #builds-blackbox: Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable). Stable branch is now on v0.7.1b in #builds-full-game. Open our official Discord for 1-click downloads.",
-      "boton": "Open Official Discord",
+      "etiqueta": "BLACKBOX 0.7.3 · FULL GAME 0.7.2",
+      "titulo": "Rebuilt from the ground up",
+      "texto": "This is the biggest leap Flow Fire has ever taken. Lighting, graphics, animations, gunplay and enemies rebuilt from the core, on all three maps. Blackbox gets it today and Full Game moves up to 0.7.2.",
+      "boton": "OPEN DISCORD",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "versiones": [
     {
+      "ver": "0.7.3",
+      "edicion": "COMPLETA",
+      "resumen": "Renovación desde cero.",
+      "en": "Rebuilt from the ground up.",
+      "puntos": [
+        "Iluminación rehecha desde cero, que reacciona a lámparas, puertas y disparos",
+        "Gráficos mucho mejores: materiales reales, lente nuevo e imagen más nítida",
+        "Animaciones nuevas en soldados, caídas y recargas",
+        "Disparo que se siente en los brazos y la cámara",
+        "Enemigos que te rodean y avanzan",
+        "Mapas con rutas nuevas y tormenta en Supervivencia",
+        "Rendimiento trabajado desde adentro y cargas mucho más rápidas después de la primera vez"
+      ],
+      "en_puntos": [
+        "Lighting rebuilt from scratch, reacting to lamps, doors and gunfire",
+        "Much better graphics: real materials, a new lens and a sharper picture",
+        "New animations for soldiers, falls and reloads",
+        "Gunplay you feel in your arms and the camera",
+        "Enemies who flank and push you",
+        "Maps with new routes, and a storm in Survival",
+        "Performance reworked from the inside, and much faster loading after the first time"
+      ]
+    },
+    {
+      "ver": "0.7.2b-demo",
+      "edicion": "DEMO PUBLICA",
+      "resumen": "Casa de tiro al día.",
+      "en": "Shoot House brought up to date.",
+      "puntos": [
+        "Soldados nuevos: te rodean y caen con el peso de la bala",
+        "Glock 19 y escopeta con modelo nuevo",
+        "Recargas humanas y tiros que se sienten en los brazos y la cámara",
+        "Luz que reacciona y otro punto de entrada en cada ronda",
+        "Carga mucho más rápida después de la primera vez"
+      ],
+      "en_puntos": [
+        "New soldiers: they flank you and fall with the weight of the shot",
+        "New Glock 19 and shotgun models",
+        "Human reloads and shots you feel in your arms and the camera",
+        "Reactive light and a different entry point every round",
+        "Much faster loading after the first time"
+      ]
+    },
+    {
       "ver": "0.7.2",
       "edicion": "COMPLETA",
-      "resumen": "Gran actualizacion v0.7.2 en vivo en Blackbox Early Access: mapas reconstruidos (Casa de Tiro, La Casona y Cementerio) con mejor luz y colision, bots mas fluidos, optica y lente mejoradas, audio CQB y retroceso mas contundentes, y mejoras fuertes de rendimiento en graficas integradas. La 0.7.1b pasa a Full Game Access (Estable).",
-      "en": "Major v0.7.2 update live in Blackbox Early Access: rebuilt Shoot House, The Manor and Cemetery with cleaner lighting and collision, smoother bot movement and navigation, upgraded bodycam lens and optics, stronger close-quarters audio and recoil feel, and big performance gains on integrated GPUs. Previous 0.7.1b hotfix moved to Full Game Access (Stable)."
+      "resumen": "Casa de tiro, La Casona y Cementerio reconstruidos con mejor luz y colisión, bots más fluidos, lente y miras mejoradas, y mejor rendimiento en gráficas integradas.",
+      "en": "Shoot House, The Manor and Cemetery rebuilt with better lighting and collision, smoother bots, improved lens and sights, and better performance on integrated graphics."
     },
     {
       "ver": "0.7.1b",
