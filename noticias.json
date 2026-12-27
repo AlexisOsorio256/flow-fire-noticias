@@ -4,13 +4,13 @@
   "version": "0.7.3",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "Flow Fire se renovó desde cero",
-  "texto": "La 0.7.3 ya está en Blackbox: iluminación, gráficos, animaciones y disparo rehechos desde el núcleo. En Discord están los avances y las notas completas.",
+  "titulo": "Flow Fire sigue evolucionando",
+  "texto": "La 0.7.3 ya está en la Versión Experimental con iluminación, gráficos, animaciones y disparos rehechos desde el núcleo. En Discord están los avances, la encuesta en vivo y las notas completas.",
   "boton": "ENTRAR A DISCORD",
   "enlace": "https://discord.gg/nAEc3Mn4r",
   "en": {
-    "titulo": "Flow Fire, rebuilt from the ground up",
-    "texto": "0.7.3 is live in Blackbox: lighting, graphics, animations and gunplay rebuilt from the core. Previews and full notes are on Discord.",
+    "titulo": "Flow Fire keeps evolving",
+    "texto": "0.7.3 is live in Experimental / Early Access with lighting, graphics, animations and gunplay rebuilt from the core. Previews, the live poll and full notes are on Discord.",
     "boton": "JOIN DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r"
   },
@@ -23,22 +23,22 @@
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "Todo lo nuevo sale primero en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Avances, actualizaciones y Edicion Completa",
+    "nota": "Avances, encuesta en vivo y Versión Completa",
     "beneficios": [
-      "Avances de la nueva iluminacion y graficos",
-      "Todas las actualizaciones salen ahi primero",
-      "Habla directo con el creador",
-      "Mira lo que trae la Edicion Completa"
+      "Avances de la nueva iluminación y animaciones",
+      "Todas las actualizaciones salen ahí primero",
+      "Habla directo con el creador y vota qué sigue",
+      "Mira todo lo que trae la Versión Completa"
     ],
     "en": {
       "etiqueta": "OFFICIAL COMMUNITY",
       "titulo": "New updates drop on Discord first",
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Previews, updates & Full Edition",
+      "nota": "Previews, live poll & Full Edition",
       "beneficios": [
-        "Previews of the new lighting and graphics",
+        "Previews of the new lighting and animations",
         "Every dev update drops there first",
-        "Chat directly with the solo dev",
+        "Chat directly with the solo dev & vote",
         "See everything inside the Full Edition"
       ]
     },
@@ -48,10 +48,10 @@
       "boton": "ENTRAR AL DISCORD GRATIS",
       "nota": "Gratis en 1 clic",
       "beneficios": [
-        "Gameplay de los 3 mapas completos",
-        "Todas las actualizaciones salen ahi primero",
+        "Gameplay de los 3 mapas completos y Zombis",
+        "Vota en la encuesta qué quieres ver después",
         "Habla directo con el creador",
-        "Mira lo que trae la Edicion Completa"
+        "Mira todo lo que trae la Versión Completa"
       ],
       "en": {
         "etiqueta": "OFFICIAL COMMUNITY",
@@ -59,33 +59,33 @@
         "boton": "JOIN DISCORD FREE",
         "nota": "Free 1-click invite",
         "beneficios": [
-          "Gameplay from all 3 full maps",
-          "Every dev update drops there first",
+          "Gameplay from all 3 full maps & Zombies",
+          "Vote in the poll on what comes next",
           "Chat directly with the solo dev",
           "See everything inside the Full Edition"
         ]
       }
     },
     "completa": {
-      "etiqueta": "COMUNIDAD VIP",
+      "etiqueta": "COMUNIDAD OFICIAL",
       "titulo": "Tu base de operaciones en Discord",
       "boton": "ABRIR DISCORD OFICIAL",
-      "nota": "Builds experimentales, previews y feedback directo",
+      "nota": "Versión Experimental, avances y feedback directo",
       "beneficios": [
-        "Builds nuevas el Dia 1 en #builds-blackbox",
-        "Previews exclusivos en vivo",
-        "Reporta bugs directo al creador",
-        "Sigue cada avance en vivo"
+        "Última Versión Experimental el Día 1",
+        "Avances y pruebas antes que nadie",
+        "Reporta bugs y vota qué se prioriza",
+        "Sigue cada actualización en vivo"
       ],
       "en": {
-        "etiqueta": "VIP COMMUNITY",
+        "etiqueta": "OFFICIAL COMMUNITY",
         "titulo": "Your operations hub on Discord",
         "boton": "OPEN OFFICIAL DISCORD",
         "nota": "Experimental builds, previews & direct feedback",
         "beneficios": [
-          "Day-1 builds in #builds-blackbox",
-          "Exclusive live dev previews",
-          "Report bugs directly to the solo dev",
+          "Latest Experimental builds on Day 1",
+          "Early dev previews before anyone else",
+          "Report bugs & vote on priorities",
           "Follow every dev update live"
         ]
       }
@@ -93,38 +93,38 @@
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_2b_demo",
+    "id": "v0_7_3_discord_encuesta_dic26",
     "popup": true,
-    "mostrar_en_inicio": false,
-    "etiqueta": "DEMO 0.7.2b · ACTUALIZADA",
+    "mostrar_en_inicio": true,
+    "etiqueta": "COMUNIDAD · ENCUESTA EN VIVO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Casa de tiro, corregida y al día",
-    "texto": "La demo ya trae soldados nuevos que te rodean y caen con peso, recargas humanas y luz que reacciona. En la Completa están La Casona, Cementerio, Supervivencia y las cinco armas. Gracias por jugarlo; tu apoyo me ayuda muchísimo a seguir construyéndolo.",
-    "boton": "ENTRAR A DISCORD",
+    "titulo": "Vota qué sigue en Flow Fire",
+    "texto": "Estoy trabajando en animaciones de muerte mucho más realistas y el juego sigue evolucionando todo el tiempo. Entra al Discord oficial para ver avances de la Versión Completa, votar en la encuesta en vivo y decirme qué te gustaría ver primero.",
+    "boton": "ENTRAR AL DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "DEMO 0.7.2b · UPDATED",
-      "titulo": "Shoot House, fixed and up to date",
-      "texto": "The demo now has new soldiers who flank you and fall with real weight, human reloads and reactive light. The Full Edition has The Manor, Cemetery, Survival and all five weapons. Thanks for playing. Your support helps me a ton to keep building it.",
+      "etiqueta": "COMMUNITY · LIVE POLL",
+      "titulo": "Vote on what comes next in Flow Fire",
+      "texto": "I am working on much more realistic enemy death animations and the game keeps evolving constantly. Join the official Discord to see Full Edition previews, vote in the live poll, and tell me what you want to see next.",
       "boton": "JOIN DISCORD",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_7_3_renovacion",
+    "id": "v0_7_3_exp_encuesta_dic26",
     "popup": true,
-    "mostrar_en_inicio": false,
-    "etiqueta": "BLACKBOX 0.7.3 · FULL GAME 0.7.2",
+    "mostrar_en_inicio": true,
+    "etiqueta": "VERSIÓN EXPERIMENTAL · ENCUESTA EN VIVO",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Renovado desde cero",
-    "texto": "Es el salto más grande que ha dado Flow Fire. Iluminación, gráficos, animaciones, disparo y enemigos rehechos desde el núcleo, en los tres mapas. Blackbox la descarga hoy y Full Game sube a la 0.7.2.",
+    "titulo": "Se vienen muertes mucho más realistas",
+    "texto": "Sigo trabajando en animaciones de muerte mucho más realistas y llegarán primero a la Versión Experimental en cuanto terminen de desarrollarse. Pásate al Discord para votar qué priorizamos después y dejar tu feedback.",
     "boton": "ABRIR DISCORD",
     "enlace": "https://discord.gg/nAEc3Mn4r",
     "en": {
-      "etiqueta": "BLACKBOX 0.7.3 · FULL GAME 0.7.2",
-      "titulo": "Rebuilt from the ground up",
-      "texto": "This is the biggest leap Flow Fire has ever taken. Lighting, graphics, animations, gunplay and enemies rebuilt from the core, on all three maps. Blackbox gets it today and Full Game moves up to 0.7.2.",
+      "etiqueta": "EXPERIMENTAL · LIVE POLL",
+      "titulo": "More realistic death animations on the way",
+      "texto": "Working hard on much more realistic enemy death animations, dropping first in Experimental / Early Access as soon as they finish development. Hop into Discord to vote on what comes next and share your feedback.",
       "boton": "OPEN DISCORD",
       "enlace": "https://discord.gg/nAEc3Mn4r"
     }
@@ -133,8 +133,8 @@
     {
       "ver": "0.7.3",
       "edicion": "COMPLETA",
-      "resumen": "Renovación desde cero.",
-      "en": "Rebuilt from the ground up.",
+      "resumen": "Renovación desde cero (Versión Experimental).",
+      "en": "Rebuilt from the ground up (Experimental / Early Access).",
       "puntos": [
         "Iluminación rehecha desde cero, que reacciona a lámparas, puertas y disparos",
         "Gráficos mucho mejores: materiales reales, lente nuevo e imagen más nítida",
@@ -183,29 +183,29 @@
     {
       "ver": "0.7.1b",
       "edicion": "COMPLETA",
-      "resumen": "Hotfix de estabilidad y memoria: corrige cierres al 80%-88% en graficas integradas y DirectX 12, baja el consumo de memoria al cargar, anade selector DirectX 12 / Vulkan en Graficos y recuperacion automatica si falla el arranque.",
+      "resumen": "Hotfix de estabilidad y memoria: corrige cierres al 80%-88% en gráficas integradas y DirectX 12, baja el consumo de memoria al cargar, añade selector DirectX 12 / Vulkan en Gráficos y recuperación automática si falla el arranque.",
       "en": "Stability and memory hotfix: fixes 80%-88% loading crashes on integrated graphics and DirectX 12, reduces memory use while loading, adds a DirectX 12 / Vulkan selector in Graphics settings, and automatically recovers if startup loading fails."
     }
   ],
   "proximamente": [
     {
       "estado": "EN CURSO",
-      "titulo": "Inmersion y combate al limite",
-      "texto": "Pulido profundo de sensacion al disparar, respuesta fisica del entorno y audio crudo de camara corporal.",
-      "en_titulo": "Next-Level Gunplay & Immersion",
-      "en": "Deep polish on shooting feel, physical world reaction and raw bodycam audio."
+      "titulo": "Animaciones de muerte y combate más reales",
+      "texto": "Reacciones físicas mucho más realistas al caer, pulido profundo del disparo y audio crudo de cámara corporal.",
+      "en_titulo": "More Realistic Death Animations & Combat",
+      "en": "Much more realistic enemy death reactions, deep gunplay polish and raw bodycam audio."
     },
     {
       "estado": "EN CURSO",
-      "titulo": "Profundidad fisica en los 3 mapas",
-      "texto": "Mas detalle arquitectonico, cobertura real y atmosfera creible en cada escenario sin perder FPS.",
+      "titulo": "Profundidad física en los 3 mapas",
+      "texto": "Más detalle arquitectónico, cobertura real y atmósfera creíble en cada escenario sin perder FPS.",
       "en_titulo": "Deeper Visual Realism Across All 3 Maps",
       "en": "Richer architectural detail, believable wear and tactical depth across every map without losing FPS."
     },
     {
       "estado": "META",
       "titulo": "Camino a Steam",
-      "texto": "Preparando pagina oficial de Steam con la base nueva de luz, estabilidad y rendimiento.",
+      "texto": "Preparando página oficial de Steam con la base nueva de luz, estabilidad y rendimiento.",
       "en_titulo": "Road to Steam",
       "en": "Preparing the official Steam page on top of our new lighting, stability and performance core."
     }
