@@ -25,7 +25,7 @@ URL que lee el juego: `https://raw.githubusercontent.com/AlexisOsorio256/flow-fi
 | `version` | Última versión **Completa** publicada (en la Completa, si es mayor a la instalada muestra el badge `NUEVA vX.Y.Z` y botón de descarga). | `"0.6.4"` |
 | `mostrar_en_inicio` | `true`/`false`. Muestra u oculta la tarjetita de Novedades encima de la tarjeta Discord en Inicio (puede ponerse por edición dentro de `demo`/`completa`). | `true` |
 | `imagen` | URL `https://` de imagen por defecto para el popup y "Del estudio" (PNG/JPG/WEBP <= 3 MB). | `"https://raw.githubusercontent.com/.../banner.jpg"` |
-| `enlace` | URL por defecto si una sección no define su propio `enlace`. | `"https://discord.gg/nAEc3Mn4r"` |
+| `enlace` | URL por defecto si una sección no define su propio `enlace`. | `"https://discord.gg/MrJBHZbrwh"` |
 | `_ayuda` | Campo de texto ignorado por el juego; sirve como guía rápida dentro del propio JSON. | *(texto)* |
 
 ---
@@ -39,7 +39,7 @@ Se muestra en **Inicio**, **Menú de Pausa** y en la **franja inferior de Noveda
   "color": "#5865F2",
   "pulso": true,
   "imagen": "",
-  "url": "https://discord.gg/nAEc3Mn4r",
+  "url": "https://discord.gg/MrJBHZbrwh",
   "etiqueta": "COMUNIDAD OFICIAL",
   "titulo": "Lo nuevo se juega primero en Discord",
   "boton": "ENTRAR AL DISCORD",

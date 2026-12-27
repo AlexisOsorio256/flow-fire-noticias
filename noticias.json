@@ -7,19 +7,19 @@
   "titulo": "Flow Fire sigue evolucionando",
   "texto": "La 0.7.3 ya está en la Versión Experimental con iluminación, gráficos, animaciones y disparos rehechos desde el núcleo. En Discord están los avances, la encuesta en vivo y las notas completas.",
   "boton": "ENTRAR A DISCORD",
-  "enlace": "https://discord.gg/nAEc3Mn4r",
+  "enlace": "https://discord.gg/MrJBHZbrwh",
   "en": {
     "titulo": "Flow Fire keeps evolving",
     "texto": "0.7.3 is live in Experimental / Early Access with lighting, graphics, animations and gunplay rebuilt from the core. Previews, the live poll and full notes are on Discord.",
     "boton": "JOIN DISCORD",
-    "enlace": "https://discord.gg/nAEc3Mn4r"
+    "enlace": "https://discord.gg/MrJBHZbrwh"
   },
   "discord_card": {
     "activo": true,
     "color": "#5865F2",
     "pulso": true,
     "imagen": "",
-    "url": "https://discord.gg/nAEc3Mn4r",
+    "url": "https://discord.gg/MrJBHZbrwh",
     "etiqueta": "COMUNIDAD OFICIAL",
     "titulo": "Todo lo nuevo sale primero en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
@@ -101,13 +101,13 @@
     "titulo": "Vota qué sigue en Flow Fire",
     "texto": "Estoy trabajando en animaciones de muerte mucho más realistas y el juego sigue evolucionando todo el tiempo. Entra al Discord oficial para ver avances de la Versión Completa, votar en la encuesta en vivo y decirme qué te gustaría ver primero.",
     "boton": "ENTRAR AL DISCORD",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "enlace": "https://discord.gg/MrJBHZbrwh",
     "en": {
       "etiqueta": "COMMUNITY · LIVE POLL",
       "titulo": "Vote on what comes next in Flow Fire",
       "texto": "I am working on much more realistic enemy death animations and the game keeps evolving constantly. Join the official Discord to see Full Edition previews, vote in the live poll, and tell me what you want to see next.",
       "boton": "JOIN DISCORD",
-      "enlace": "https://discord.gg/nAEc3Mn4r"
+      "enlace": "https://discord.gg/MrJBHZbrwh"
     }
   },
   "completa": {
@@ -120,13 +120,13 @@
     "titulo": "Se vienen muertes mucho más realistas",
     "texto": "Sigo trabajando en animaciones de muerte mucho más realistas y llegarán primero a la Versión Experimental en cuanto terminen de desarrollarse. Pásate al Discord para votar qué priorizamos después y dejar tu feedback.",
     "boton": "ABRIR DISCORD",
-    "enlace": "https://discord.gg/nAEc3Mn4r",
+    "enlace": "https://discord.gg/MrJBHZbrwh",
     "en": {
       "etiqueta": "EXPERIMENTAL · LIVE POLL",
       "titulo": "More realistic death animations on the way",
       "texto": "Working hard on much more realistic enemy death animations, dropping first in Experimental / Early Access as soon as they finish development. Hop into Discord to vote on what comes next and share your feedback.",
       "boton": "OPEN DISCORD",
-      "enlace": "https://discord.gg/nAEc3Mn4r"
+      "enlace": "https://discord.gg/MrJBHZbrwh"
     }
   },
   "versiones": [
