@@ -1,17 +1,17 @@
 {
   "_ayuda": "Guia completa en README.md. Claves clave: activo (bool), version (ultima Completa), mostrar_en_inicio (bool en raiz o demo/completa), discord_card (activo, color hex, pulso, imagen, url, etiqueta, titulo, beneficios[4], boton, nota + sub-bloques demo/completa/en), demo/completa (id unico de popup, popup bool, etiqueta, imagen, titulo, texto, boton, enlace + en), versiones (ver, edicion, puntos/en_puntos, resumen/en).",
   "activo": true,
-  "version": "0.7.3",
+  "version": "0.7.6",
   "mostrar_en_inicio": true,
   "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-  "titulo": "Flow Fire sigue evolucionando",
-  "texto": "La 0.7.3 ya está en la Versión Experimental con iluminación, gráficos, animaciones y disparos rehechos desde el núcleo. En Discord están los avances, la encuesta en vivo y las notas completas.",
-  "boton": "ENTRAR A DISCORD",
+  "titulo": "La beta en línea ya está disponible",
+  "texto": "En Experimental 0.7.6 puedes crear una sala, buscar partida o resistir en equipo en Cementerio. Entra en Discord para encontrar jugadores.",
+  "boton": "ABRIR DISCORD",
   "enlace": "https://discord.gg/MrJBHZbrwh",
   "en": {
-    "titulo": "Flow Fire keeps evolving",
-    "texto": "0.7.3 is live in Experimental / Early Access with lighting, graphics, animations and gunplay rebuilt from the core. Previews, the live poll and full notes are on Discord.",
-    "boton": "JOIN DISCORD",
+    "titulo": "The online beta is live",
+    "texto": "Host a match, find a game or team up in Cemetery in Experimental 0.7.6. Join Discord to find players.",
+    "boton": "OPEN DISCORD",
     "enlace": "https://discord.gg/MrJBHZbrwh"
   },
   "discord_card": {
@@ -21,115 +21,157 @@
     "imagen": "",
     "url": "https://discord.gg/MrJBHZbrwh",
     "etiqueta": "COMUNIDAD OFICIAL",
-    "titulo": "Todo lo nuevo sale primero en Discord",
+    "titulo": "Encuentra equipo en Discord",
     "boton": "ENTRA AL DISCORD OFICIAL",
-    "nota": "Avances, encuesta en vivo y Versión Completa",
+    "nota": "Beta en línea disponible en Experimental",
     "beneficios": [
-      "Avances de la nueva iluminación y animaciones",
-      "Todas las actualizaciones salen ahí primero",
-      "Habla directo con el creador y vota qué sigue",
-      "Mira todo lo que trae la Versión Completa"
+      "Organiza partidas con otros jugadores",
+      "Conoce los modos y mapas de la beta",
+      "Consulta las notas de cada edición",
+      "Comparte clips y reporta fallos"
     ],
     "en": {
       "etiqueta": "OFFICIAL COMMUNITY",
-      "titulo": "New updates drop on Discord first",
+      "titulo": "Find teammates on Discord",
       "boton": "JOIN THE OFFICIAL DISCORD",
-      "nota": "Previews, live poll & Full Edition",
+      "nota": "Online beta available in Experimental",
       "beneficios": [
-        "Previews of the new lighting and animations",
-        "Every dev update drops there first",
-        "Chat directly with the solo dev & vote",
-        "See everything inside the Full Edition"
+        "Set up matches with other players",
+        "Explore the beta modes and maps",
+        "Read patch notes for each edition",
+        "Share clips and report bugs"
       ]
     },
     "demo": {
       "etiqueta": "COMUNIDAD OFICIAL",
-      "titulo": "Todo lo nuevo sale primero en Discord",
+      "titulo": "Encuentra equipo en Discord",
       "boton": "ENTRAR AL DISCORD GRATIS",
-      "nota": "Gratis en 1 clic",
+      "nota": "Beta en línea disponible en Experimental",
       "beneficios": [
-        "Gameplay de los 3 mapas completos y Zombis",
-        "Vota en la encuesta qué quieres ver después",
-        "Habla directo con el creador",
-        "Mira todo lo que trae la Versión Completa"
+        "Organiza partidas con otros jugadores",
+        "Conoce los modos y mapas de la beta",
+        "Consulta las notas de cada edición",
+        "Comparte clips y reporta fallos"
       ],
       "en": {
         "etiqueta": "OFFICIAL COMMUNITY",
-        "titulo": "New updates drop on Discord first",
+        "titulo": "Find teammates on Discord",
         "boton": "JOIN DISCORD FREE",
-        "nota": "Free 1-click invite",
+        "nota": "Online beta available in Experimental",
         "beneficios": [
-          "Gameplay from all 3 full maps & Zombies",
-          "Vote in the poll on what comes next",
-          "Chat directly with the solo dev",
-          "See everything inside the Full Edition"
+          "Set up matches with other players",
+          "Explore the beta modes and maps",
+          "Read patch notes for each edition",
+          "Share clips and report bugs"
         ]
       }
     },
     "completa": {
       "etiqueta": "COMUNIDAD OFICIAL",
-      "titulo": "Tu base de operaciones en Discord",
+      "titulo": "Encuentra equipo en Discord",
       "boton": "ABRIR DISCORD OFICIAL",
-      "nota": "Versión Experimental, avances y feedback directo",
+      "nota": "Beta en línea disponible en Experimental",
       "beneficios": [
-        "Última Versión Experimental el Día 1",
-        "Avances y pruebas antes que nadie",
-        "Reporta bugs y vota qué se prioriza",
-        "Sigue cada actualización en vivo"
+        "Organiza partidas con otros jugadores",
+        "Conoce los modos y mapas de la beta",
+        "Consulta las notas de cada edición",
+        "Comparte clips y reporta fallos"
       ],
       "en": {
         "etiqueta": "OFFICIAL COMMUNITY",
-        "titulo": "Your operations hub on Discord",
+        "titulo": "Find teammates on Discord",
         "boton": "OPEN OFFICIAL DISCORD",
-        "nota": "Experimental builds, previews & direct feedback",
+        "nota": "Online beta available in Experimental",
         "beneficios": [
-          "Latest Experimental builds on Day 1",
-          "Early dev previews before anyone else",
-          "Report bugs & vote on priorities",
-          "Follow every dev update live"
+          "Set up matches with other players",
+          "Explore the beta modes and maps",
+          "Read patch notes for each edition",
+          "Share clips and report bugs"
         ]
       }
     }
   },
   "demo": {
     "activo": true,
-    "id": "v0_7_3_discord_encuesta_dic26",
+    "id": "ff_076_beta_demo",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "COMUNIDAD · ENCUESTA EN VIVO",
+    "etiqueta": "DEMO · 0.7.2d",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Vota qué sigue en Flow Fire",
-    "texto": "Estoy trabajando en animaciones de muerte mucho más realistas y el juego sigue evolucionando todo el tiempo. Entra al Discord oficial para ver avances de la Versión Completa, votar en la encuesta en vivo y decirme qué te gustaría ver primero.",
-    "boton": "ENTRAR AL DISCORD",
+    "titulo": "Casa de tiro se actualiza",
+    "texto": "Prueba los nuevos ajustes gráficos en Contacto directo. ¿Quieres jugar con amigos? La beta en línea ya está disponible en Experimental 0.7.6. Descubre los modos y encuentra equipo en Discord.",
+    "boton": "ABRIR DISCORD",
     "enlace": "https://discord.gg/MrJBHZbrwh",
     "en": {
-      "etiqueta": "COMMUNITY · LIVE POLL",
-      "titulo": "Vote on what comes next in Flow Fire",
-      "texto": "I am working on much more realistic enemy death animations and the game keeps evolving constantly. Join the official Discord to see Full Edition previews, vote in the live poll, and tell me what you want to see next.",
-      "boton": "JOIN DISCORD",
+      "etiqueta": "DEMO · 0.7.2d",
+      "titulo": "Shoot House update",
+      "texto": "Try the new graphics settings in Direct Contact. Want to play with friends? The online beta is live in Experimental 0.7.6. Explore the modes and find teammates on Discord.",
+      "boton": "OPEN DISCORD",
       "enlace": "https://discord.gg/MrJBHZbrwh"
     }
   },
   "completa": {
     "activo": true,
-    "id": "v0_7_3_exp_encuesta_dic26",
+    "id": "ff_076_beta_completa",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "VERSIÓN EXPERIMENTAL · ENCUESTA EN VIVO",
+    "etiqueta": "EXPERIMENTAL · 0.7.6",
     "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Se vienen muertes mucho más realistas",
-    "texto": "Sigo trabajando en animaciones de muerte mucho más realistas y llegarán primero a la Versión Experimental en cuanto terminen de desarrollarse. Pásate al Discord para votar qué priorizamos después y dejar tu feedback.",
+    "titulo": "La beta en línea llega a Experimental",
+    "texto": "En Experimental 0.7.6, crea una sala o busca partida. Voten el siguiente mapa o resistan juntos en Cementerio. Juego Completo recibe la 0.7.4 con la base explorable y las nuevas recargas.",
     "boton": "ABRIR DISCORD",
     "enlace": "https://discord.gg/MrJBHZbrwh",
     "en": {
-      "etiqueta": "EXPERIMENTAL · LIVE POLL",
-      "titulo": "More realistic death animations on the way",
-      "texto": "Working hard on much more realistic enemy death animations, dropping first in Experimental / Early Access as soon as they finish development. Hop into Discord to vote on what comes next and share your feedback.",
+      "etiqueta": "EXPERIMENTAL · 0.7.6",
+      "titulo": "Online beta comes to Experimental",
+      "texto": "Host or find a match in Experimental 0.7.6. Vote for the next map or team up in Cemetery. Full Game gets 0.7.4 with the explorable base and new reloads.",
       "boton": "OPEN DISCORD",
       "enlace": "https://discord.gg/MrJBHZbrwh"
     }
   },
   "versiones": [
+    {
+      "ver": "0.7.6",
+      "edicion": "COMPLETA",
+      "resumen": "Experimental estrena la beta en línea. Crea una sala, busca partida o invita a tus amigos.",
+      "en": "Experimental adds the online beta. Host a lobby, find a match or invite friends.",
+      "puntos": [
+        "Experimental estrena la beta en línea. Crea una sala, busca partida o invita a tus amigos.",
+        "Versus, Bomba, Duelo, Todos contra todos y Bajas por equipos. Los bots cubren las plazas libres.",
+        "Supervivencia cooperativa para hasta cuatro jugadores en Cementerio.",
+        "Votación de mapa y modo en la sala, reconexión y ajustes de reaparición.",
+        "Nuevo mapa de Paintball, fusil SP-16 y revólver .357.",
+        "Recargas más rápidas, sonido de disparos revisado y nuevas reacciones a los impactos.",
+        "Mejoras en iluminación, reflejos y memoria. Ajusta sombras y efectos sin reducir la resolución."
+      ],
+      "en_puntos": [
+        "Experimental adds the online beta. Host a lobby, find a match or invite friends.",
+        "Versus, Bomb, Duel, Free for All and Team Kills. Bots fill empty slots.",
+        "Co-op Survival for up to four players in Cemetery.",
+        "Vote on maps and modes in the lobby. Reconnection and respawns have been improved.",
+        "New Paintball map, SP-16 rifle and .357 revolver.",
+        "Faster reloads, revised gunfire audio and new hit reactions.",
+        "Lighting, reflection and memory improvements. Adjust shadows and effects without lowering resolution."
+      ]
+    },
+    {
+      "ver": "0.7.4",
+      "edicion": "COMPLETA",
+      "resumen": "Juego Completo recibe la base explorable y las nuevas animaciones de recarga.",
+      "en": "Full Game gets the explorable base and new reload animations.",
+      "puntos": [
+        "Juego Completo recibe la base explorable y las nuevas animaciones de recarga.",
+        "Pulsa V para comprobar la munición. Cada una de las cinco armas transmite el retroceso a las manos y la cámara.",
+        "Tres tipos de adversarios se mueven y reaccionan de forma distinta al recibir un impacto.",
+        "Mejor luz indirecta y reflejos en armas y guantes."
+      ],
+      "en_puntos": [
+        "Full Game gets the explorable base and new reload animations.",
+        "Press V to check your ammo. Feel recoil through your hands and camera across all five weapons.",
+        "Three enemy types move and react differently when hit.",
+        "Improved indirect light and reflections on weapons and gloves."
+      ]
+    },
     {
       "ver": "0.7.3",
       "edicion": "COMPLETA",
@@ -152,6 +194,24 @@
         "Enemies who flank and push you",
         "Maps with new routes, and a storm in Survival",
         "Performance reworked from the inside, and much faster loading after the first time"
+      ]
+    },
+    {
+      "ver": "0.7.2d-demo",
+      "edicion": "DEMO PUBLICA",
+      "resumen": "Contacto directo en Casa de tiro con Glock 19, AK-47 y escopeta.",
+      "en": "Direct Contact in Shoot House with the Glock 19, AK-47 and shotgun.",
+      "puntos": [
+        "Contacto directo en Casa de tiro con Glock 19, AK-47 y escopeta.",
+        "Mejoras de iluminación, reflejos, recargas y sonido de los disparos.",
+        "Menor uso de memoria durante la carga y más controles gráficos en Personalizado.",
+        "Para jugar en línea, busca la beta de Experimental 0.7.6 en Discord."
+      ],
+      "en_puntos": [
+        "Direct Contact in Shoot House with the Glock 19, AK-47 and shotgun.",
+        "Improved lighting, reflections, reloads and gunfire audio.",
+        "Lower memory use during loading and more Custom graphics controls.",
+        "To play online, find the Experimental 0.7.6 beta on Discord."
       ]
     },
     {
@@ -190,17 +250,10 @@
   "proximamente": [
     {
       "estado": "EN CURSO",
-      "titulo": "Animaciones de muerte y combate más reales",
-      "texto": "Reacciones físicas mucho más realistas al caer, pulido profundo del disparo y audio crudo de cámara corporal.",
-      "en_titulo": "More Realistic Death Animations & Combat",
-      "en": "Much more realistic enemy death reactions, deep gunplay polish and raw bodycam audio."
-    },
-    {
-      "estado": "EN CURSO",
-      "titulo": "Profundidad física en los 3 mapas",
-      "texto": "Más detalle arquitectónico, cobertura real y atmósfera creíble en cada escenario sin perder FPS.",
-      "en_titulo": "Deeper Visual Realism Across All 3 Maps",
-      "en": "Richer architectural detail, believable wear and tactical depth across every map without losing FPS."
+      "titulo": "Estabilidad de la beta en línea",
+      "texto": "Seguimos revisando la conexión, las salas y la fluidez de las partidas. Al reportar un fallo, indica el modo, el mapa y si creaste la sala o te uniste.",
+      "en_titulo": "Online beta stability",
+      "en": "We are reviewing connections, lobbies and match performance. When reporting an issue, include the mode, map and whether you hosted or joined."
     },
     {
       "estado": "META",
