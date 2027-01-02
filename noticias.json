@@ -44,25 +44,25 @@
     },
     "demo": {
       "etiqueta": "COMUNIDAD OFICIAL",
-      "titulo": "Encuentra equipo en Discord",
-      "boton": "ENTRAR AL DISCORD GRATIS",
-      "nota": "Beta en línea disponible en Experimental",
+      "titulo": "Únete al Discord de FLOW FIRE",
+      "boton": "ENTRAR AL DISCORD OFICIAL",
+      "nota": "Avances, comunidad y acceso a la Versión Completa",
       "beneficios": [
-        "Organiza partidas con otros jugadores",
-        "Conoce los modos y mapas de la beta",
-        "Consulta las notas de cada edición",
-        "Comparte clips y reporta fallos"
+        "Sigue los mapas, armas y modos en desarrollo",
+        "Consulta cómo acceder a la Versión Completa en Patreon",
+        "Reporta fallos y deja sugerencias directo al dev",
+        "Comparte clips y únete a más de 700 jugadores"
       ],
       "en": {
         "etiqueta": "OFFICIAL COMMUNITY",
-        "titulo": "Find teammates on Discord",
-        "boton": "JOIN DISCORD FREE",
-        "nota": "Online beta available in Experimental",
+        "titulo": "Join the FLOW FIRE Discord",
+        "boton": "JOIN OFFICIAL DISCORD",
+        "nota": "Dev previews, community & Full Version access",
         "beneficios": [
-          "Set up matches with other players",
-          "Explore the beta modes and maps",
-          "Read patch notes for each edition",
-          "Share clips and report bugs"
+          "Follow new maps, weapons and modes in development",
+          "See how to access the Full Version on Patreon",
+          "Report bugs and share suggestions directly with the dev",
+          "Share clips and join 700+ players"
         ]
       }
     },
@@ -93,21 +93,21 @@
   },
   "demo": {
     "activo": true,
-    "id": "ff_076_beta_demo",
+    "id": "ff_demo_comunidad_ene02",
     "popup": true,
     "mostrar_en_inicio": true,
-    "etiqueta": "DEMO · 0.7.2d",
-    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/v080_wip_casona_preview.jpg",
-    "titulo": "Casa de tiro se actualiza",
-    "texto": "Prueba los nuevos ajustes gráficos en Contacto directo. ¿Quieres jugar con amigos? La beta en línea ya está disponible en Experimental 0.7.6. Descubre los modos y encuentra equipo en Discord.",
-    "boton": "ABRIR DISCORD",
-    "enlace": "https://discord.gg/MrJBHZbrwh",
+    "etiqueta": "VERSIÓN COMPLETA",
+    "imagen": "https://raw.githubusercontent.com/AlexisOsorio256/flow-fire-noticias/main/wornhouse_full_preview.jpg",
+    "titulo": "Casi 10,000 descargas · Versión Completa",
+    "texto": "Gracias por jugar la Demo. Esta demo se mantiene así en contenido (solo correcciones y rendimiento). Todos los mapas nuevos, modo online, modos y armas que ves en los videos pertenecen a la Versión Completa en Patreon y Discord.",
+    "boton": "VER EN PATREON",
+    "enlace": "https://www.patreon.com/c/FlowFire/membership",
     "en": {
-      "etiqueta": "DEMO · 0.7.2d",
-      "titulo": "Shoot House update",
-      "texto": "Try the new graphics settings in Direct Contact. Want to play with friends? The online beta is live in Experimental 0.7.6. Explore the modes and find teammates on Discord.",
-      "boton": "OPEN DISCORD",
-      "enlace": "https://discord.gg/MrJBHZbrwh"
+      "etiqueta": "FULL VERSION",
+      "titulo": "Almost 10,000 Downloads · Full Version",
+      "texto": "Thanks for playing the Demo. This demo stays as-is in content (bug fixes and performance only). All new maps, online play, modes and weapons shown in our videos belong to the Full Version on Patreon and Discord.",
+      "boton": "OPEN PATREON",
+      "enlace": "https://www.patreon.com/c/FlowFire/membership"
     }
   },
   "completa": {
@@ -205,13 +205,13 @@
         "Contacto directo en Casa de tiro con Glock 19, AK-47 y escopeta.",
         "Mejoras de iluminación, reflejos, recargas y sonido de los disparos.",
         "Menor uso de memoria durante la carga y más controles gráficos en Personalizado.",
-        "Para jugar en línea, busca la beta de Experimental 0.7.6 en Discord."
+        "Mapas nuevos, modo online y contenido adicional pertenecen a la Versión Completa (Patreon y Discord)."
       ],
       "en_puntos": [
         "Direct Contact in Shoot House with the Glock 19, AK-47 and shotgun.",
         "Improved lighting, reflections, reloads and gunfire audio.",
         "Lower memory use during loading and more Custom graphics controls.",
-        "To play online, find the Experimental 0.7.6 beta on Discord."
+        "New maps, online play and extra content belong to the Full Version (Patreon & Discord)."
       ]
     },
     {
